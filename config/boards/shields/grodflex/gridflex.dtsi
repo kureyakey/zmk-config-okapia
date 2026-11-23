@@ -117,4 +117,17 @@ right_encoder: encoder_right {
         sensors = <&left_encoder &right_encoder>;
         triggers-per-rotation = <10>;
     };
+
+  vbatt: vbatt {
+      compatible = "zmk,battery-voltage-divider";
+      io-channels = BATTERY_CHANNEL;
+      output-ohms = <470000>;
+      full-ohms = <(1000000 + 470000)>;
+      // Single AAA cell voltage after scaling the P0.02 / AIN0 divider reading back to pack voltage.
+      mv-to-pct-thresholds = <900 1000 1100 1160 1220 1280 1340 1400 1460 1530 1600>;
+   };
+};
+
+&adc {
+  status = "okay";
 };
