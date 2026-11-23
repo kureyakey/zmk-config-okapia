@@ -1,0 +1,8 @@
+---
+include:
+  - board: xiao_ble//zmk
+    shield: gridflex_left
+  - board: xiao_ble//zmk
+    shield: gridflex_right
+  - board: xiao_ble//zmk
+    shield: settings_reset
