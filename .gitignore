@@ -3,3 +3,4 @@ build/
 zephyr/
 modules/
 .DS_Store
+zmk/
