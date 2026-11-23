@@ -4,6 +4,6 @@ include:
   - board: xiao_ble//zmk
     shield: gridflex_left
   - board: xiao_ble//zmk
-    shield: gridflex_right
+    shield: gridflex_right tom_oled
   - board: xiao_ble//zmk
     shield: settings_reset
