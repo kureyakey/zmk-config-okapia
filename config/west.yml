@@ -5,7 +5,10 @@ manifest:
     - name: kureyakey
       url-base: https://github.com/kureyakey
     - name: caksoylar  # <-- new entry
-      url-base: https://github.com/caksoylar  
+      url-base: https://github.com/caksoylar 
+    - name: pukuhei
+    url-base: https://github.com/pukuhei
+    
   projects:
     - name: zmk
       remote: zmkfirmware
