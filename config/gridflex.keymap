@@ -69,28 +69,14 @@
             cw-binding = <&msc SCRL_DOWN>;
             ccw-binding = <&msc SCRL_UP>;
             tap-ms = <20>;
-            bindings = <&mo>, <&kp>;
-
-            #binding-cells = <2>;
-            flavor = "hold-preferred";  // 長押しを少し強めに優先
-            tapping-term-ms = <1000>;    // 長押し判定（好みに応じて200〜300で調整）
-            quick-tap-ms = <900>;      // タップ+長押しでリピートさせる時間
         };
 
-         tab_slide: behavior_sensor_rotate_tab_slide {
+        tab_slide: behavior_sensor_rotate_tab_slide {
             compatible = "zmk,behavior-runtime-sensor-rotate";
             label = "ENCODER_TAB_SLIDE";
             #sensor-binding-cells = <0>;
             cw-binding = <&kp LA(LG(RIGHT_ARROW))>;
             ccw-binding = <&kp LA(LG(LEFT_ARROW))>;
-            tap-ms = <20>;
-        };
-
-        scroll_up_down: behavior_sensor_rotate_mouse_wheel_up_down {
-            compatible = "zmk,behavior-sensor-rotate";
-            #sensor-binding-cells = <0>;
-            bindings = <&msc SCRL_DOWN>, <&msc SCRL_UP>;
-
             tap-ms = <20>;
         };
     };
