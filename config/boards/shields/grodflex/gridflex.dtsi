@@ -10,7 +10,7 @@ chosen {
     zmk,battery = &vbatt;
 };
 
-    physical_layout0: physical_layout_0 {
+   default_layout: physical_layout_0 {
         compatible = "zmk,physical-layout";
         display-name = "default_layout";
 
