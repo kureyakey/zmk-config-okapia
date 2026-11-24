@@ -5,11 +5,10 @@
 #define XIAO_D0_ADC_CHANNEL <&adc 0>
 #define BATTERY_CHANNEL XIAO_D0_ADC_CHANNEL
 
-/ {
-    chosen {
-        zmk,physical-layout = &physical_layout0;
-        zmk,battery = &vbatt;
-    };
+chosen {
+    zmk,physical-layout = &default_layout;
+    zmk,battery = &vbatt;
+};
 
     physical_layout0: physical_layout_0 {
         compatible = "zmk,physical-layout";
