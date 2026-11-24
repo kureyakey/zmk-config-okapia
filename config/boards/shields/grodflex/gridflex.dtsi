@@ -1,22 +1,17 @@
-#include <dt-bindings/gpio/gpio.h>
 #include <dt-bindings/zmk/matrix_transform.h>
 #include <physical_layouts.dtsi>
 
-#define XIAO_D0_ADC_CHANNEL <&adc 0>
-#define BATTERY_CHANNEL XIAO_D0_ADC_CHANNEL
-
 / {
     chosen {
-        zmk,physical-layout = &default_layout;
-        zmk,battery = &vbatt;
+        zmk,physical-layout = &zonkey_physical_layout;
+        zmk,battery = &non_lipo_battery;
     };
 
-    default_layout: physical_layout_0 {
+    gridflex_physical_layout: gridflex_physical_layout {
         compatible = "zmk,physical-layout";
-        display-name = "default_layout";
-
-        kscan = <&kscan0>;
+        display-name = "Default";
         transform = <&default_transform>;
+        kscan = <&kscan0>;
 
         keys  //                     w   h    x    y     rot    rx    ry
             = <&key_physical_attrs 100 100    0    0       0     0     0>
@@ -102,6 +97,21 @@ RC(2,0) RC(2,1) RC(2,2) RC(2,3) RC(2,4) RC(2,5) RC(2,6)   RC(2,7) RC(2,8) RC(2,9
             ;
     };
 
+  trackball_listener: trackball_listener {
+      compatible = "zmk,input-listener";
+      status = "disabled";
+   };
+
+
+    non_lipo_battery: non_lipo_battery {
+        compatible = "zmk,non-lipo-battery";
+        io-channels = <&adc 0>;
+    };
+
+    vbatt {
+        status = "disabled";
+    };
+
     left_encoder: encoder_left {
         compatible = "alps,ec11";
         a-gpios = <&gpio1 7 (GPIO_ACTIVE_HIGH | GPIO_PULL_UP)>;
@@ -122,15 +132,6 @@ RC(2,0) RC(2,1) RC(2,2) RC(2,3) RC(2,4) RC(2,5) RC(2,6)   RC(2,7) RC(2,8) RC(2,9
         compatible = "zmk,keymap-sensors";
         sensors = <&left_encoder &right_encoder>;
         triggers-per-rotation = <10>;
-    };
-
-    vbatt: vbatt {
-        compatible = "zmk,battery-voltage-divider";
-        io-channels = BATTERY_CHANNEL;
-        output-ohms = <470000>;
-        full-ohms = <(1000000 + 470000)>;
-        // Single AAA cell voltage after scaling the P0.02 / AIN0 divider reading back to pack voltage.
-        mv-to-pct-thresholds = <900 1000 1100 1160 1220 1280 1340 1400 1460 1530 1600>;
     };
 };
 
