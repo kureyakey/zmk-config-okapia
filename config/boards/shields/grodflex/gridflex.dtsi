@@ -3,7 +3,7 @@
 
 / {
     chosen {
-        zmk,physical-layout = &zonkey_physical_layout;
+        zmk,physical-layout = &gridflex_physical_layout;
         zmk,battery = &non_lipo_battery;
     };
 
