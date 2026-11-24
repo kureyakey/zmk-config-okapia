@@ -1,8 +1,18 @@
+#include <dt-bindings/zmk/matrix_transform.h>
+#include <input/processors.dtsi>
+#include <dt-bindings/zmk/input_transform.h>
+#include <zephyr/dt-bindings/input/input-event-codes.h>
+#include <physical_layouts.dtsi>
 #include "gridflex.dtsi"
 
-&default_transform {
-    col-offset = <7>;
-};
+
+/ {
+    chosen {
+        zmk,kscan = &kscan0;
+        zmk,physical-layout = &default_layout;
+        zephyr,display = &oled;
+    };
+
 
 &kscan0 {
     col-gpios = <&xiao_d 5 GPIO_ACTIVE_HIGH>
@@ -14,16 +24,70 @@
               ;
 };
 
-/ {
     trackball_listener {
         compatible = "zmk,input-listener";
+        status = "disabled";
         device = <&trackball>;
 
     };
 };
 
+
+&default_transform {
+    col-offset = <7>;
+};
+
+&spi1 {
+    status = "okay";
+    cs-gpios = <&gpio1 12 GPIO_ACTIVE_LOW>;
+    pinctrl-0 = <&spi1_default>;
+    pinctrl-1 = <&spi1_sleep>;
+    pinctrl-names = "default", "sleep";
+    compatible = "nordic,nrf-spim";
+
+    trackball: pd@0 {
+        status = "okay";
+        compatible = "cormoran,pmw3610";
+        reg = <0>;
+        spi-max-frequency = <2000000>;
+        irq-gpios = <&gpio0 10 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>;
+        cpi = <600>;
+        evt-type = <INPUT_EV_REL>;
+        x-input-code = <INPUT_REL_X>;
+        y-input-code = <INPUT_REL_Y>;
+    };
+};
+
+&trackball_listener {
+    status = "okay";
+    input-processors = <&mouse_runtime_input_processor>;
+
+    scroll {
+        layers = <2>;
+        input-processors = <&zip_xy_transform (INPUT_TRANSFORM_Y_INVERT)>, <&zip_xy_scaler 1 40>, <&zip_xy_to_scroll_mapper>, <&scroll_runtime_input_processor>;
+    };
+};
+
 &pinctrl {
-    spi0_default: spi0_default {
+    i2c0_default: i2c0_default {
+        group1 {
+            psels = <NRF_PSEL(TWIM_SDA, 1, 7)>,
+                    <NRF_PSEL(TWIM_SCL, 1, 5)>;
+        };
+    };
+
+    i2c0_sleep: i2c0_sleep {
+        group1 {
+            psels = <NRF_PSEL(TWIM_SDA, 1, 7)>,
+                    <NRF_PSEL(TWIM_SCL, 1, 5)>;
+            low-power-enable;
+        };
+    };
+};
+
+
+&pinctrl {
+    spi1_default: spi1_default {
         group1 {
             psels = <NRF_PSEL(SPIM_SCK, 0, 8)>,
         <NRF_PSEL(SPIM_MOSI, 0, 9)>,
@@ -31,7 +95,7 @@
         };
     };
 
-    spi0_sleep: spi0_sleep {
+    spi1_sleep: spi1_sleep {
         group1 {
             psels = <NRF_PSEL(SPIM_SCK, 0, 8)>,
         <NRF_PSEL(SPIM_MOSI, 0, 9)>,
@@ -41,22 +105,33 @@
     };
 };
 
-&spi0 {
+
+&i2c1 {
+    status = "disabled";
+};
+
+&i2c0 {
     status = "okay";
-    compatible = "nordic,nrf-spim";
-    pinctrl-0 = <&spi0_default>;
-    pinctrl-1 = <&spi0_sleep>;
+    compatible = "nordic,nrf-twi";
+    pinctrl-0 = <&i2c0_default>;
+    pinctrl-1 = <&i2c0_sleep>;
     pinctrl-names = "default", "sleep";
-    cs-gpios = <&gpio1 12 GPIO_ACTIVE_LOW>;
+    clock-frequency = <100000>;
 
-    trackball: trackball@0 {
-        status = "okay";
-        compatible = "pixart,pmw3610";
-        reg = <0>;
-        spi-max-frequency = <2000000>;
-        irq-gpios = <&gpio0 10 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>;
-        automouse-layer = <6>;
-        scroll-layers = <5>;
-
+    oled: ssd1306@3c {
+        compatible = "solomon,ssd1306fb";
+        reg = <0x3c>;
+        width = <128>;
+        height = <32>;
+        segment-offset = <0>;
+        page-offset = <0>;
+        display-offset = <0>;
+        multiplex-ratio = <31>;
+        com-sequential;
+        inversion-on;
+        prechargep = <0x22>;
     };
 };
+
+&xiao_serial { status = "disabled"; };
+&uart0 { status = "disabled";};
