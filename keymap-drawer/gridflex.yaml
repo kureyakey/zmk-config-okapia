@@ -1,7 +1,52 @@
 layout: {zmk_keyboard: gridflex}
 layers:
-  default: [TAB, Q, W, E, R, T, A, Y, U, I, O, P, BACKSPACE, LCTRL, A, S, D, F, G, Sft+Gui+KP 4, H, J, K, L, '''', '[', LEFT SHIFT, Z, X, '&lt_repeat 6 C', '&lt_repeat
-      5 V', '&lt_repeat 4 B', C, N, M, ',', ., /, ']', '&lt_repeat 3 LEFT_WIN', '&lt_repeat 2 LEFT_ALT', '&lt_repeat 1 SPACE', D, BACKSPACE, ENTER, DEL]
+  default:
+  - TAB
+  - Q
+  - W
+  - E
+  - R
+  - T
+  - A
+  - Y
+  - U
+  - I
+  - O
+  - P
+  - BACKSPACE
+  - LCTRL
+  - A
+  - S
+  - D
+  - F
+  - G
+  - B
+  - H
+  - J
+  - K
+  - L
+  - ''''
+  - '['
+  - LEFT SHIFT
+  - Z
+  - X
+  - {t: C, h: '6'}
+  - {t: V, h: '5'}
+  - {t: B, h: '4'}
+  - C
+  - N
+  - M
+  - ','
+  - .
+  - /
+  - ']'
+  - {t: INT HENKAN, h: '3'}
+  - {t: SPACE, h: '2'}
+  - {t: INT MUHENKAN, h: '1'}
+  - D
+  - BACKSPACE
+  - ENTER
+  - DEL
   '1':
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -44,7 +89,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -90,7 +135,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -136,7 +181,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -175,7 +220,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -221,7 +266,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -267,7 +312,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
