@@ -1,0 +1,1 @@
+target_sources_ifdef(CONFIG_GRIDFLEX_PREFER_USB_ENDPOINT_ON_READY app PRIVATE src/prefer_usb_endpoint.c)
