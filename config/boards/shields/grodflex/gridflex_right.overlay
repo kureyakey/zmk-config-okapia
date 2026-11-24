@@ -54,7 +54,7 @@
     };
 };
 
-    trackball_listener {
+&trackball_listener {
     status = "okay";
     input-processors = <&mouse_runtime_input_processor>;
 
