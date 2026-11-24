@@ -71,11 +71,9 @@
                                   &lt 3 INT_HENKAN  &lt 2 SPACE  &lt 1 INT_MUHENKAN  &kp D                         &kp BACKSPACE  &kp ENTER  &kp DEL
             >;
 
-            sensor-bindings = <
-                &tab_slide
-                &scroll_up_down
-                &scroll_up_down
-            >;
+            sensor-bindings =
+                <&scroll_up_down>,
+                <&inc_dec_kp C_VOLUME_UP C_VOLUME_DOWN>;
         };
 
         layer_1 {
@@ -86,11 +84,9 @@
                       &trans &trans &trans &trans   &trans &trans &trans
             >;
 
-            sensor-bindings = <
-                &tab_slide
-                &scroll_up_down
-                &scroll_up_down
-            >;
+            sensor-bindings =
+                <&scroll_up_down>,
+                <&inc_dec_kp C_VOLUME_UP C_VOLUME_DOWN>;
         };
 
         layer_2 {
@@ -101,7 +97,9 @@
                       &trans &trans &trans &trans   &trans &trans &trans
             >;
 
-            sensor-bindings = <&scroll_up_down>;
+            sensor-bindings =
+                <&scroll_up_down>,
+                <&inc_dec_kp C_VOLUME_UP C_VOLUME_DOWN>;
         };
 
         layer_3 {
@@ -112,11 +110,9 @@
                       &trans &trans &trans &trans   &trans &trans &trans
             >;
 
-            sensor-bindings = <
-                &tab_slide
-                &scroll_up_down
-                &scroll_up_down
-            >;
+            sensor-bindings =
+                <&scroll_up_down>,
+                <&inc_dec_kp C_VOLUME_UP C_VOLUME_DOWN>;
         };
 
         layer_4 {
@@ -127,11 +123,9 @@
                       &trans &trans &trans &trans   &trans &trans &trans
             >;
 
-            sensor-bindings = <
-                &tab_slide
-                &scroll_up_down
-                &scroll_up_down
-            >;
+           sensor-bindings =
+                <&scroll_up_down>,
+                <&inc_dec_kp C_VOLUME_UP C_VOLUME_DOWN>;
         };
 
         layer_5 {
@@ -142,12 +136,11 @@
                       &trans &trans &trans &trans   &trans &trans &trans
             >;
 
-            sensor-bindings = <
-                &tab_slide
-                &scroll_up_down
-                &scroll_up_down
-            >;
+           sensor-bindings =
+                <&scroll_up_down>,
+                <&inc_dec_kp C_VOLUME_UP C_VOLUME_DOWN>;
         };
+
 
         layer_6 {
             bindings = <
@@ -157,11 +150,9 @@
                       &trans &trans &trans &trans   &trans &trans &trans
             >;
 
-            sensor-bindings = <
-                &tab_slide
-                &scroll_up_down
-                &scroll_up_down
-            >;
+          sensor-bindings =
+                <&scroll_up_down>,
+                <&inc_dec_kp C_VOLUME_UP C_VOLUME_DOWN>;
         };
     };
 };
