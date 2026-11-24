@@ -1,10 +1,21 @@
-if SHIELD_GRIDFLEX_RIGHT
+if SHIELD_GRIDFLEX_LEFT
 
 config ZMK_KEYBOARD_NAME
     default "GridFlex"
 
 config ZMK_SPLIT_ROLE_CENTRAL
     default y
+
+endif
+
+if SHIELD_GRIDFLEX_LEFT || SHIELD_GRIDFLEX_RIGHT
+
+config ZMK_SPLIT
+    default y
+
+endif
+
+if SHIELD_GRIDFLEX_RIGHT
 
 if ZMK_DISPLAY
 
@@ -34,10 +45,3 @@ endchoice
 endif # LVGL
 
 endif # SHIELD_GRIDFLEX_RIGHT
-
-if SHIELD_GRIDFLEX_LEFT || SHIELD_GRIDFLEX_RIGHT
-
-config ZMK_SPLIT
-    default y
-
-endif
