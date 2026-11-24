@@ -6,8 +6,8 @@ manifest:
   remotes:
     - name: cormoran
       url-base: https://github.com/cormoran
-    - name: kureyakey
-      url-base: https://github.com/kureyakey
+    - name: pukuhei
+      url-base: https://github.com/pukuhei
     projects:
     - name: zmk-west-commands
       import: true
