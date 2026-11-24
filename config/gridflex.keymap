@@ -9,14 +9,12 @@
 #include <behaviors/runtime_macro.dtsi>
 #include <behaviors/runtime-sensor-rotate.dtsi>
 
-
 &mouse_runtime_input_processor {
     temp-layer-enabled;
     temp-layer = <1>;
     temp-layer-activation-delay-ms = <0>;
     temp-layer-deactivation-delay-ms = <400>;
 };
-
 
 &scroll_runtime_input_processor {
     inertia-enabled;
@@ -25,7 +23,6 @@
     inertia-decay-percent = <3>;
     inertia-fast-threshold = <0>;
 };
-
 
 / {
     encoder_runtime_input_processor: encoder_runtime_input_processor {
@@ -92,24 +89,14 @@
     };
 
     keymap {
-
-    keymap {
         compatible = "zmk,keymap";
 
         default_layer {
-            // -----------------------------------------------------------------------------------------
-            // | TAB |  Q  |  W  |  E  |  R  |  T  | SW1 |         |  Y  |  U   |  I  |  O  |  P  | BS |
-            // | CTRL|  A  |  S  |  D  |  F  |  G  | SW2 |         |  H  |  J   |  K  |  L  |  `  | [ |
-            // |SHIFT|  Z  |  X  |  C  |  V  |  B  | SW3 |         |  N  |  M   |  ,  |  .  |  /  | ] |
-            //                   | WIN | ALT |SPACE| SW4 |         | BS | ENT | DEL |           
-
-
             bindings = <
-
-&kp TAB         &kp Q    &kp W    &kp E    &kp R    &kp T             &kp A                                   &kp Y          &kp U   &kp I   &kp O   &kp P     &kp BACKSPACE
-&kp LCTRL       &kp A    &kp S    &kp D    &kp F    &kp G             &kp LS(LG(KP_NUMBER_4))    &kp B        &kp H          &kp J   &kp K   &kp L   &kp SQT   &kp LEFT_BRACKET 
-&kp LEFT_SHIFT  &kp Z    &kp X    &lt_repeat 6 C    &lt_repeat 5 V    &lt_repeat 4 B             &kp C        &kp N          &kp M   &kp COMMA  &kp DOT  &kp SLASH  &kp RIGHT_BRACKET
-       &trans   &trans  &lt_repeat 3 LEFT_WIN  &lt_repeat 2 LEFT_ALT  &lt_repeat 1 SPACE         &kp D        &kp BACKSPACE  &kp ENTER  &kp DEL
+&kp TAB         &kp Q    &kp W    &kp E             &kp R             &kp T             &kp A                      &kp Y          &kp U      &kp I      &kp O    &kp P      &kp BACKSPACE
+&kp LCTRL       &kp A    &kp S    &kp D             &kp F             &kp G             &kp LS(LG(KP_NUMBER_4))    &kp H          &kp J      &kp K      &kp L    &kp SQT    &kp LEFT_BRACKET
+&kp LEFT_SHIFT  &kp Z    &kp X    &lt_repeat 6 C    &lt_repeat 5 V    &lt_repeat 4 B    &kp C                      &kp N          &kp M      &kp COMMA  &kp DOT  &kp SLASH  &kp RIGHT_BRACKET
+                                  &lt_repeat 3 LEFT_WIN  &lt_repeat 2 LEFT_ALT  &lt_repeat 1 SPACE  &kp D          &kp BACKSPACE  &kp ENTER  &kp DEL
             >;
 
             sensor-bindings = <
@@ -120,17 +107,11 @@
         };
 
         layer_1 {
-            // -----------------------------------------------------------------------------------------
-            // |     |     |     |     |     |     |     |        |     |     |      |     |      |     |
-            // |     |     |     |     |     |     |     |        |     |     |      |     |      |     |
-            // |     |     |     |     |     |     |     |        |     |     |      |     |      |     |
-            //                   |     |     |     |     |        |     |     |      | 
-
             bindings = <
-&trans   &trans   &trans   &trans    &trans   &trans   &trans                    &trans   &trans   &trans   &trans   &trans  &trans
-&trans   &trans   &trans   &trans    &trans   &trans   &trans                    &trans   &trans   &trans   &trans   &trans  &trans
-&trans   &trans   &trans   &trans    &trans   &trans   &trans                    &trans   &trans   &trans   &trans   &trans  &trans
-         &trans   &trans   &trans    &trans   &trans   &trans                    &trans   &trans   &trans 
+&trans &trans &trans &trans &trans &trans &trans   &trans &trans &trans &trans &trans &trans
+&trans &trans &trans &trans &trans &trans &trans   &trans &trans &trans &trans &trans &trans
+&trans &trans &trans &trans &trans &trans &trans   &trans &trans &trans &trans &trans &trans
+                      &trans &trans &trans &trans   &trans &trans &trans
             >;
 
             sensor-bindings = <
@@ -141,35 +122,22 @@
         };
 
         layer_2 {
-           // -----------------------------------------------------------------------------------------
-            // |     |     |     |     |     |     |     |        |     |     |      |     |      |     |
-            // |     |     |     |     |     |     |     |        |     |     |      |     |      |     |
-            // |     |     |     |     |     |     |     |        |     |     |      |     |      |     |
-            //                   |     |     |     |     |        |     |     |      | 
-
             bindings = <
-&trans   &trans   &trans   &trans    &trans   &trans   &trans                    &trans   &trans   &trans   &trans   &trans  &trans
-&trans   &trans   &trans   &trans    &trans   &trans   &trans                    &trans   &trans   &trans   &trans   &trans  &trans
-&trans   &trans   &trans   &trans    &trans   &trans   &trans                    &trans   &trans   &trans   &trans   &trans  &trans
-         &trans    &trans  &trans    &trans   &trans   &trans                    &trans   &trans   &trans 
+&trans &trans &trans &trans &trans &trans &trans   &trans &trans &trans &trans &trans &trans
+&trans &trans &trans &trans &trans &trans &trans   &trans &trans &trans &trans &trans &trans
+&trans &trans &trans &trans &trans &trans &trans   &trans &trans &trans &trans &trans &trans
+                      &trans &trans &trans &trans   &trans &trans &trans
             >;
-
 
             sensor-bindings = <&scroll_up_down>;
         };
 
         layer_3 {
-            // -----------------------------------------------------------------------------------------
-            // |     |     |     |     |     |     |     |        |     |     |      |     |      |     |
-            // |     |     |     |     |     |     |     |        |     |     |      |     |      |     |
-            // |     |     |     |     |     |     |     |        |     |     |      |     |      |     |
-            //                   |     |     |     |     |        |     |     |      | 
-
             bindings = <
-&trans   &trans   &trans   &trans    &trans   &trans   &trans                    &trans   &trans   &trans   &trans   &trans  &trans
-&trans   &trans   &trans   &trans    &trans   &trans   &trans                    &trans   &trans   &trans   &trans   &trans  &trans
-&trans   &trans   &trans   &trans    &trans   &trans   &trans                    &trans   &trans   &trans   &trans   &trans  &trans
-         &trans    &trans  &trans    &trans   &trans   &trans                    &trans   &trans   &trans 
+&trans &trans &trans &trans &trans &trans &trans   &trans &trans &trans &trans &trans &trans
+&trans &trans &trans &trans &trans &trans &trans   &trans &trans &trans &trans &trans &trans
+&trans &trans &trans &trans &trans &trans &trans   &trans &trans &trans &trans &trans &trans
+                      &trans &trans &trans &trans   &trans &trans &trans
             >;
 
             sensor-bindings = <
@@ -180,17 +148,11 @@
         };
 
         layer_4 {
-            // -----------------------------------------------------------------------------------------
-            // |     |     |     |     |     |     |     |        |     |     |      |     |      |     |
-            // |     |     |     |     |     |     |     |        |     |     |      |     |      |     |
-            // |     |     |     |     |     |     |     |        |     |     |      |     |      |     |
-            //                   |     |     |     |     |        |     |     |      | 
-
             bindings = <
-&trans   &trans   &trans   &trans    &trans   &trans   &trans                    &trans   &trans   &trans   &trans   &trans  &trans
-&trans   &trans   &trans   &trans    &trans   &trans   &trans                    &trans   &trans   &trans   &trans   &trans  &trans
-&trans   &trans   &trans   &trans    &trans   &trans   &trans                    &trans   &trans   &trans   &trans   &trans  &trans
-         &trans    &trans   &trans    &trans   &trans   &trans                    &trans   &trans   &trans 
+&trans &trans &trans &trans &trans &trans &trans   &trans &trans &trans &trans &trans &trans
+&trans &trans &trans &trans &trans &trans &trans   &trans &trans &trans &trans &trans &trans
+&trans &trans &trans &trans &trans &trans &trans   &trans &trans &trans &trans &trans &trans
+                      &trans &trans &trans &trans   &trans &trans &trans
             >;
 
             sensor-bindings = <
@@ -201,19 +163,12 @@
         };
 
         layer_5 {
-            // -----------------------------------------------------------------------------------------
-            // |     |     |     |     |     |     |     |        |     |     |      |     |      |     |
-            // |     |     |     |     |     |     |     |        |     |     |      |     |      |     |
-            // |     |     |     |     |     |     |     |        |     |     |      |     |      |     |
-            //                   |     |     |     |     |        |     |     |      | 
-
             bindings = <
-&trans   &trans   &trans   &trans    &trans   &trans   &trans                    &trans   &trans   &trans   &trans   &trans  &trans
-&trans   &trans   &trans   &trans    &trans   &trans   &trans                    &trans   &trans   &trans   &trans   &trans  &trans
-&trans   &trans   &trans   &trans    &trans   &trans   &trans                    &trans   &trans   &trans   &trans   &trans  &trans
-         &trans    &trans  &trans    &trans   &trans   &trans                    &trans   &trans   &trans 
+&trans &trans &trans &trans &trans &trans &trans   &trans &trans &trans &trans &trans &trans
+&trans &trans &trans &trans &trans &trans &trans   &trans &trans &trans &trans &trans &trans
+&trans &trans &trans &trans &trans &trans &trans   &trans &trans &trans &trans &trans &trans
+                      &trans &trans &trans &trans   &trans &trans &trans
             >;
-
 
             sensor-bindings = <
                 &tab_slide
@@ -223,19 +178,12 @@
         };
 
         layer_6 {
-            // -----------------------------------------------------------------------------------------
-            // |     |     |     |     |     |     |     |        |     |     |      |     |      |     |
-            // |     |     |     |     |     |     |     |        |     |     |      |     |      |     |
-            // |     |     |     |     |     |     |     |        |     |     |      |     |      |     |
-            //                   |     |     |     |     |        |     |     |      | 
-
             bindings = <
-&trans   &trans   &trans   &trans    &trans   &trans   &trans                    &trans   &trans   &trans   &trans   &trans  &trans
-&trans   &trans   &trans   &trans    &trans   &trans   &trans                    &trans   &trans   &trans   &trans   &trans  &trans
-&trans   &trans   &trans   &trans    &trans   &trans   &trans                    &trans   &trans   &trans   &trans   &trans  &trans
-         &trans    &trans  &trans    &trans   &trans   &trans                    &trans   &trans   &trans 
+&trans &trans &trans &trans &trans &trans &trans   &trans &trans &trans &trans &trans &trans
+&trans &trans &trans &trans &trans &trans &trans   &trans &trans &trans &trans &trans &trans
+&trans &trans &trans &trans &trans &trans &trans   &trans &trans &trans &trans &trans &trans
+                      &trans &trans &trans &trans   &trans &trans &trans
             >;
-
 
             sensor-bindings = <
                 &tab_slide
