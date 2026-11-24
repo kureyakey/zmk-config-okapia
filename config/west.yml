@@ -1,59 +1,47 @@
 manifest:
-  version: 1.2
-  defaults:
-    remote: cormoran
-    revision: main
   remotes:
+    - name: zmkfirmware
+      url-base: https://github.com/zmkfirmware
     - name: cormoran
       url-base: https://github.com/cormoran
-    - name: pukuhei
-      url-base: https://github.com/pukuhei
+    - name: badjeff
+      url-base: https://github.com/badjeff
+    - name: caksoylar
+      url-base: https://github.com/caksoylar
+    - name: kureyakey
+      url-base: https://github.com/kureyakey
+    - name: sekigon-gonnoc
+      url-base: https://github.com/sekigon-gonnoc
+
+    
   projects:
-    - name: zmk-west-commands
-      import: true
     - name: zmk
-      revision: main+dya
-      clone-depth: 1
-      import:
-        file: app/west.yml
-    - name: zephyr
-      revision: v4.1.0+zmk-fixes+nrf-half-duplex-uart
-      clone-depth: 1
-      import:
-        name-blocklist:
-          - ci-tools
-          - hal_altera
-          - hal_cypress
-          - hal_infineon
-          - hal_microchip
-          - hal_nxp
-          - hal_openisa
-          - hal_xtensa
-          - hal_st
-          - hal_ti
-          - loramac-node
-          - mcuboot
-          - mcumgr
-          - net-tools
-          - openthread
-          - edtt
-          - trusted-firmware-m
-    - name: zmk-driver-pmw3610-with-custom-studio-rpc
+      remote: cormoran          
+      revision: v0.3-branch+dya
+      import: app/west.yml
     - name: zmk-module-ble-management
+      remote: cormoran
+      revision: zmk-v0.3.0.0
     - name: zmk-module-battery-history
+      remote: cormoran
+      revision: main
     - name: zmk-module-settings-rpc
+      remote: cormoran
+      revision: main
     - name: zmk-module-runtime-input-processor
+      remote: cormoran
+      revision: zmk-v0.3.0.0
     - name: zmk-behavior-runtime-sensor-rotate
-    - name: zmk-feature-input-stream
-    - name: zmk-feature-module-physical-layout
-    - name: zmk-feature-custom-settings
-    - name: zmk-feature-runtime-combo
-    - name: zmk-feature-runtime-macro
-    - name: zmk-feature-fast-keymap
-    - name: zmk-feature-watchdog
-    - name: zmk-feature-device-info
-    - name: zmk-tom-oled
-      remote: pukuhei
-      revision: da64fba438d6a4284bb8a1d09bbd5f1fa872b0a0
+      remote: cormoran
+      revision: zmk-v0.3.0.0
+    - name: zmk-feature-non-lipo-battery-management
+      remote: kureyakey
+      revision: main
+    - name: zmk-pmw3610-driver
+      remote: badjeff
+      revision: main
+    - name: zmk-rgbled-widget
+      remote: caksoylar
+      revision: v0.3
   self:
     path: config
