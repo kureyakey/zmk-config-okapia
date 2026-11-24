@@ -12,6 +12,6 @@ include:
     cmake-args: -DCONFIG_ZMK_BLE_CLEAR_BONDS_ON_START=y
     artifact-name: gridflex_left-bluetooth-reset
   - board: xiao_ble//zmk
-    shield: gridflex_right tom_oled tom_oled_180
+    shield: gridflex_right tom_oled tom_oled
     cmake-args: -DCONFIG_ZMK_BLE_CLEAR_BONDS_ON_START=y
     artifact-name: gridflex_right-bluetooth-reset
