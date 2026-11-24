@@ -62,6 +62,16 @@
 
 / {
     behaviors {
+        lt_repeat: lt_repeat {
+            compatible = "zmk,behavior-hold-tap";
+            label = "LT_REPEAT";
+            #binding-cells = <2>;
+            bindings = <&mo>, <&kp>;
+            flavor = "hold-preferred";
+            tapping-term-ms = <200>;
+            quick-tap-ms = <200>;
+        };
+
         scroll_up_down: behavior_sensor_rotate_mouse_wheel_up_down {
             compatible = "zmk,behavior-runtime-sensor-rotate";
             label = "ENCODER_MSC_DOWN_UP";
@@ -80,6 +90,8 @@
             tap-ms = <20>;
         };
     };
+
+    keymap {
 
     keymap {
         compatible = "zmk,keymap";
