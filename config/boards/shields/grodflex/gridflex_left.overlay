@@ -41,10 +41,6 @@
     kscan = <&kscan_composite>;
 };
 
-&non_lipo_battery {
-    io-channels = <&adc 0>;
-};
-
 
 &left_encoder {
     status = "okay";
