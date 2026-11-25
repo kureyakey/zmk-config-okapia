@@ -49,6 +49,7 @@ layers:
   - BACKSPACE
   - ENTER
   - DEL
+  - ENTER
   '1':
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -98,6 +99,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
+  - ENTER
   '2':
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -147,6 +149,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
+  - ENTER
   '3':
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -196,6 +199,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
+  - ENTER
   '4':
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -245,6 +249,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
+  - ENTER
   '5':
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -294,6 +299,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
+  - ENTER
   '6':
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -343,3 +349,4 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
+  - ENTER
