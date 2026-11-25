@@ -69,6 +69,7 @@
 &kp LCTRL       &kp A    &kp S    &kp D             &kp F             &kp G             &kp B                      &kp H          &kp J      &kp K      &kp L    &kp SQT    &kp LEFT_BRACKET
 &kp LEFT_SHIFT  &kp Z    &kp X    &lt 6 C           &lt 5 V      &lt 4 B                &kp C                      &kp N          &kp M      &kp COMMA  &kp DOT  &kp SLASH  &kp RIGHT_BRACKET
                &trans    &trans   &lt 3 INT_HENKAN  &lt 2 SPACE  &lt 1 INT_MUHENKAN     &kp D                      &kp BACKSPACE  &kp ENTER  &kp DEL
+&kp ENTER
             >;
 
             sensor-bindings =
@@ -82,6 +83,7 @@
 &trans &trans &trans &trans &trans &trans &trans   &trans &trans &trans &trans &trans &trans
 &trans &trans &trans &trans &trans &trans &trans   &trans &trans &trans &trans &trans &trans
        &trans &trans&trans &trans &trans &trans   &trans &trans &trans
+&kp ENTER
             >;
 
             sensor-bindings =
@@ -95,6 +97,7 @@
 &trans &trans &trans &trans &trans &trans &trans   &trans &trans &trans &trans &trans &trans
 &trans &trans &trans &trans &trans &trans &trans   &trans &trans &trans &trans &trans &trans
        &trans &trans &trans &trans &trans &trans   &trans &trans &trans
+&kp ENTER
             >;
 
             sensor-bindings =
@@ -108,6 +111,7 @@
 &trans &trans &trans &trans &trans &trans &trans   &trans &trans &trans &trans &trans &trans
 &trans &trans &trans &trans &trans &trans &trans   &trans &trans &trans &trans &trans &trans
        &trans &trans  &trans &trans &trans &trans   &trans &trans &trans
+&kp ENTER
             >;
 
             sensor-bindings =
@@ -121,6 +125,7 @@
 &trans &trans &trans &trans &trans &trans &trans   &trans &trans &trans &trans &trans &trans
 &trans &trans &trans &trans &trans &trans &trans   &trans &trans &trans &trans &trans &trans
        &trans &trans &trans &trans &trans &trans   &trans &trans &trans
+&kp ENTER
             >;
 
            sensor-bindings =
@@ -134,6 +139,7 @@
 &trans &trans &trans &trans &trans &trans &trans   &trans &trans &trans &trans &trans &trans
 &trans &trans &trans &trans &trans &trans &trans   &trans &trans &trans &trans &trans &trans
        &trans &trans  &trans &trans &trans &trans   &trans &trans &trans
+&kp ENTER
             >;
 
            sensor-bindings =
@@ -148,6 +154,7 @@
 &trans &trans &trans &trans &trans &trans &trans   &trans &trans &trans &trans &trans &trans
 &trans &trans &trans &trans &trans &trans &trans   &trans &trans &trans &trans &trans &trans
        &trans &trans  &trans &trans &trans &trans   &trans &trans &trans
+&kp ENTER
             >;
 
           sensor-bindings =
