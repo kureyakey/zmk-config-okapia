@@ -71,7 +71,8 @@
         x-input-code = <0>;
         y-input-code = <1>;
         cpi = <400>;
-        invert-y;
+        swap-xy;
+        invert-x;
         force-awake;
         wakeup-source;
     };
