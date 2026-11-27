@@ -72,9 +72,7 @@
 &kp ENTER
             >;
 
-            sensor-bindings =
-                <&scroll_up_down>,
-                <&inc_dec_kp C_VOLUME_UP C_VOLUME_DOWN>;
+            sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp PG_UP PG_DN &inc_dec_kp RIGHT LEFT>;
         };
 
         layer_1 {
@@ -86,9 +84,7 @@
 &kp ENTER
             >;
 
-            sensor-bindings =
-                <&scroll_up_down>,
-                <&inc_dec_kp C_VOLUME_UP C_VOLUME_DOWN>;
+            sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp PG_UP PG_DN &inc_dec_kp RIGHT LEFT>;
         };
 
         layer_2 {
@@ -100,9 +96,7 @@
 &kp ENTER
             >;
 
-            sensor-bindings =
-                <&scroll_up_down>,
-                <&inc_dec_kp C_VOLUME_UP C_VOLUME_DOWN>;
+            sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp PG_UP PG_DN &inc_dec_kp RIGHT LEFT>;
         };
 
         layer_3 {
@@ -114,9 +108,7 @@
 &kp ENTER
             >;
 
-            sensor-bindings =
-                <&scroll_up_down>,
-                <&inc_dec_kp C_VOLUME_UP C_VOLUME_DOWN>;
+            sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp PG_UP PG_DN &inc_dec_kp RIGHT LEFT>;
         };
 
         layer_4 {
@@ -128,9 +120,7 @@
 &kp ENTER
             >;
 
-           sensor-bindings =
-                <&scroll_up_down>,
-                <&inc_dec_kp C_VOLUME_UP C_VOLUME_DOWN>;
+           sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp PG_UP PG_DN &inc_dec_kp RIGHT LEFT>;
         };
 
         layer_5 {
@@ -142,9 +132,7 @@
 &kp ENTER
             >;
 
-           sensor-bindings =
-                <&scroll_up_down>,
-                <&inc_dec_kp C_VOLUME_UP C_VOLUME_DOWN>;
+           sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp PG_UP PG_DN &inc_dec_kp RIGHT LEFT>;
         };
 
 
@@ -157,9 +145,7 @@
 &kp ENTER
             >;
 
-          sensor-bindings =
-                <&scroll_up_down>,
-                <&inc_dec_kp C_VOLUME_UP C_VOLUME_DOWN>;
+          sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp PG_UP PG_DN &inc_dec_kp RIGHT LEFT>;
         };
     };
 };
