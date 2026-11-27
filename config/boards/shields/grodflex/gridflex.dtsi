@@ -109,14 +109,15 @@ RC(4,0)
    };
 
 
+    vbatt: vbatt {
+        // Disable default battery monitoring
+        status = "disabled";
+    };
     non_lipo_battery: non_lipo_battery {
         compatible = "zmk,non-lipo-battery";
         io-channels = <&adc 0>;
     };
 
-    vbatt {
-        status = "disabled";
-    };
 
     left_encoder_1: encoder_left_1 {
         compatible = "alps,ec11";
