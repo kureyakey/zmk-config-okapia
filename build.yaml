@@ -19,17 +19,9 @@
 ---
 include:
   - board: xiao_ble//zmk
-    shield: gridflex_right tom_oled
+    shield: gridflex_right dongle_display
     snippet: studio-rpc-usb-uart
   - board: xiao_ble//zmk
     shield: gridflex_left
   - board: xiao_ble//zmk
     shield: settings_reset
-  - board: xiao_ble//zmk
-    shield: gridflex_right tom_oled
-    cmake-args: -DCONFIG_ZMK_BLE_CLEAR_BONDS_ON_START=y
-    artifact-name: gridflex_R-bluetooth-reset
-  - board: xiao_ble//zmk
-    shield: gridflex_left
-    cmake-args: -DCONFIG_ZMK_BLE_CLEAR_BONDS_ON_START=y
-    artifact-name: gridflex_L-bluetooth-reset
