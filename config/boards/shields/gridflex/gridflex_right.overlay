@@ -8,27 +8,8 @@
 / {
     chosen {
         zmk,kscan = &kscan0;
-        zmk,physical-layout = &default_layout;
+        zmk,physical-layout = &gridflex_physical_layout;
         zephyr,display = &oled;
-    };
-
-     kscan0: kscan {
-        compatible = "zmk,kscan-gpio-matrix";
-        label = "KSCAN";
-        diode-direction = "col2row";
-        row-gpios
-            = <&xiao_d 1 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>
-            , <&xiao_d 2 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>
-            , <&xiao_d 3 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>
-            , <&xiao_d 4 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>
-            ;
-        col-gpios = <&xiao_d 5 GPIO_ACTIVE_HIGH>
-              , <&xiao_d 6 GPIO_ACTIVE_HIGH>
-              , <&gpio0 15 GPIO_ACTIVE_HIGH>
-              , <&gpio0 19 GPIO_ACTIVE_HIGH>
-              , <&gpio1 1 GPIO_ACTIVE_HIGH>
-              , <&gpio0 9 GPIO_ACTIVE_HIGH>
-              ;
     };
 
     trackball_listener: trackball_listener {
@@ -38,11 +19,20 @@
     };
 };
 
+&kscan0 {
+    col-gpios
+        = <&xiao_d 5 GPIO_ACTIVE_HIGH>
+        , <&xiao_d 6 GPIO_ACTIVE_HIGH>
+        , <&gpio0 15 GPIO_ACTIVE_HIGH>
+        , <&gpio0 19 GPIO_ACTIVE_HIGH>
+        , <&gpio1 1 GPIO_ACTIVE_HIGH>
+        , <&gpio0 9 GPIO_ACTIVE_HIGH>
+        ;
+};
+
 &default_transform {
     col-offset = <6>;
 };
-
-
 
 &spi1 {
     status = "okay";
@@ -58,6 +48,9 @@
         reg = <0>;
         spi-max-frequency = <2000000>;
         irq-gpios = <&gpio1 15 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>;
+        evt-type = <INPUT_EV_REL>;
+        x-input-code = <INPUT_REL_X>;
+        y-input-code = <INPUT_REL_Y>;
         cpi = <400>;
         swap-xy;
         invert-x;
@@ -79,14 +72,15 @@
 
 // 右手OLED用I2C設定
 &pinctrl {
-    i2c0_default: i2c0_default {
+    oled_i2c_default: oled_i2c_default {
         group1 {
             psels = <NRF_PSEL(TWIM_SDA, 1, 7)>,
                     <NRF_PSEL(TWIM_SCL, 1, 5)>;
+            bias-pull-up;
         };
     };
 
-    i2c0_sleep: i2c0_sleep {
+    oled_i2c_sleep: oled_i2c_sleep {
         group1 {
             psels = <NRF_PSEL(TWIM_SDA, 1, 7)>,
                     <NRF_PSEL(TWIM_SCL, 1, 5)>;
@@ -115,8 +109,6 @@
     };
 };
 
-
-
 &i2c1 {
     status = "disabled";
 };
@@ -143,5 +135,6 @@
         prechargep = <0x22>;
     };
 };
+
 &xiao_serial { status = "disabled"; };
-&uart0 { status = "disabled";};
+&uart0 { status = "disabled"; };
