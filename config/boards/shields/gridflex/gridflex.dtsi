@@ -1,19 +1,27 @@
+#include <dt-bindings/gpio/gpio.h>
 #include <dt-bindings/zmk/matrix_transform.h>
 #include <physical_layouts.dtsi>
 
+/* D16 / P0.31 / BAT / AIN7 */
+#define P0_31_GPIOS(flags) <&gpio0 31 flags>
+#define P0_31_PSEL(fun) NRF_PSEL(fun, 0, 31)
+#define XIAO_D16_ADC_CHANNEL <&adc 7>
+
+#define XIAO_D0_ADC_CHANNEL <&adc 0>
+#define BATTERY_CHANNEL XIAO_D0_ADC_CHANNEL
+
 / {
     chosen {
-        zmk,physical-layout = &gridflex_physical_layout;
-        zmk,battery = &non_lipo_battery;
+        zmk,battery = &vbatt;
     };
 
-    gridflex_physical_layout: gridflex_physical_layout {
+    default_layout: default_layout {
         compatible = "zmk,physical-layout";
-        display-name = "Default";
+        display-name = "default";
         transform = <&default_transform>;
         kscan = <&kscan0>;
 
-        keys  //                     w   h    x    y     rot    rx    ry
+         keys  //                     w   h    x    y     rot    rx    ry
             = <&key_physical_attrs 100 100    0    0       0     0     0>
             , <&key_physical_attrs 100 100  100    0       0     0     0>
             , <&key_physical_attrs 100 100  200    0       0     0     0>
@@ -78,7 +86,7 @@
             ;
     };
 
-    default_transform: keymap_transform_0 {
+    default_transform: default_transform {
         compatible = "zmk,matrix-transform";
         columns = <13>;
         rows = <5>;
@@ -90,34 +98,6 @@ RC(3,3) RC(3,4) RC(3,0) RC(3,1) RC(3,2)         RC(3,6)   RC(3,7) RC(3,8) RC(3,9
 RC(4,0)
         >;
     };
-
-    kscan0: kscan {
-        compatible = "zmk,kscan-gpio-matrix";
-        label = "KSCAN";
-        diode-direction = "col2row";
-        row-gpios
-            = <&xiao_d 1 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>
-            , <&xiao_d 2 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>
-            , <&xiao_d 3 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>
-            , <&xiao_d 4 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>
-            ;
-    };
-
-  trackball_listener: trackball_listener {
-      compatible = "zmk,input-listener";
-      status = "disabled";
-   };
-
-
-    vbatt: vbatt {
-        // Disable default battery monitoring
-        status = "disabled";
-    };
-    non_lipo_battery: non_lipo_battery {
-        compatible = "zmk,non-lipo-battery";
-        io-channels = <&adc 0>;
-    };
-
 
     left_encoder_1: encoder_left_1 {
         compatible = "alps,ec11";
@@ -150,6 +130,16 @@ RC(4,0)
     };
 };
 
+    vbatt: vbatt {
+      compatible = "zmk,battery-voltage-divider";
+      io-channels = BATTERY_CHANNEL;
+      output-ohms = <470000>;
+      full-ohms = <(1000000 + 470000)>;
+      // Single AAA cell voltage after scaling the P0.02 / AIN0 divider reading back to pack voltage.
+      mv-to-pct-thresholds = <900 1000 1100 1160 1220 1280 1340 1400 1460 1530 1600>;
+   };
+};
+
 &adc {
-    status = "okay";
+  status = "okay";
 };
