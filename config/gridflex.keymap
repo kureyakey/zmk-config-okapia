@@ -1,66 +1,93 @@
-#include <input/processors.dtsi>
-#include <input/processors/runtime-input-processor.dtsi>
-#include <behaviors/runtime-sensor-rotate.dtsi>
-#include <behaviors/battery_history_request.dtsi>
 #include <behaviors.dtsi>
 #include <dt-bindings/zmk/bt.h>
 #include <dt-bindings/zmk/keys.h>
+#include <dt-bindings/zmk/outputs.h>
 #include <dt-bindings/zmk/pointing.h>
+#include <zephyr/dt-bindings/input/input-event-codes.h>
+#include <input/processors/runtime-input-processor.dtsi>
+#include <behaviors/runtime-input-processor.dtsi>
+#include <behaviors/runtime_macro.dtsi>
+#include <behaviors/runtime-sensor-rotate.dtsi>
 
-&mt {
-    flavor = "balanced";
-    quick-tap-ms = <0>;
+&mouse_runtime_input_processor {
+    temp-layer-enabled;
+    temp-layer = <1>;
+    temp-layer-activation-delay-ms = <0>;
+    temp-layer-deactivation-delay-ms = <400>;
 };
 
+// 慣性スクロール：スクロール層でボールを転がして離すと、だんだん遅くなりながら続く。
+// macOSのトラックパッドに合わせる：少しでも転がせば出る（しきい値は最小の1）。
+// 10msごとに出し、速さを10msごとに3%減らす（時定数約0.33秒。macOSのトラックパッドの0.5秒より短め）。
+// 速いときに出力を倍にする高速モードは、段差が大きくなるので切っている。
+// 強さはZMK Studioでも変えられる（Studioで保存した値がこちらより優先）。
+&scroll_runtime_input_processor {
+    inertia-enabled;
+    inertia-threshold = <1>;
+    inertia-interval-ms = <10>;
+    inertia-decay-percent = <3>;
+    inertia-fast-threshold = <0>;
+};
+
+// エンコーダのスクロール（&msc）にも慣性を付ける。トラックボールとは別の処理にして、
+// Studioでは "encoder" として別に調整できる。速さは変えない（1/1）。
+// 1クリックずつの操作では出ないように、しきい値は3（続けて素早く回したときだけ）。
+// 流れる量はトラックボールより控えめにする（10msごとに6%減、時定数約0.16秒）。
+/ {
+    encoder_runtime_input_processor: encoder_runtime_input_processor {
+        compatible = "zmk,input-processor-runtime";
+        processor-label = "encoder";
+        type = <INPUT_EV_REL>;
+        x-codes = <INPUT_REL_HWHEEL>;
+        y-codes = <INPUT_REL_WHEEL>;
+        scale-multiplier = <1>;
+        scale-divisor = <1>;
+        rotation-degrees = <0>;
+        track-remainders;
+
+        temp-layer-transparent-behavior = <&trans>;
+        temp-layer-kp-behavior = <&kp>;
+        temp-layer-keep-keycodes = <LEFT_CONTROL LEFT_SHIFT LEFT_ALT LEFT_GUI RIGHT_CONTROL RIGHT_SHIFT RIGHT_ALT RIGHT_GUI>;
+
+        inertia-enabled;
+        inertia-threshold = <3>;
+        inertia-interval-ms = <10>;
+        inertia-decay-percent = <6>;
+        inertia-fast-threshold = <0>;
+
+        #input-processor-cells = <0>;
+    };
+};
+
+&msc_input_listener {
+    input-processors = <&encoder_runtime_input_processor>;
+};
+
+#undef ZMK_POINTING_DEFAULT_SCRL_VAL
+#define ZMK_POINTING_DEFAULT_SCRL_VAL 80
 
 / {
-    combos { compatible = "zmk,combos"; };
-
-    macros {
-        to_layer_0: to_layer_0 {
-            compatible = "zmk,behavior-macro-one-param";
-            #binding-cells = <1>;
-            bindings = <&to 0 &macro_param_1to1 &kp MACRO_PLACEHOLDER>;
-            label = "TO_LAYER_0";
-        };
-    };
-
     behaviors {
-
-        rsr_vol: rsr_vol {
-        compatible = "zmk,behavior-runtime-sensor-rotate";
-        #sensor-binding-cells = <0>;
-        tap-ms = <20>;
-        cw-binding = <&kp C_VOL_DN>;
-        ccw-binding = <&kp C_VOL_UP>;
-    };
-
-    rsr_pg: rsr_pg {
-        compatible = "zmk,behavior-runtime-sensor-rotate";
-        #sensor-binding-cells = <0>;
-        tap-ms = <20>;
-        cw-binding = <&kp PG_UP>;
-        ccw-binding = <&kp PAGE_DOWN>;
-    };
-
-     lt_to_layer_0: lt_to_layer_0 {
-            compatible = "zmk,behavior-hold-tap";
-            label = "LAYER_TAP_TO_0";
-            bindings = <&mo>, <&to_layer_0>;
-
-            #binding-cells = <2>;
-            tapping-term-ms = <200>;
+        scroll_up_down: behavior_sensor_rotate_mouse_wheel_up_down {
+            compatible = "zmk,behavior-runtime-sensor-rotate";
+            label = "ENCODER_MSC_DOWN_UP";
+            #sensor-binding-cells = <0>;
+            cw-binding = <&msc SCRL_DOWN>;
+            ccw-binding = <&msc SCRL_UP>;
+            tap-ms = <20>;
         };
 
-        scroll_up_down: behavior_sensor_rotate_mouse_wheel_up_down {
-            compatible = "zmk,behavior-sensor-rotate";
+        tab_slide: behavior_sensor_rotate_tab_slide {
+            compatible = "zmk,behavior-runtime-sensor-rotate";
+            label = "ENCODER_TAB_SLIDE";
             #sensor-binding-cells = <0>;
-            bindings = <&msc SCRL_DOWN>, <&msc SCRL_UP>;
-
+            cw-binding = <&kp LA(LG(RIGHT_ARROW))>;
+            ccw-binding = <&kp LA(LG(LEFT_ARROW))>;
             tap-ms = <20>;
         };
     };
-    keymap {
+
+    keymap: keymap {
         compatible = "zmk,keymap";
 
         default_layer {
@@ -71,8 +98,11 @@
                &trans    &trans   &lt 3 INT_HENKAN  &lt 2 SPACE  &lt 1 INT_MUHENKAN     &kp D                      &kp BACKSPACE  &kp ENTER  &kp DEL
 &kp ENTER
             >;
-
-            sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp PG_UP PG_DN &inc_dec_kp RIGHT LEFT>;
+            sensor-bindings = <
+                &tab_slide
+                &scroll_up_down
+                &scroll_up_down
+            >;
         };
 
         layer_1 {
@@ -84,7 +114,11 @@
 &kp ENTER
             >;
 
-            sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp PG_UP PG_DN &inc_dec_kp RIGHT LEFT>;
+            sensor-bindings = <
+                &tab_slide
+                &scroll_up_down
+                &scroll_up_down
+            >;
         };
 
         layer_2 {
@@ -96,7 +130,11 @@
 &kp ENTER
             >;
 
-            sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp PG_UP PG_DN &inc_dec_kp RIGHT LEFT>;
+            sensor-bindings = <
+                &tab_slide
+                &scroll_up_down
+                &scroll_up_down
+            >;
         };
 
         layer_3 {
@@ -108,10 +146,14 @@
 &kp ENTER
             >;
 
-            sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp PG_UP PG_DN &inc_dec_kp RIGHT LEFT>;
+            sensor-bindings = <
+                &tab_slide
+                &scroll_up_down
+                &scroll_up_down
+            >;
         };
 
-        layer_4 {
+         layer_4 {
             bindings = <
 &trans &trans &trans &trans &trans &trans &trans   &trans &trans &trans &trans &trans &trans
 &trans &trans &trans &trans &trans &trans &trans   &trans &trans &trans &trans &trans &trans
@@ -120,7 +162,11 @@
 &kp ENTER
             >;
 
-           sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp PG_UP PG_DN &inc_dec_kp RIGHT LEFT>;
+            sensor-bindings = <
+                &tab_slide
+                &scroll_up_down
+                &scroll_up_down
+            >;
         };
 
         layer_5 {
@@ -131,10 +177,12 @@
        &trans &trans  &trans &trans &trans &trans   &trans &trans &trans
 &kp ENTER
             >;
-
-           sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp PG_UP PG_DN &inc_dec_kp RIGHT LEFT>;
+            sensor-bindings = <
+                &tab_slide
+                &scroll_up_down
+                &scroll_up_down
+            >;
         };
-
 
         layer_6 {
             bindings = <
@@ -145,7 +193,11 @@
 &kp ENTER
             >;
 
-          sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp PG_UP PG_DN &inc_dec_kp RIGHT LEFT>;
+            sensor-bindings = <
+                &tab_slide
+                &scroll_up_down
+                &scroll_up_down
+            >;
         };
     };
 };
