@@ -122,13 +122,15 @@
         page-offset = <0>;
         display-offset = <0>;
         multiplex-ratio = <31>;
-        segment-remap;
-        com-invdir;
+        // segment-remap;
+        // com-invdir;
         com-sequential;
         inversion-on;
         prechargep = <0x22>;
     };
 };
+
+
 
 &i2c1 {
     status = "disabled";
