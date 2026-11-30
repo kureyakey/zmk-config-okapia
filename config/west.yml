@@ -1,13 +1,16 @@
 manifest:
   version: 1.2
+
   defaults:
     remote: cormoran
     revision: main
+
   remotes:
     - name: cormoran
       url-base: https://github.com/cormoran
     - name: pukuhei
       url-base: https://github.com/pukuhei
+
   projects:
     - name: zmk-west-commands
       import: true
@@ -55,5 +58,6 @@ manifest:
     - name: zmk-tom-oled
       remote: pukuhei
       revision: da64fba438d6a4284bb8a1d09bbd5f1fa872b0a0
+
   self:
     path: config
