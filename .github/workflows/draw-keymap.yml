@@ -1,24 +1,62 @@
-name: Draw ZMK keymaps
+name: Draw gridflex keymap
+
 on:
   workflow_dispatch:
   push:
     paths:
-      - "config/*"
-      - "keymap-drawer/config.yaml"
+      - "config/*.keymap"
+      - "config/**/*.dtsi"
+      - "config/**/*.overlay"
+      - ".github/workflows/draw-keymap.yml"
+
+concurrency:
+  group: draw-keymap-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
-  draw:
-    uses: caksoylar/keymap-drawer/.github/workflows/draw-zmk.yml@main
+  draw-keymap-svg:
+    runs-on: ubuntu-latest
     permissions:
       contents: write
-    with:
-      commit_message: "[Draw] ${{ github.event.head_commit.message }}"
-      amend_commit: false
-      install_branch: "main"
-      keymap_patterns: "config/*.keymap"
-      json_path: "config"
-      config_path: keymap-drawer/config.yaml
-      output_folder: keymap-drawer
-      destination: "both"
-      parse_args: ""  # map of extra args to pass to `keymap parse`, e.g. "corne:'-l Def Lwr Rse' cradio:''"
-      draw_args: "gridflex:'-j config/gridflex.json'"
+
+    steps:
+      - name: Checkout gridflex
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+
+      - name: Checkout keymap SVG generator
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          repository: te9no/zmk-workspace
+          ref: b3e65177f7d8e4cc1685beb9dde887ac4634f67b
+          path: .keymap-svg-tools
+
+      - name: Draw keymap SVG
+        run: |
+          mkdir -p keymap-svg
+          python3 .keymap-svg-tools/scripts/generate_physical_layout_svg.py \
+            config/boards/shields/gridflex/gridflex.dtsi \
+            keymap-svg/gridflex.svg \
+            --layout default_layout \
+            --keymap config/LiTom.keymap \
+            --key-unit-px 84
+
+      - name: Commit updated SVG
+        env:
+          COMMIT_MESSAGE: "[Draw keymap-svg] ${{ github.event.head_commit.message || 'manual run' }}"
+        run: |
+          git add keymap-svg/gridflex.svg
+          if git diff --cached --quiet; then
+            echo "Keymap SVG is already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "${COMMIT_MESSAGE}"
+          git push
+
+      - name: Upload keymap SVG
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: keymap-svg
+          path: keymap-svg/LiTom.svg
+          if-no-files-found: error
