@@ -112,6 +112,14 @@
     pinctrl-names = "default", "sleep";
     clock-frequency = <100000>;
 
+    &i2c0 {
+    status = "okay";
+    compatible = "nordic,nrf-twi";
+    pinctrl-0 = <&oled_i2c_default>;
+    pinctrl-1 = <&oled_i2c_sleep>;
+    pinctrl-names = "default", "sleep";
+    clock-frequency = <100000>;
+
     oled: ssd1306@3c {
         compatible = "solomon,ssd1306";
         status = "okay";
