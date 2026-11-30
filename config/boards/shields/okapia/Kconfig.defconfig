@@ -1,7 +1,7 @@
-if SHIELD_GRIDFLEX_RIGHT
+if SHIELD_OKAPIA_RIGHT
 
 config ZMK_KEYBOARD_NAME
-    default "GridFlex"
+    default "Okapia"
 
 config ZMK_SPLIT_ROLE_CENTRAL
     default y
@@ -33,9 +33,9 @@ endchoice
 
 endif # LVGL
 
-endif # SHIELD_GRIDFLEX_RIGHT
+endif # SHIELD_OKAPIA_RIGHT
 
-if SHIELD_GRIDFLEX_LEFT || SHIELD_GRIDFLEX_RIGHT
+if SHIELD_OKAPIA_LEFT || SHIELD_OKAPIA_RIGHT
 
 config ZMK_SPLIT
     default y

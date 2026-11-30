@@ -1,4 +1,4 @@
-name: Draw gridflex keymap
+name: Draw okapia keymap
 
 on:
   workflow_dispatch:
@@ -20,7 +20,7 @@ jobs:
       contents: write
 
     steps:
-      - name: Checkout gridflex
+      - name: Checkout okapia
         uses: actions/checkout@v4
 
       - name: Checkout keymap SVG generator
@@ -34,17 +34,17 @@ jobs:
         run: |
           mkdir -p keymap-svg
           python3 .keymap-svg-tools/scripts/generate_physical_layout_svg.py \
-            config/boards/shields/gridflex/gridflex.dtsi \
-            keymap-svg/gridflex.svg \
-            --layout gridflex_physical_layout \
-            --keymap config/gridflex.keymap \
+            config/boards/shields/okapia/okapia.dtsi \
+            keymap-svg/okapia.svg \
+            --layout okapia_physical_layout \
+            --keymap config/okapia.keymap \
             --key-unit-px 84
 
       - name: Commit updated SVG
         env:
           COMMIT_MESSAGE: "[Draw keymap-svg] ${{ github.event.head_commit.message || 'manual run' }}"
         run: |
-          git add keymap-svg/gridflex.svg
+          git add keymap-svg/okapia.svg
           if git diff --cached --quiet; then
             echo "Keymap SVG is already up to date."
             exit 0
@@ -58,5 +58,5 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: keymap-svg
-          path: keymap-svg/gridflex.svg
+          path: keymap-svg/okapia.svg
           if-no-files-found: error

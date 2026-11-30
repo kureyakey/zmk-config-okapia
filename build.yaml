@@ -19,21 +19,21 @@
 ---
 include:
   - board: xiao_ble//zmk
-    shield: gridflex_right dongle_display
+    shield: okapia_right dongle_display
     snippet: studio-rpc-usb-uart
     
   - board: xiao_ble//zmk
-    shield: gridflex_left
+    shield: okapia_left
     
   - board: xiao_ble//zmk
     shield: settings_reset
     
   - board: xiao_ble//zmk
-    shield: gridflex_right
+    shield: okapia_right
     cmake-args: -DCONFIG_ZMK_BLE_CLEAR_BONDS_ON_START=y
-    artifact-name: gridflex_right-bluetooth-reset
+    artifact-name: okapia_right-bluetooth-reset
     
   - board: xiao_ble//zmk
-    shield: gridflex_left
+    shield: okapia_left
     cmake-args: -DCONFIG_ZMK_BLE_CLEAR_BONDS_ON_START=y
-    artifact-name: gridflex_left-bluetooth-reset
+    artifact-name: okapia_left-bluetooth-reset

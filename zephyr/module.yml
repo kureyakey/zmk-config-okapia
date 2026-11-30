@@ -1,4 +1,4 @@
-name: gridflex
+name: okapia
 build:
   cmake: .
   settings:

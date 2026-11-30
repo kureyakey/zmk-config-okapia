@@ -1,0 +1,12 @@
+file_format: "1"
+id: okapia
+name: Okapia
+type: shield
+url: https://github.com/kureyakey/zmk-config-okapia
+requirements:
+  - xiao_ble
+features:
+  - keys
+siblings:
+  - okapia_left
+  - okapia_right

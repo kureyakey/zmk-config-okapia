@@ -1,5 +1,0 @@
-config SHIELD_GRIDFLEX_LEFT
-    def_bool $(shields_list_contains,gridflex_left)
-
-config SHIELD_GRIDFLEX_RIGHT
-    def_bool $(shields_list_contains,gridflex_right)

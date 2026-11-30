@@ -1,0 +1,5 @@
+config SHIELD_OKAPIA_LEFT
+    def_bool $(shields_list_contains,okapia_left)
+
+config SHIELD_OKAPIA_RIGHT
+    def_bool $(shields_list_contains,okapia_right)

@@ -1,1 +1,1 @@
-# zmk-config-gridflex
+# zmk-config-okapia
