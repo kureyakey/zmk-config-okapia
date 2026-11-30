@@ -114,7 +114,7 @@
     clock-frequency = <100000>;
 
     oled: ssd1306@3c {
-        compatible = "solomon,ssd1306fb";
+        compatible = "solomon,ssd1306";
         status = "okay";
         reg = <0x3c>;
         width = <128>;
@@ -124,6 +124,8 @@
         display-offset = <0>;
         multiplex-ratio = <31>;
         com-sequential;
+        segment-remap;
+        com-invdir;
         inversion-on;
         prechargep = <0x22>;
     };
