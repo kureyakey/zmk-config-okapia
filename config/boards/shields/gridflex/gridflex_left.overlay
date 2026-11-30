@@ -45,10 +45,9 @@
         ;
 };
 
-&gridflex_physical_layout {
+&default_layout {
     kscan = <&kscan_composite>;
 };
-
 
 &left_encoder_1 {
     status = "okay";
