@@ -99,6 +99,9 @@
         x-input-code = <INPUT_REL_X>;
         y-input-code = <INPUT_REL_Y>;
         cpi = <400>;
+        swap-xy;
+        invert-x;
+        invert-y;
         force-awake;
         wakeup-source;
     };
