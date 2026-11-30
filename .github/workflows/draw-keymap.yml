@@ -21,9 +21,10 @@ jobs:
 
     steps:
       - name: Checkout gridflex
-        uses: actions/upload-artifact@v4
+        uses: actions/checkout@v4
+
       - name: Checkout keymap SVG generator
-        uses: actions/upload-artifact@v4
+        uses: actions/checkout@v4
         with:
           repository: te9no/zmk-workspace
           ref: b3e65177f7d8e4cc1685beb9dde887ac4634f67b
