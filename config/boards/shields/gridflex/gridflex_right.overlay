@@ -113,7 +113,7 @@
     clock-frequency = <100000>;
 
     oled: ssd1306@3c {
-        compatible = "solomon,ssd1306";
+        compatible = "solomon,ssd1306fb";
         status = "okay";
         reg = <0x3c>;
         width = <128>;
@@ -127,6 +127,7 @@
         prechargep = <0x22>;
     };
 };
+
 
 &i2c1 {
     status = "disabled";
