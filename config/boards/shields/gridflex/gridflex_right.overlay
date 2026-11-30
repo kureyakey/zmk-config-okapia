@@ -14,8 +14,17 @@
 
     trackball_listener: trackball_listener {
         compatible = "zmk,input-listener";
-        status = "disabled";
+        status = "okay";
         device = <&trackball>;
+        input-processors = <&mouse_runtime_input_processor>;
+
+        scroll {
+            layers = <5>;
+            input-processors = <&zip_xy_transform (INPUT_TRANSFORM_Y_INVERT)>,
+                               <&zip_xy_scaler 1 40>,
+                               <&zip_xy_to_scroll_mapper>,
+                               <&scroll_runtime_input_processor>;
+        };
     };
 };
 
@@ -34,13 +43,50 @@
     col-offset = <6>;
 };
 
+&pinctrl {
+    /* 右手 OLED 用 I2C (P1.07 = SDA, P1.05 = SCL) */
+    oled_i2c_default: oled_i2c_default {
+        group1 {
+            psels = <NRF_PSEL(TWIM_SDA, 1, 7)>,
+                    <NRF_PSEL(TWIM_SCL, 1, 5)>;
+            bias-pull-up;
+        };
+    };
+
+    oled_i2c_sleep: oled_i2c_sleep {
+        group1 {
+            psels = <NRF_PSEL(TWIM_SDA, 1, 7)>,
+                    <NRF_PSEL(TWIM_SCL, 1, 5)>;
+            low-power-enable;
+        };
+    };
+
+    /* SPI1 用 (PMW3610: 3線式半二重のため MOSI / MISO を同一ピン P1.14 に割当) */
+    spi1_default: spi1_default {
+        group1 {
+            psels = <NRF_PSEL(SPIM_SCK, 1, 13)>,
+                    <NRF_PSEL(SPIM_MOSI, 1, 14)>,
+                    <NRF_PSEL(SPIM_MISO, 1, 14)>;
+        };
+    };
+
+    spi1_sleep: spi1_sleep {
+        group1 {
+            psels = <NRF_PSEL(SPIM_SCK, 1, 13)>,
+                    <NRF_PSEL(SPIM_MOSI, 1, 14)>,
+                    <NRF_PSEL(SPIM_MISO, 1, 14)>;
+            low-power-enable;
+        };
+    };
+};
+
 &spi1 {
     status = "okay";
+    compatible = "nordic,nrf-spim";
     cs-gpios = <&gpio1 12 GPIO_ACTIVE_LOW>;
     pinctrl-0 = <&spi1_default>;
     pinctrl-1 = <&spi1_sleep>;
     pinctrl-names = "default", "sleep";
-    compatible = "nordic,nrf-spim";
 
     trackball: pd@0 {
         status = "okay";
@@ -57,55 +103,6 @@
         invert-y;
         force-awake;
         wakeup-source;
-    };
-};
-
-&trackball_listener {
-    status = "okay";
-    input-processors = <&mouse_runtime_input_processor>;
-
-    scroll {
-        layers = <5>;
-        input-processors = <&zip_xy_transform (INPUT_TRANSFORM_Y_INVERT)>, <&zip_xy_scaler 1 40>, <&zip_xy_to_scroll_mapper>, <&scroll_runtime_input_processor>;
-    };
-};
-
-// 右手OLED用I2C設定
-&pinctrl {
-    oled_i2c_default: oled_i2c_default {
-        group1 {
-            psels = <NRF_PSEL(TWIM_SDA, 1, 7)>,
-                    <NRF_PSEL(TWIM_SCL, 1, 5)>;
-            bias-pull-up;
-        };
-    };
-
-    oled_i2c_sleep: oled_i2c_sleep {
-        group1 {
-            psels = <NRF_PSEL(TWIM_SDA, 1, 7)>,
-                    <NRF_PSEL(TWIM_SCL, 1, 5)>;
-            low-power-enable;
-        };
-    };
-};
-
-// SPI設定 (PMW3610用) - SPI1を使用してI2C0との競合を回避
-&pinctrl {
-    spi1_default: spi1_default {
-        group1 {
-            psels = <NRF_PSEL(SPIM_SCK, 1, 13)>,
-                    <NRF_PSEL(SPIM_MOSI, 1, 14)>,
-                    <NRF_PSEL(SPIM_MISO, 1, 14)>;
-        };
-    };
-
-    spi1_sleep: spi1_sleep {
-        group1 {
-            psels = <NRF_PSEL(SPIM_SCK, 1, 13)>,
-                    <NRF_PSEL(SPIM_MOSI, 1, 14)>,
-                    <NRF_PSEL(SPIM_MISO, 1, 14)>;
-            low-power-enable;
-        };
     };
 };
 
