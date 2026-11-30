@@ -5,7 +5,7 @@
 / {
     chosen {
         zmk,kscan = &kscan_composite;
-        zmk,physical-layout = &gridflex_physical_layout;
+        zmk,physical-layout = &default_layout;
     };
 
     sw1_kscan: sw1_kscan {
