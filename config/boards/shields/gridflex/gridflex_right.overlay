@@ -105,11 +105,11 @@
 };
 };
 
-&i2c1 {
+&i2c0 {
     status = "disabled";
 };
 
-&i2c1 {
+&i2c0 {
     status = "okay";
     compatible = "nordic,nrf-twi";
     pinctrl-0 = <&i2c1_default>;
