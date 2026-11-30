@@ -16,12 +16,12 @@
         compatible = "zmk,input-listener";
         status = "okay";
         device = <&trackball>;
-        input-processors = <&zip_xy_transform (0)>,
+        input-processors = <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT)>,
                            <&mouse_runtime_input_processor>;
 
         scroll {
             layers = <5>;
-            input-processors = <&zip_xy_transform (0)>,
+            input-processors = <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT)>,
                                <&zip_xy_scaler 1 40>,
                                <&zip_xy_to_scroll_mapper>,
                                <&scroll_runtime_input_processor>;
