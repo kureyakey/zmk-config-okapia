@@ -7,6 +7,7 @@
 #define P0_31_PSEL(fun) NRF_PSEL(fun, 0, 31)
 #define XIAO_D16_ADC_CHANNEL <&adc 7>
 
+/* D0 / P0.02 / AIN0 */
 #define XIAO_D0_ADC_CHANNEL <&adc 0>
 #define BATTERY_CHANNEL XIAO_D0_ADC_CHANNEL
 
@@ -21,16 +22,14 @@
         transform = <&default_transform>;
         kscan = <&kscan0>;
 
-         keys  //                     w   h    x    y     rot    rx    ry
+        keys  //                     w   h    x    y     rot    rx    ry
             = <&key_physical_attrs 100 100    0    0       0     0     0>
             , <&key_physical_attrs 100 100  100    0       0     0     0>
             , <&key_physical_attrs 100 100  200    0       0     0     0>
             , <&key_physical_attrs 100 100  300    0       0     0     0>
             , <&key_physical_attrs 100 100  400    0       0     0     0>
             , <&key_physical_attrs 100 100  500    0       0     0     0>
-
             , <&key_physical_attrs 100 100  600    0       0     0     0>
-
             , <&key_physical_attrs 100 100  700    0       0     0     0>
             , <&key_physical_attrs 100 100  800    0       0     0     0>
             , <&key_physical_attrs 100 100  900    0       0     0     0>
@@ -44,9 +43,7 @@
             , <&key_physical_attrs 100 100  300  100       0     0     0>
             , <&key_physical_attrs 100 100  400  100       0     0     0>
             , <&key_physical_attrs 100 100  500  100       0     0     0>
-
             , <&key_physical_attrs 100 100  600  100       0     0     0>
-
             , <&key_physical_attrs 100 100  700  100       0     0     0>
             , <&key_physical_attrs 100 100  800  100       0     0     0>
             , <&key_physical_attrs 100 100  900  100       0     0     0>
@@ -60,9 +57,7 @@
             , <&key_physical_attrs 100 100  300  200       0     0     0>
             , <&key_physical_attrs 100 100  400  200       0     0     0>
             , <&key_physical_attrs 100 100  500  200       0     0     0>
-
             , <&key_physical_attrs 100 100  600  200       0     0     0>
-
             , <&key_physical_attrs 100 100  700  200       0     0     0>
             , <&key_physical_attrs 100 100  800  200       0     0     0>
             , <&key_physical_attrs 100 100  900  200       0     0     0>
@@ -70,19 +65,17 @@
             , <&key_physical_attrs 100 100 1100  200       0     0     0>
             , <&key_physical_attrs 100 100 1200  200       0     0     0>
 
-            , <&key_physical_attrs 100 100  100  300       0     0     0>     
+            , <&key_physical_attrs 100 100  100  300       0     0     0>
             , <&key_physical_attrs 100 100  200  300       0     0     0>
             , <&key_physical_attrs 100 100  300  300       0     0     0>
             , <&key_physical_attrs 100 100  400  300       0     0     0>
             , <&key_physical_attrs 100 100  500  300       0     0     0>
-
             , <&key_physical_attrs 100 100  600  300       0     0     0>
-
             , <&key_physical_attrs 100 100  700  300       0     0     0>
             , <&key_physical_attrs 100 100  800  300       0     0     0>
             , <&key_physical_attrs 100 100  900  300       0     0     0>
 
-            , <&key_physical_attrs 100 100 0 400 0 0 0>
+            , <&key_physical_attrs 100 100    0  400       0     0     0>
             ;
     };
 
@@ -128,17 +121,17 @@ RC(4,0)
         sensors = <&left_encoder_1 &left_encoder_2 &left_encoder_3>;
         triggers-per-rotation = <10>;
     };
-};
 
     vbatt: vbatt {
-      compatible = "zmk,battery-voltage-divider";
-      io-channels = BATTERY_CHANNEL;
-      output-ohms = <470000>;
-      full-ohms = <(1000000 + 470000)>;
-      // Single AAA cell voltage after scaling the P0.02 / AIN0 divider reading back to pack voltage.
-      mv-to-pct-thresholds = <900 1000 1100 1160 1220 1280 1340 1400 1460 1530 1600>;
-   };
+        compatible = "zmk,battery-voltage-divider";
+        io-channels = BATTERY_CHANNEL;
+        output-ohms = <470000>;
+        full-ohms = <(1000000 + 470000)>;
+        /* Single AAA cell voltage after scaling the P0.02 / AIN0 divider reading back to pack voltage. */
+        mv-to-pct-thresholds = <900 1000 1100 1160 1220 1280 1340 1400 1460 1530 1600>;
+    };
+};
 
 &adc {
-  status = "okay";
+    status = "okay";
 };
