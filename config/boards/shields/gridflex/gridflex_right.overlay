@@ -108,14 +108,13 @@
 &i2c0 {
     status = "okay";
     compatible = "nordic,nrf-twi";
-    pinctrl-0 = <&oled_i2c_default>;
-    pinctrl-1 = <&oled_i2c_sleep>;
+    pinctrl-0 = <&i2c0_default>;
+    pinctrl-1 = <&i2c0_sleep>;
     pinctrl-names = "default", "sleep";
     clock-frequency = <100000>;
 
     oled: ssd1306@3c {
-        compatible = "solomon,ssd1306";
-        status = "okay";
+        compatible = "solomon,ssd1306fb";
         reg = <0x3c>;
         width = <128>;
         height = <32>;
@@ -124,13 +123,10 @@
         display-offset = <0>;
         multiplex-ratio = <31>;
         com-sequential;
-        segment-remap;
-        com-invdir;
         inversion-on;
         prechargep = <0x22>;
     };
 };
-
 
 &i2c1 {
     status = "disabled";
