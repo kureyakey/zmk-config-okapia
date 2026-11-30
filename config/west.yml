@@ -8,8 +8,8 @@ manifest:
   remotes:
     - name: cormoran
       url-base: https://github.com/cormoran
-    - name: pukuhei
-      url-base: https://github.com/pukuhei
+    - name: englmaxi
+      url-base: https://github.com/englmaxi
 
   projects:
     - name: zmk-west-commands
@@ -55,9 +55,9 @@ manifest:
     - name: zmk-feature-fast-keymap
     - name: zmk-feature-watchdog
     - name: zmk-feature-device-info
-    - name: zmk-tom-oled
-      remote: pukuhei
-      revision: da64fba438d6a4284bb8a1d09bbd5f1fa872b0a0
+    - name: zmk-dongle-display
+      remote: englmaxi
+      revision: main
 
   self:
     path: config
