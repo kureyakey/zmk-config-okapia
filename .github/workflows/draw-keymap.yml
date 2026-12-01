@@ -182,14 +182,39 @@ jobs:
           svg_path.write_text(s, encoding="utf-8")
           EOF
 
-      - name: Commit updated SVG
+      - name: Update README.md with generated keymap SVG
         run: |
-          git add keymap-svg/okapia.svg
+          python3 - <<'EOF'
+          from pathlib import Path
+
+          readme_path = Path("README.md")
+          start_marker = "<!-- KEYMAP:START -->"
+          end_marker = "<!-- KEYMAP:END -->"
+          block = f"{start_marker}\n![Okapia Keymap](keymap-svg/okapia.svg)\n{end_marker}"
+
+          if readme_path.exists():
+              text = readme_path.read_text(encoding="utf-8")
+              if start_marker in text and end_marker in text:
+                  s_idx = text.index(start_marker)
+                  e_idx = text.index(end_marker) + len(end_marker)
+                  text = text[:s_idx] + block + text[e_idx:]
+              else:
+                  sep = "" if text.endswith("\n") else "\n"
+                  text = f"{text}{sep}\n## Keymap\n\n{block}\n"
+          else:
+              text = f"# okapia\n\n## Keymap\n\n{block}\n"
+
+          readme_path.write_text(text, encoding="utf-8")
+          EOF
+
+      - name: Commit updated SVG and README
+        run: |
+          git add keymap-svg/okapia.svg README.md
           if git diff --cached --quiet; then
-            echo "Keymap SVG is already up to date."
+            echo "Keymap SVG and README are already up to date."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "[Draw keymap-svg] Update okapia.svg"
+          git commit -m "[Draw keymap-svg] Update okapia.svg and README.md"
           git push origin HEAD:main
