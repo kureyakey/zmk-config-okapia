@@ -1,3 +1,4 @@
+cat <<'EOF' > scripts/customize_okapia_svg.py
 import html
 import json
 import re
@@ -218,3 +219,5 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+EOF
+python3 -m py_compile scripts/customize_okapia_svg.py
