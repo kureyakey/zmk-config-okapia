@@ -1,25 +1,25 @@
 <svg width="1152" height="3850" viewBox="0 0 1152 3850" class="physical-layout" xmlns="http://www.w3.org/2000/svg">
 <style>
 svg.physical-layout { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; background: #162238; color: #eef3fc; }
-.key rect { fill: #223354; stroke: #4a6491; stroke-width: 1.25; }
+.key rect { fill: #223354; stroke: #eef3fc; stroke-width: 1.25; }
 .key text { text-anchor: middle; dominant-baseline: middle; fill: #eef3fc; }
 .key .tap { font-size: 11px; font-weight: 700; }
-.key .hold, .key .matrix { font-size: 7.5px; fill: #9fb2d4; }
-.key.transparent rect { fill: #1b2944; stroke-dasharray: 4 3; }
-.key.transparent text { fill: #7b93bd; }
+.key .hold, .key .matrix { font-size: 7.5px; fill: #f97316; }
+.key.transparent rect { fill: #162238; stroke-dasharray: 4 3; }
+.key.transparent text { fill: #eef3fc; }
 .key.none rect { fill: #162238; }
-.module rect, .module circle { fill: #e8f1f2; stroke: #7ec8e3; stroke-width: 1.25; stroke-dasharray: 5 3; }
-.module-trackball circle, .module-rotary-encoder circle { fill: #1d354d; stroke: #5ca4c9; stroke-dasharray: none; }
-.module text { text-anchor: middle; dominant-baseline: middle; fill: #d8eef8; }
+.module rect, .module circle { fill: #e8f1f2; stroke: #f97316; stroke-width: 1.25; stroke-dasharray: 5 3; }
+.module-trackball circle, .module-rotary-encoder circle { fill: #223354; stroke: #f97316; stroke-dasharray: none; }
+.module text { text-anchor: middle; dominant-baseline: middle; fill: #eef3fc; }
 .module .module-label { font-size: 10px; font-weight: 700; }
-.module .module-type { font-size: 7.5px; fill: #7ec8e3; }
-.combo polyline { fill: none; stroke: #f59e0b; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; opacity: 0.92; }
-.combo .combo-dot { fill: #f59e0b; stroke: #223354; stroke-width: 1.2; }
-.combo .combo-label-bg { fill: #2b241d; stroke: #f59e0b; stroke-width: 1.1; }
-.combo .combo-label { font-size: 9px; font-weight: 700; text-anchor: middle; dominant-baseline: middle; fill: #fcd34d; }
+.module .module-type { font-size: 7.5px; fill: #f97316; }
+.combo polyline { fill: none; stroke: #f97316; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; opacity: 0.92; }
+.combo .combo-dot { fill: #f97316; stroke: #223354; stroke-width: 1.2; }
+.combo .combo-label-bg { fill: #223354; stroke: #f97316; stroke-width: 1.1; }
+.combo .combo-label { font-size: 9px; font-weight: 700; text-anchor: middle; dominant-baseline: middle; fill: #eef3fc; }
 .title { font-size: 16px; font-weight: 700; text-anchor: start; dominant-baseline: hanging; fill: #eef3fc; }
-.subtitle { font-size: 10px; fill: #9fb2d4; text-anchor: start; dominant-baseline: hanging; }
-.origin { fill: #f87171; opacity: 0.75; }
+.subtitle { font-size: 10px; fill: #f97316; text-anchor: start; dominant-baseline: hanging; }
+.origin { fill: #f97316; opacity: 0.75; }
 </style>
 <title>default</title>
 <g class="layer layer-default_layer" transform="translate(0 0)">
