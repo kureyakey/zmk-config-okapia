@@ -104,10 +104,10 @@ RC(4,0)
             ;
     };
 
-tps43_listener: tps43_listener {
-    compatible = "zmk,input-listener";
-    status = "disabled";
-};
+trackball_listener: trackball_listener {
+      compatible = "zmk,input-listener";
+      status = "disabled";
+   };
 
     left_encoder_1: encoder_left_1 {
         compatible = "alps,ec11";
