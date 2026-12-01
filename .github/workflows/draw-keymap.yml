@@ -37,16 +37,23 @@ jobs:
             --keymap config/okapia.keymap \
             --key-unit-px 84
 
-      - name: Customize SVG colors, sub-fonts, and wrap long labels
+      - name: Customize SVG colors, sub-fonts, layout, circles, and wrap long labels
         run: |
           python3 - <<'EOF'
           import html
+          import json
           import re
+          import xml.etree.ElementTree as ET
           from pathlib import Path
 
-          p = Path("keymap-svg/okapia.svg")
-          s = p.read_text(encoding="utf-8")
+          svg_path = Path("keymap-svg/okapia.svg")
+          json_path = Path("config/okapia.json")
+          unit_px = 84.0
+          circle_radius = 30.0
 
+          s = svg_path.read_text(encoding="utf-8")
+
+          # 1. 4色構成（藍色ベース + オレンジ差し色）
           r = {
               "#f8faf7": "#162238",
               "#f3f5f2": "#162238",
@@ -69,6 +76,7 @@ jobs:
           for k, v in r.items():
               s = s.replace(k, v).replace(k.upper(), v)
 
+          # 2. 補助文字・コンボ文字・サブタイトル拡大
           sizes = {
               ".key .hold, .key .matrix": "10px",
               ".combo .combo-label": "12px",
@@ -83,6 +91,7 @@ jobs:
                   flags=re.S,
               )
 
+          # 3. 長いキーラベル（8文字以上）のみ <tspan> で2行折り返し
           pat = re.compile(r'(<text\b[^>]*class="[^"]*\btap\b[^"]*"[^>]*>)([^<]+)(</text>)')
 
           def split_label(txt: str):
@@ -115,7 +124,66 @@ jobs:
               )
               return f"{open_tag}{spans}{close_tag}"
 
-          p.write_text(pat.sub(repl, s), encoding="utf-8")
+          s = pat.sub(repl, s)
+
+          # 4. config/okapia.json の座標反映と指定7キーの円形化
+          if json_path.exists():
+              data = json.loads(json_path.read_text(encoding="utf-8"))
+              layout_items = data.get("layouts", {}).get("default_layout", {}).get("layout", [])
+              target_coords = {
+                  (0, 6),  # ANO 上
+                  (1, 6),  # ANO 左
+                  (2, 6),  # ANO 右
+                  (3, 6),  # ANO 下
+                  (4, 0),  # ANO 中央
+                  (3, 1),  # エンコーダプッシュボタン 1
+                  (3, 2),  # エンコーダプッシュボタン 2
+              }
+              circle_indices = {
+                  i for i, item in enumerate(layout_items)
+                  if (item.get("row"), item.get("col")) in target_coords
+              }
+
+              ET.register_namespace("", "http://www.w3.org/2000/svg")
+              svg_ns = "http://www.w3.org/2000/svg"
+              root = ET.fromstring(s)
+
+              # レイヤーごとにキー群が繰り返される構造に対応するため、49キー単位でインデックスを割り当て
+              key_groups = [
+                  el for el in root.findall(f".//{{{svg_ns}}}g")
+                  if "key" in el.attrib.get("class", "").split()
+              ]
+              n_keys = len(layout_items)
+              if n_keys > 0:
+                  for idx, g in enumerate(key_groups):
+                      pos_idx = idx % n_keys
+                      item = layout_items[pos_idx]
+                      px = float(item["x"]) * unit_px
+                      py = float(item["y"]) * unit_px
+                      tr = g.attrib.get("transform", "")
+                      if re.search(r"translate\([^)]*\)", tr):
+                          g.set("transform", re.sub(r"translate\([^)]*\)", f"translate({px:g} {py:g})", tr, count=1))
+                      else:
+                          g.set("transform", f"translate({px:g} {py:g}) {tr}".strip())
+
+                      if pos_idx in circle_indices:
+                          children = list(g)
+                          for c_idx, child in enumerate(children):
+                              if child.tag == f"{{{svg_ns}}}rect":
+                                  attrs = {
+                                      k: v for k, v in child.attrib.items()
+                                      if k not in {"x", "y", "width", "height", "rx", "ry"}
+                                  }
+                                  attrs["cx"] = f"{unit_px / 2:g}"
+                                  attrs["cy"] = f"{unit_px / 2:g}"
+                                  attrs["r"] = f"{circle_radius:g}"
+                                  g.remove(child)
+                                  circle = ET.Element(f"{{{svg_ns}}}circle", attrs)
+                                  g.insert(c_idx, circle)
+
+              s = ET.tostring(root, encoding="unicode")
+
+          svg_path.write_text(s, encoding="utf-8")
           EOF
 
       - name: Commit updated SVG
