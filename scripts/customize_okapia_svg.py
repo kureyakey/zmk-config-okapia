@@ -9,9 +9,9 @@ def main() -> None:
     json_path = Path("config/okapia.json")
     unit_px = 84.0
     circle_radius = 28.0
-    left_margin_px = 1.0 * unit_px  # 84px
-    top_pad_px = 24.0               # 上部余白は最小限
-    layer_gap_px = 28.0             # レイヤー間の余白も詰める
+    left_margin_px = 1.0 * unit_px  # 84px（最左キーのx位置に揃える）
+    top_pad_px = 36.0               # タイトル＋サブタイトル分の最小余白
+    layer_gap_px = 28.0             # レイヤー間の余白
 
     s = svg_path.read_text(encoding="utf-8")
 
@@ -41,18 +41,6 @@ def main() -> None:
     # 2. 円形キーを他キーと同じ色にする
     s = re.sub(r'(\.key\s+)(rect)\b', r'\1rect, \1circle', s)
     s = re.sub(r'\b(rect)(\.key)\b', r'rect\2, circle\2', s)
-    s = re.sub(
-        r'(\.(?:label|layer-name|layer)\b[^{]*\{[^}]*?)(?:display\s*:\s*none\s*;?|opacity\s*:\s*0(?:\.0+)?\s*;?)',
-        r'\1',
-        s,
-        flags=re.S,
-    )
-    s = re.sub(
-        r'(\.label\b[^{]*\{[^}]*?fill\s*:\s*)[^;}\s]+',
-        r'\1#eef3fc',
-        s,
-        flags=re.S,
-    )
 
     # 3. 補助文字・コンボ文字・サブタイトル拡大
     sizes = {
@@ -172,42 +160,58 @@ def main() -> None:
 
             s = key_g_pat.sub(repl_key_group, s)
 
-    # 6. レイヤー名を最左キーのx位置・すぐ上に配置
-    label_pat = re.compile(r'(<text\b[^>]*class="[^"]*\blabel\b[^"]*"[^>]*>)(.*?)(</text>)', re.S)
-    layer_idx = {"n": 0}
+    # 6. レイヤー名（class="title"）とサブタイトル（class="subtitle"）を最左キーのx位置・すぐ上に配置
+    title_pat = re.compile(r'(<text\b[^>]*class="[^"]*\btitle\b[^"]*"[^>]*>)(.*?)(</text>)', re.S)
+    subtitle_pat = re.compile(r'(<text\b[^>]*class="[^"]*\bsubtitle\b[^"]*"[^>]*>)(.*?)(</text>)', re.S)
+    title_idx = {"n": 0}
+    subtitle_idx = {"n": 0}
 
-    def fix_label(m):
-        open_t, inner_t, close_t = m.groups()
-        l_num = layer_idx["n"]
-        layer_idx["n"] += 1
-        target_y = l_num * layer_block_h + 16.0
+    def set_xy(open_t: str, x_val: float, y_val: float) -> str:
         if re.search(r'\bx="[^"]*"', open_t):
-            open_t = re.sub(r'\bx="[^"]*"', f'x="{left_margin_px:g}"', open_t, count=1)
+            open_t = re.sub(r'\bx="[^"]*"', f'x="{x_val:g}"', open_t, count=1)
         else:
-            open_t = open_t[:-1] + f' x="{left_margin_px:g}">'
+            open_t = open_t[:-1] + f' x="{x_val:g}">'
         if re.search(r'\by="[^"]*"', open_t):
-            open_t = re.sub(r'\by="[^"]*"', f'y="{target_y:g}"', open_t, count=1)
+            open_t = re.sub(r'\by="[^"]*"', f'y="{y_val:g}"', open_t, count=1)
         else:
-            open_t = open_t[:-1] + f' y="{target_y:g}">'
-        if "fill=" not in open_t:
-            open_t = open_t[:-1] + ' fill="#eef3fc">'
-        if "font-size" not in open_t:
-            open_t = open_t[:-1] + ' font-size="18">'
-        return f"{open_t}{inner_t}{close_t}"
+            open_t = open_t[:-1] + f' y="{y_val:g}">'
+        return open_t
 
-    s = label_pat.sub(fix_label, s)
+    def fix_title(m):
+        open_t, inner_t, close_t = m.groups()
+        l_num = title_idx["n"]
+        title_idx["n"] += 1
+        target_y = l_num * layer_block_h + 4.0
+        return f"{set_xy(open_t, left_margin_px, target_y)}{inner_t}{close_t}"
 
-    # 7. 左右等間隔の余白と、全レイヤーが収まる viewBox
+    def fix_subtitle(m):
+        open_t, inner_t, close_t = m.groups()
+        l_num = subtitle_idx["n"]
+        subtitle_idx["n"] += 1
+        target_y = l_num * layer_block_h + 21.0
+        return f"{set_xy(open_t, left_margin_px, target_y)}{inner_t}{close_t}"
+
+    s = title_pat.sub(fix_title, s)
+    s = subtitle_pat.sub(fix_subtitle, s)
+
+    # 7. 左右等間隔の余白と、全レイヤーが収まる viewBox / svg サイズ調整
     right_margin_px = 1.0 * unit_px
     total_w = max_x_px + right_margin_px
     total_h = total_layers * layer_block_h + 8.0
-    vb_m = re.search(r'\bviewBox="([^"]+)"', s)
-    if vb_m:
-        s = s.replace(
-            f'viewBox="{vb_m.group(1)}"',
-            f'viewBox="0 0 {total_w:g} {total_h:g}"',
-            1,
-        )
+
+    def fix_svg_tag(m):
+        tag = m.group(0)
+        if re.search(r'\bviewBox="[^"]*"', tag):
+            tag = re.sub(r'\bviewBox="[^"]*"', f'viewBox="0 0 {total_w:g} {total_h:g}"', tag, count=1)
+        else:
+            tag = tag[:-1] + f' viewBox="0 0 {total_w:g} {total_h:g}">'
+        if re.search(r'\bwidth="[^"]*"', tag):
+            tag = re.sub(r'\bwidth="[^"]*"', f'width="{total_w:g}"', tag, count=1)
+        if re.search(r'\bheight="[^"]*"', tag):
+            tag = re.sub(r'\bheight="[^"]*"', f'height="{total_h:g}"', tag, count=1)
+        return tag
+
+    s = re.sub(r'<svg\b[^>]*>', fix_svg_tag, s, count=1)
 
     svg_path.write_text(s, encoding="utf-8")
 
