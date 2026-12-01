@@ -1,4 +1,4 @@
-<svg width="1470" height="2808" viewBox="0 0 1470 2808" class="physical-layout" xmlns="http://www.w3.org/2000/svg">
+<svg width="1470" height="2844" viewBox="0 0 1470 2844" class="physical-layout" xmlns="http://www.w3.org/2000/svg">
 <style>
 svg.physical-layout { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; background: #162238; color: #eef3fc; }
 .key rect, .key circle { fill: #223354; stroke: #eef3fc; stroke-width: 1.25; }
@@ -23,1407 +23,1407 @@ svg.physical-layout { font-family: ui-monospace, SFMono-Regular, Consolas, monos
 </style>
 <title>default</title>
 <g class="layer layer-default_layer" transform="translate(0 0)">
-<text class="title" x="84" y="4">default_layer</text>
-<text class="subtitle" x="84" y="21">49 bindings</text>
-<g class="key keypos-0 " transform="translate(84 36) rotate(0 0 0)">
+<text class="title" x="84" y="10">default_layer</text>
+<text class="subtitle" x="84" y="27">49 bindings</text>
+<g class="key keypos-0 " transform="translate(84 48) rotate(0 0 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TAB</text>
 </g>
-<g class="key keypos-1 " transform="translate(168 36) rotate(0 -84 0)">
+<g class="key keypos-1 " transform="translate(168 48) rotate(0 -84 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">Q</text>
 </g>
-<g class="key keypos-2 " transform="translate(252 36) rotate(0 -168 0)">
+<g class="key keypos-2 " transform="translate(252 48) rotate(0 -168 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">W</text>
 </g>
-<g class="key keypos-3 " transform="translate(336 36) rotate(0 -252 0)">
+<g class="key keypos-3 " transform="translate(336 48) rotate(0 -252 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">E</text>
 </g>
-<g class="key keypos-4 " transform="translate(420 36) rotate(0 -336 0)">
+<g class="key keypos-4 " transform="translate(420 48) rotate(0 -336 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">R</text>
 </g>
-<g class="key keypos-5 " transform="translate(504 36) rotate(0 -420 0)">
+<g class="key keypos-5 " transform="translate(504 48) rotate(0 -420 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">T</text>
 </g>
-<g class="key keypos-6 " transform="translate(688.8 153.6) rotate(0 -504 0)">
+<g class="key keypos-6 " transform="translate(688.8 165.6) rotate(0 -504 0)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">A</text>
 </g>
-<g class="key keypos-7 " transform="translate(882 36) rotate(0 -588 0)">
+<g class="key keypos-7 " transform="translate(882 48) rotate(0 -588 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">Y</text>
 </g>
-<g class="key keypos-8 " transform="translate(966 36) rotate(0 -672 0)">
+<g class="key keypos-8 " transform="translate(966 48) rotate(0 -672 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">U</text>
 </g>
-<g class="key keypos-9 " transform="translate(1050 36) rotate(0 -756 0)">
+<g class="key keypos-9 " transform="translate(1050 48) rotate(0 -756 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">I</text>
 </g>
-<g class="key keypos-10 " transform="translate(1134 36) rotate(0 -840 0)">
+<g class="key keypos-10 " transform="translate(1134 48) rotate(0 -840 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">O</text>
 </g>
-<g class="key keypos-11 " transform="translate(1218 36) rotate(0 -924 0)">
+<g class="key keypos-11 " transform="translate(1218 48) rotate(0 -924 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">P</text>
 </g>
-<g class="key keypos-12 " transform="translate(1302 36) rotate(0 -1008 0)">
+<g class="key keypos-12 " transform="translate(1302 48) rotate(0 -1008 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">BKSP</text>
 </g>
-<g class="key keypos-13 " transform="translate(84 120) rotate(0 0 -84)">
+<g class="key keypos-13 " transform="translate(84 132) rotate(0 0 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">LCTRL</text>
 </g>
-<g class="key keypos-14 " transform="translate(168 120) rotate(0 -84 -84)">
+<g class="key keypos-14 " transform="translate(168 132) rotate(0 -84 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">A</text>
 </g>
-<g class="key keypos-15 " transform="translate(252 120) rotate(0 -168 -84)">
+<g class="key keypos-15 " transform="translate(252 132) rotate(0 -168 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">S</text>
 </g>
-<g class="key keypos-16 " transform="translate(336 120) rotate(0 -252 -84)">
+<g class="key keypos-16 " transform="translate(336 132) rotate(0 -252 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">D</text>
 </g>
-<g class="key keypos-17 " transform="translate(420 120) rotate(0 -336 -84)">
+<g class="key keypos-17 " transform="translate(420 132) rotate(0 -336 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">F</text>
 </g>
-<g class="key keypos-18 " transform="translate(504 120) rotate(0 -420 -84)">
+<g class="key keypos-18 " transform="translate(504 132) rotate(0 -420 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">G</text>
 </g>
-<g class="key keypos-19 " transform="translate(621.6 220.8) rotate(0 -504 -84)">
+<g class="key keypos-19 " transform="translate(621.6 232.8) rotate(0 -504 -84)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">B</text>
 </g>
-<g class="key keypos-20 " transform="translate(882 120) rotate(0 -588 -84)">
+<g class="key keypos-20 " transform="translate(882 132) rotate(0 -588 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">H</text>
 </g>
-<g class="key keypos-21 " transform="translate(966 120) rotate(0 -672 -84)">
+<g class="key keypos-21 " transform="translate(966 132) rotate(0 -672 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">J</text>
 </g>
-<g class="key keypos-22 " transform="translate(1050 120) rotate(0 -756 -84)">
+<g class="key keypos-22 " transform="translate(1050 132) rotate(0 -756 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">K</text>
 </g>
-<g class="key keypos-23 " transform="translate(1134 120) rotate(0 -840 -84)">
+<g class="key keypos-23 " transform="translate(1134 132) rotate(0 -840 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">L</text>
 </g>
-<g class="key keypos-24 " transform="translate(1218 120) rotate(0 -924 -84)">
+<g class="key keypos-24 " transform="translate(1218 132) rotate(0 -924 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">&#x27;</text>
 </g>
-<g class="key keypos-25 " transform="translate(1302 120) rotate(0 -1008 -84)">
+<g class="key keypos-25 " transform="translate(1302 132) rotate(0 -1008 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42"><tspan x="42" y="36.5">LEFT</tspan><tspan x="42" y="47.5">BRACKET</tspan></text>
 </g>
-<g class="key keypos-26 " transform="translate(84 204) rotate(0 0 -168)">
+<g class="key keypos-26 " transform="translate(84 216) rotate(0 0 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42"><tspan x="42" y="36.5">LEFT</tspan><tspan x="42" y="47.5">SHIFT</tspan></text>
 </g>
-<g class="key keypos-27 " transform="translate(168 204) rotate(0 -84 -168)">
+<g class="key keypos-27 " transform="translate(168 216) rotate(0 -84 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">Z</text>
 </g>
-<g class="key keypos-28 " transform="translate(252 204) rotate(0 -168 -168)">
+<g class="key keypos-28 " transform="translate(252 216) rotate(0 -168 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">X</text>
 </g>
-<g class="key keypos-29 " transform="translate(336 204) rotate(0 -252 -168)">
+<g class="key keypos-29 " transform="translate(336 216) rotate(0 -252 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="36">C</text>
 <text class="hold" x="42" y="53">LT 6</text>
 </g>
-<g class="key keypos-30 " transform="translate(420 204) rotate(0 -336 -168)">
+<g class="key keypos-30 " transform="translate(420 216) rotate(0 -336 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="36">V</text>
 <text class="hold" x="42" y="53">LT 5</text>
 </g>
-<g class="key keypos-31 " transform="translate(504 204) rotate(0 -420 -168)">
+<g class="key keypos-31 " transform="translate(504 216) rotate(0 -420 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="36">B</text>
 <text class="hold" x="42" y="53">LT 4</text>
 </g>
-<g class="key keypos-32 " transform="translate(756 220.8) rotate(0 -504 -168)">
+<g class="key keypos-32 " transform="translate(756 232.8) rotate(0 -504 -168)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">C</text>
 </g>
-<g class="key keypos-33 " transform="translate(882 204) rotate(0 -588 -168)">
+<g class="key keypos-33 " transform="translate(882 216) rotate(0 -588 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">N</text>
 </g>
-<g class="key keypos-34 " transform="translate(966 204) rotate(0 -672 -168)">
+<g class="key keypos-34 " transform="translate(966 216) rotate(0 -672 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">M</text>
 </g>
-<g class="key keypos-35 " transform="translate(1050 204) rotate(0 -756 -168)">
+<g class="key keypos-35 " transform="translate(1050 216) rotate(0 -756 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">,</text>
 </g>
-<g class="key keypos-36 " transform="translate(1134 204) rotate(0 -840 -168)">
+<g class="key keypos-36 " transform="translate(1134 216) rotate(0 -840 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">.</text>
 </g>
-<g class="key keypos-37 " transform="translate(1218 204) rotate(0 -924 -168)">
+<g class="key keypos-37 " transform="translate(1218 216) rotate(0 -924 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">SLASH</text>
 </g>
-<g class="key keypos-38 " transform="translate(1302 204) rotate(0 -1008 -168)">
+<g class="key keypos-38 " transform="translate(1302 216) rotate(0 -1008 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42"><tspan x="42" y="36.5">RIGHT</tspan><tspan x="42" y="47.5">BRACKET</tspan></text>
 </g>
-<g class="key keypos-39 transparent" transform="translate(646.8 90.6) rotate(0 -84 -252)">
+<g class="key keypos-39 transparent" transform="translate(646.8 102.6) rotate(0 -84 -252)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-40 transparent" transform="translate(730.8 90.6) rotate(0 -168 -252)">
+<g class="key keypos-40 transparent" transform="translate(730.8 102.6) rotate(0 -168 -252)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-41 " transform="translate(336 288) rotate(0 -252 -252)">
+<g class="key keypos-41 " transform="translate(336 300) rotate(0 -252 -252)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="36"><tspan x="42" y="30.5">INT</tspan><tspan x="42" y="41.5">HENKAN</tspan></text>
 <text class="hold" x="42" y="53">LT 3</text>
 </g>
-<g class="key keypos-42 " transform="translate(420 288) rotate(0 -336 -252)">
+<g class="key keypos-42 " transform="translate(420 300) rotate(0 -336 -252)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="36">SPC</text>
 <text class="hold" x="42" y="53">LT 2</text>
 </g>
-<g class="key keypos-43 " transform="translate(504 288) rotate(0 -420 -252)">
+<g class="key keypos-43 " transform="translate(504 300) rotate(0 -420 -252)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="36"><tspan x="42" y="30.5">INT</tspan><tspan x="42" y="41.5">MUHENKAN</tspan></text>
 <text class="hold" x="42" y="53">LT 1</text>
 </g>
-<g class="key keypos-44 " transform="translate(688.8 288) rotate(0 -504 -252)">
+<g class="key keypos-44 " transform="translate(688.8 300) rotate(0 -504 -252)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">D</text>
 </g>
-<g class="key keypos-45 " transform="translate(882 288) rotate(0 -588 -252)">
+<g class="key keypos-45 " transform="translate(882 300) rotate(0 -588 -252)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">BKSP</text>
 </g>
-<g class="key keypos-46 " transform="translate(966 288) rotate(0 -672 -252)">
+<g class="key keypos-46 " transform="translate(966 300) rotate(0 -672 -252)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">ENTER</text>
 </g>
-<g class="key keypos-47 " transform="translate(1050 288) rotate(0 -756 -252)">
+<g class="key keypos-47 " transform="translate(1050 300) rotate(0 -756 -252)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">DEL</text>
 </g>
-<g class="key keypos-48 " transform="translate(688.8 220.8) rotate(0 0 -336)">
+<g class="key keypos-48 " transform="translate(688.8 232.8) rotate(0 0 -336)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">ENTER</text>
 </g>
 </g>
 <g class="layer layer-layer_1" transform="translate(0 556)">
-<text class="title" x="84" y="404">layer_1</text>
-<text class="subtitle" x="84" y="421">49 bindings</text>
-<g class="key keypos-0 transparent" transform="translate(84 436) rotate(0 0 0)">
+<text class="title" x="84" y="414">layer_1</text>
+<text class="subtitle" x="84" y="431">49 bindings</text>
+<g class="key keypos-0 transparent" transform="translate(84 452) rotate(0 0 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-1 transparent" transform="translate(168 436) rotate(0 -84 0)">
+<g class="key keypos-1 transparent" transform="translate(168 452) rotate(0 -84 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-2 transparent" transform="translate(252 436) rotate(0 -168 0)">
+<g class="key keypos-2 transparent" transform="translate(252 452) rotate(0 -168 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-3 transparent" transform="translate(336 436) rotate(0 -252 0)">
+<g class="key keypos-3 transparent" transform="translate(336 452) rotate(0 -252 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-4 transparent" transform="translate(420 436) rotate(0 -336 0)">
+<g class="key keypos-4 transparent" transform="translate(420 452) rotate(0 -336 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-5 transparent" transform="translate(504 436) rotate(0 -420 0)">
+<g class="key keypos-5 transparent" transform="translate(504 452) rotate(0 -420 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-6 transparent" transform="translate(688.8 553.6) rotate(0 -504 0)">
+<g class="key keypos-6 transparent" transform="translate(688.8 569.6) rotate(0 -504 0)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-7 transparent" transform="translate(882 436) rotate(0 -588 0)">
+<g class="key keypos-7 transparent" transform="translate(882 452) rotate(0 -588 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-8 transparent" transform="translate(966 436) rotate(0 -672 0)">
+<g class="key keypos-8 transparent" transform="translate(966 452) rotate(0 -672 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-9 transparent" transform="translate(1050 436) rotate(0 -756 0)">
+<g class="key keypos-9 transparent" transform="translate(1050 452) rotate(0 -756 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-10 transparent" transform="translate(1134 436) rotate(0 -840 0)">
+<g class="key keypos-10 transparent" transform="translate(1134 452) rotate(0 -840 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-11 transparent" transform="translate(1218 436) rotate(0 -924 0)">
+<g class="key keypos-11 transparent" transform="translate(1218 452) rotate(0 -924 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-12 transparent" transform="translate(1302 436) rotate(0 -1008 0)">
+<g class="key keypos-12 transparent" transform="translate(1302 452) rotate(0 -1008 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-13 transparent" transform="translate(84 520) rotate(0 0 -84)">
+<g class="key keypos-13 transparent" transform="translate(84 536) rotate(0 0 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-14 transparent" transform="translate(168 520) rotate(0 -84 -84)">
+<g class="key keypos-14 transparent" transform="translate(168 536) rotate(0 -84 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-15 transparent" transform="translate(252 520) rotate(0 -168 -84)">
+<g class="key keypos-15 transparent" transform="translate(252 536) rotate(0 -168 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-16 transparent" transform="translate(336 520) rotate(0 -252 -84)">
+<g class="key keypos-16 transparent" transform="translate(336 536) rotate(0 -252 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-17 transparent" transform="translate(420 520) rotate(0 -336 -84)">
+<g class="key keypos-17 transparent" transform="translate(420 536) rotate(0 -336 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-18 transparent" transform="translate(504 520) rotate(0 -420 -84)">
+<g class="key keypos-18 transparent" transform="translate(504 536) rotate(0 -420 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-19 transparent" transform="translate(621.6 620.8) rotate(0 -504 -84)">
+<g class="key keypos-19 transparent" transform="translate(621.6 636.8) rotate(0 -504 -84)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-20 transparent" transform="translate(882 520) rotate(0 -588 -84)">
+<g class="key keypos-20 transparent" transform="translate(882 536) rotate(0 -588 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-21 transparent" transform="translate(966 520) rotate(0 -672 -84)">
+<g class="key keypos-21 transparent" transform="translate(966 536) rotate(0 -672 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-22 transparent" transform="translate(1050 520) rotate(0 -756 -84)">
+<g class="key keypos-22 transparent" transform="translate(1050 536) rotate(0 -756 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-23 transparent" transform="translate(1134 520) rotate(0 -840 -84)">
+<g class="key keypos-23 transparent" transform="translate(1134 536) rotate(0 -840 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-24 transparent" transform="translate(1218 520) rotate(0 -924 -84)">
+<g class="key keypos-24 transparent" transform="translate(1218 536) rotate(0 -924 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-25 transparent" transform="translate(1302 520) rotate(0 -1008 -84)">
+<g class="key keypos-25 transparent" transform="translate(1302 536) rotate(0 -1008 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-26 transparent" transform="translate(84 604) rotate(0 0 -168)">
+<g class="key keypos-26 transparent" transform="translate(84 620) rotate(0 0 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-27 transparent" transform="translate(168 604) rotate(0 -84 -168)">
+<g class="key keypos-27 transparent" transform="translate(168 620) rotate(0 -84 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-28 transparent" transform="translate(252 604) rotate(0 -168 -168)">
+<g class="key keypos-28 transparent" transform="translate(252 620) rotate(0 -168 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-29 transparent" transform="translate(336 604) rotate(0 -252 -168)">
+<g class="key keypos-29 transparent" transform="translate(336 620) rotate(0 -252 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-30 transparent" transform="translate(420 604) rotate(0 -336 -168)">
+<g class="key keypos-30 transparent" transform="translate(420 620) rotate(0 -336 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-31 transparent" transform="translate(504 604) rotate(0 -420 -168)">
+<g class="key keypos-31 transparent" transform="translate(504 620) rotate(0 -420 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-32 transparent" transform="translate(756 620.8) rotate(0 -504 -168)">
+<g class="key keypos-32 transparent" transform="translate(756 636.8) rotate(0 -504 -168)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-33 transparent" transform="translate(882 604) rotate(0 -588 -168)">
+<g class="key keypos-33 transparent" transform="translate(882 620) rotate(0 -588 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-34 transparent" transform="translate(966 604) rotate(0 -672 -168)">
+<g class="key keypos-34 transparent" transform="translate(966 620) rotate(0 -672 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-35 transparent" transform="translate(1050 604) rotate(0 -756 -168)">
+<g class="key keypos-35 transparent" transform="translate(1050 620) rotate(0 -756 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-36 transparent" transform="translate(1134 604) rotate(0 -840 -168)">
+<g class="key keypos-36 transparent" transform="translate(1134 620) rotate(0 -840 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-37 transparent" transform="translate(1218 604) rotate(0 -924 -168)">
+<g class="key keypos-37 transparent" transform="translate(1218 620) rotate(0 -924 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-38 transparent" transform="translate(1302 604) rotate(0 -1008 -168)">
+<g class="key keypos-38 transparent" transform="translate(1302 620) rotate(0 -1008 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-39 transparent" transform="translate(646.8 490.6) rotate(0 -84 -252)">
+<g class="key keypos-39 transparent" transform="translate(646.8 506.6) rotate(0 -84 -252)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-40 transparent" transform="translate(730.8 490.6) rotate(0 -168 -252)">
+<g class="key keypos-40 transparent" transform="translate(730.8 506.6) rotate(0 -168 -252)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-41 transparent" transform="translate(336 688) rotate(0 -252 -252)">
+<g class="key keypos-41 transparent" transform="translate(336 704) rotate(0 -252 -252)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-42 transparent" transform="translate(420 688) rotate(0 -336 -252)">
+<g class="key keypos-42 transparent" transform="translate(420 704) rotate(0 -336 -252)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-43 transparent" transform="translate(504 688) rotate(0 -420 -252)">
+<g class="key keypos-43 transparent" transform="translate(504 704) rotate(0 -420 -252)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-44 transparent" transform="translate(688.8 688) rotate(0 -504 -252)">
+<g class="key keypos-44 transparent" transform="translate(688.8 704) rotate(0 -504 -252)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-45 transparent" transform="translate(882 688) rotate(0 -588 -252)">
+<g class="key keypos-45 transparent" transform="translate(882 704) rotate(0 -588 -252)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-46 transparent" transform="translate(966 688) rotate(0 -672 -252)">
+<g class="key keypos-46 transparent" transform="translate(966 704) rotate(0 -672 -252)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-47 transparent" transform="translate(1050 688) rotate(0 -756 -252)">
+<g class="key keypos-47 transparent" transform="translate(1050 704) rotate(0 -756 -252)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-48 " transform="translate(688.8 620.8) rotate(0 0 -336)">
+<g class="key keypos-48 " transform="translate(688.8 636.8) rotate(0 0 -336)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">ENTER</text>
 </g>
 </g>
 <g class="layer layer-layer_2" transform="translate(0 1112)">
-<text class="title" x="84" y="804">layer_2</text>
-<text class="subtitle" x="84" y="821">49 bindings</text>
-<g class="key keypos-0 transparent" transform="translate(84 836) rotate(0 0 0)">
+<text class="title" x="84" y="818">layer_2</text>
+<text class="subtitle" x="84" y="835">49 bindings</text>
+<g class="key keypos-0 transparent" transform="translate(84 856) rotate(0 0 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-1 transparent" transform="translate(168 836) rotate(0 -84 0)">
+<g class="key keypos-1 transparent" transform="translate(168 856) rotate(0 -84 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-2 transparent" transform="translate(252 836) rotate(0 -168 0)">
+<g class="key keypos-2 transparent" transform="translate(252 856) rotate(0 -168 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-3 transparent" transform="translate(336 836) rotate(0 -252 0)">
+<g class="key keypos-3 transparent" transform="translate(336 856) rotate(0 -252 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-4 transparent" transform="translate(420 836) rotate(0 -336 0)">
+<g class="key keypos-4 transparent" transform="translate(420 856) rotate(0 -336 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-5 transparent" transform="translate(504 836) rotate(0 -420 0)">
+<g class="key keypos-5 transparent" transform="translate(504 856) rotate(0 -420 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-6 transparent" transform="translate(688.8 953.6) rotate(0 -504 0)">
+<g class="key keypos-6 transparent" transform="translate(688.8 973.6) rotate(0 -504 0)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-7 transparent" transform="translate(882 836) rotate(0 -588 0)">
+<g class="key keypos-7 transparent" transform="translate(882 856) rotate(0 -588 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-8 transparent" transform="translate(966 836) rotate(0 -672 0)">
+<g class="key keypos-8 transparent" transform="translate(966 856) rotate(0 -672 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-9 transparent" transform="translate(1050 836) rotate(0 -756 0)">
+<g class="key keypos-9 transparent" transform="translate(1050 856) rotate(0 -756 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-10 transparent" transform="translate(1134 836) rotate(0 -840 0)">
+<g class="key keypos-10 transparent" transform="translate(1134 856) rotate(0 -840 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-11 transparent" transform="translate(1218 836) rotate(0 -924 0)">
+<g class="key keypos-11 transparent" transform="translate(1218 856) rotate(0 -924 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-12 transparent" transform="translate(1302 836) rotate(0 -1008 0)">
+<g class="key keypos-12 transparent" transform="translate(1302 856) rotate(0 -1008 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-13 transparent" transform="translate(84 920) rotate(0 0 -84)">
+<g class="key keypos-13 transparent" transform="translate(84 940) rotate(0 0 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-14 transparent" transform="translate(168 920) rotate(0 -84 -84)">
+<g class="key keypos-14 transparent" transform="translate(168 940) rotate(0 -84 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-15 transparent" transform="translate(252 920) rotate(0 -168 -84)">
+<g class="key keypos-15 transparent" transform="translate(252 940) rotate(0 -168 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-16 transparent" transform="translate(336 920) rotate(0 -252 -84)">
+<g class="key keypos-16 transparent" transform="translate(336 940) rotate(0 -252 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-17 transparent" transform="translate(420 920) rotate(0 -336 -84)">
+<g class="key keypos-17 transparent" transform="translate(420 940) rotate(0 -336 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-18 transparent" transform="translate(504 920) rotate(0 -420 -84)">
+<g class="key keypos-18 transparent" transform="translate(504 940) rotate(0 -420 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-19 transparent" transform="translate(621.6 1020.8) rotate(0 -504 -84)">
+<g class="key keypos-19 transparent" transform="translate(621.6 1040.8) rotate(0 -504 -84)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-20 transparent" transform="translate(882 920) rotate(0 -588 -84)">
+<g class="key keypos-20 transparent" transform="translate(882 940) rotate(0 -588 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-21 transparent" transform="translate(966 920) rotate(0 -672 -84)">
+<g class="key keypos-21 transparent" transform="translate(966 940) rotate(0 -672 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-22 transparent" transform="translate(1050 920) rotate(0 -756 -84)">
+<g class="key keypos-22 transparent" transform="translate(1050 940) rotate(0 -756 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-23 transparent" transform="translate(1134 920) rotate(0 -840 -84)">
+<g class="key keypos-23 transparent" transform="translate(1134 940) rotate(0 -840 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-24 transparent" transform="translate(1218 920) rotate(0 -924 -84)">
+<g class="key keypos-24 transparent" transform="translate(1218 940) rotate(0 -924 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-25 transparent" transform="translate(1302 920) rotate(0 -1008 -84)">
+<g class="key keypos-25 transparent" transform="translate(1302 940) rotate(0 -1008 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-26 transparent" transform="translate(84 1004) rotate(0 0 -168)">
+<g class="key keypos-26 transparent" transform="translate(84 1024) rotate(0 0 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-27 transparent" transform="translate(168 1004) rotate(0 -84 -168)">
+<g class="key keypos-27 transparent" transform="translate(168 1024) rotate(0 -84 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-28 transparent" transform="translate(252 1004) rotate(0 -168 -168)">
+<g class="key keypos-28 transparent" transform="translate(252 1024) rotate(0 -168 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-29 transparent" transform="translate(336 1004) rotate(0 -252 -168)">
+<g class="key keypos-29 transparent" transform="translate(336 1024) rotate(0 -252 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-30 transparent" transform="translate(420 1004) rotate(0 -336 -168)">
+<g class="key keypos-30 transparent" transform="translate(420 1024) rotate(0 -336 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-31 transparent" transform="translate(504 1004) rotate(0 -420 -168)">
+<g class="key keypos-31 transparent" transform="translate(504 1024) rotate(0 -420 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-32 transparent" transform="translate(756 1020.8) rotate(0 -504 -168)">
+<g class="key keypos-32 transparent" transform="translate(756 1040.8) rotate(0 -504 -168)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-33 transparent" transform="translate(882 1004) rotate(0 -588 -168)">
+<g class="key keypos-33 transparent" transform="translate(882 1024) rotate(0 -588 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-34 transparent" transform="translate(966 1004) rotate(0 -672 -168)">
+<g class="key keypos-34 transparent" transform="translate(966 1024) rotate(0 -672 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-35 transparent" transform="translate(1050 1004) rotate(0 -756 -168)">
+<g class="key keypos-35 transparent" transform="translate(1050 1024) rotate(0 -756 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-36 transparent" transform="translate(1134 1004) rotate(0 -840 -168)">
+<g class="key keypos-36 transparent" transform="translate(1134 1024) rotate(0 -840 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-37 transparent" transform="translate(1218 1004) rotate(0 -924 -168)">
+<g class="key keypos-37 transparent" transform="translate(1218 1024) rotate(0 -924 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-38 transparent" transform="translate(1302 1004) rotate(0 -1008 -168)">
+<g class="key keypos-38 transparent" transform="translate(1302 1024) rotate(0 -1008 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-39 transparent" transform="translate(646.8 890.6) rotate(0 -84 -252)">
+<g class="key keypos-39 transparent" transform="translate(646.8 910.6) rotate(0 -84 -252)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-40 transparent" transform="translate(730.8 890.6) rotate(0 -168 -252)">
+<g class="key keypos-40 transparent" transform="translate(730.8 910.6) rotate(0 -168 -252)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-41 transparent" transform="translate(336 1088) rotate(0 -252 -252)">
+<g class="key keypos-41 transparent" transform="translate(336 1108) rotate(0 -252 -252)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-42 transparent" transform="translate(420 1088) rotate(0 -336 -252)">
+<g class="key keypos-42 transparent" transform="translate(420 1108) rotate(0 -336 -252)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-43 transparent" transform="translate(504 1088) rotate(0 -420 -252)">
+<g class="key keypos-43 transparent" transform="translate(504 1108) rotate(0 -420 -252)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-44 transparent" transform="translate(688.8 1088) rotate(0 -504 -252)">
+<g class="key keypos-44 transparent" transform="translate(688.8 1108) rotate(0 -504 -252)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-45 transparent" transform="translate(882 1088) rotate(0 -588 -252)">
+<g class="key keypos-45 transparent" transform="translate(882 1108) rotate(0 -588 -252)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-46 transparent" transform="translate(966 1088) rotate(0 -672 -252)">
+<g class="key keypos-46 transparent" transform="translate(966 1108) rotate(0 -672 -252)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-47 transparent" transform="translate(1050 1088) rotate(0 -756 -252)">
+<g class="key keypos-47 transparent" transform="translate(1050 1108) rotate(0 -756 -252)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-48 " transform="translate(688.8 1020.8) rotate(0 0 -336)">
+<g class="key keypos-48 " transform="translate(688.8 1040.8) rotate(0 0 -336)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">ENTER</text>
 </g>
 </g>
 <g class="layer layer-layer_3" transform="translate(0 1668)">
-<text class="title" x="84" y="1204">layer_3</text>
-<text class="subtitle" x="84" y="1221">49 bindings</text>
-<g class="key keypos-0 transparent" transform="translate(84 1236) rotate(0 0 0)">
+<text class="title" x="84" y="1222">layer_3</text>
+<text class="subtitle" x="84" y="1239">49 bindings</text>
+<g class="key keypos-0 transparent" transform="translate(84 1260) rotate(0 0 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-1 transparent" transform="translate(168 1236) rotate(0 -84 0)">
+<g class="key keypos-1 transparent" transform="translate(168 1260) rotate(0 -84 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-2 transparent" transform="translate(252 1236) rotate(0 -168 0)">
+<g class="key keypos-2 transparent" transform="translate(252 1260) rotate(0 -168 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-3 transparent" transform="translate(336 1236) rotate(0 -252 0)">
+<g class="key keypos-3 transparent" transform="translate(336 1260) rotate(0 -252 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-4 transparent" transform="translate(420 1236) rotate(0 -336 0)">
+<g class="key keypos-4 transparent" transform="translate(420 1260) rotate(0 -336 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-5 transparent" transform="translate(504 1236) rotate(0 -420 0)">
+<g class="key keypos-5 transparent" transform="translate(504 1260) rotate(0 -420 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-6 transparent" transform="translate(688.8 1353.6) rotate(0 -504 0)">
+<g class="key keypos-6 transparent" transform="translate(688.8 1377.6) rotate(0 -504 0)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-7 transparent" transform="translate(882 1236) rotate(0 -588 0)">
+<g class="key keypos-7 transparent" transform="translate(882 1260) rotate(0 -588 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-8 transparent" transform="translate(966 1236) rotate(0 -672 0)">
+<g class="key keypos-8 transparent" transform="translate(966 1260) rotate(0 -672 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-9 transparent" transform="translate(1050 1236) rotate(0 -756 0)">
+<g class="key keypos-9 transparent" transform="translate(1050 1260) rotate(0 -756 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-10 transparent" transform="translate(1134 1236) rotate(0 -840 0)">
+<g class="key keypos-10 transparent" transform="translate(1134 1260) rotate(0 -840 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-11 transparent" transform="translate(1218 1236) rotate(0 -924 0)">
+<g class="key keypos-11 transparent" transform="translate(1218 1260) rotate(0 -924 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-12 transparent" transform="translate(1302 1236) rotate(0 -1008 0)">
+<g class="key keypos-12 transparent" transform="translate(1302 1260) rotate(0 -1008 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-13 transparent" transform="translate(84 1320) rotate(0 0 -84)">
+<g class="key keypos-13 transparent" transform="translate(84 1344) rotate(0 0 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-14 transparent" transform="translate(168 1320) rotate(0 -84 -84)">
+<g class="key keypos-14 transparent" transform="translate(168 1344) rotate(0 -84 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-15 transparent" transform="translate(252 1320) rotate(0 -168 -84)">
+<g class="key keypos-15 transparent" transform="translate(252 1344) rotate(0 -168 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-16 transparent" transform="translate(336 1320) rotate(0 -252 -84)">
+<g class="key keypos-16 transparent" transform="translate(336 1344) rotate(0 -252 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-17 transparent" transform="translate(420 1320) rotate(0 -336 -84)">
+<g class="key keypos-17 transparent" transform="translate(420 1344) rotate(0 -336 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-18 transparent" transform="translate(504 1320) rotate(0 -420 -84)">
+<g class="key keypos-18 transparent" transform="translate(504 1344) rotate(0 -420 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-19 transparent" transform="translate(621.6 1420.8) rotate(0 -504 -84)">
+<g class="key keypos-19 transparent" transform="translate(621.6 1444.8) rotate(0 -504 -84)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-20 transparent" transform="translate(882 1320) rotate(0 -588 -84)">
+<g class="key keypos-20 transparent" transform="translate(882 1344) rotate(0 -588 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-21 transparent" transform="translate(966 1320) rotate(0 -672 -84)">
+<g class="key keypos-21 transparent" transform="translate(966 1344) rotate(0 -672 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-22 transparent" transform="translate(1050 1320) rotate(0 -756 -84)">
+<g class="key keypos-22 transparent" transform="translate(1050 1344) rotate(0 -756 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-23 transparent" transform="translate(1134 1320) rotate(0 -840 -84)">
+<g class="key keypos-23 transparent" transform="translate(1134 1344) rotate(0 -840 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-24 transparent" transform="translate(1218 1320) rotate(0 -924 -84)">
+<g class="key keypos-24 transparent" transform="translate(1218 1344) rotate(0 -924 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-25 transparent" transform="translate(1302 1320) rotate(0 -1008 -84)">
+<g class="key keypos-25 transparent" transform="translate(1302 1344) rotate(0 -1008 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-26 transparent" transform="translate(84 1404) rotate(0 0 -168)">
+<g class="key keypos-26 transparent" transform="translate(84 1428) rotate(0 0 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-27 transparent" transform="translate(168 1404) rotate(0 -84 -168)">
+<g class="key keypos-27 transparent" transform="translate(168 1428) rotate(0 -84 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-28 transparent" transform="translate(252 1404) rotate(0 -168 -168)">
+<g class="key keypos-28 transparent" transform="translate(252 1428) rotate(0 -168 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-29 transparent" transform="translate(336 1404) rotate(0 -252 -168)">
+<g class="key keypos-29 transparent" transform="translate(336 1428) rotate(0 -252 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-30 transparent" transform="translate(420 1404) rotate(0 -336 -168)">
+<g class="key keypos-30 transparent" transform="translate(420 1428) rotate(0 -336 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-31 transparent" transform="translate(504 1404) rotate(0 -420 -168)">
+<g class="key keypos-31 transparent" transform="translate(504 1428) rotate(0 -420 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-32 transparent" transform="translate(756 1420.8) rotate(0 -504 -168)">
+<g class="key keypos-32 transparent" transform="translate(756 1444.8) rotate(0 -504 -168)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-33 transparent" transform="translate(882 1404) rotate(0 -588 -168)">
+<g class="key keypos-33 transparent" transform="translate(882 1428) rotate(0 -588 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-34 transparent" transform="translate(966 1404) rotate(0 -672 -168)">
+<g class="key keypos-34 transparent" transform="translate(966 1428) rotate(0 -672 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-35 transparent" transform="translate(1050 1404) rotate(0 -756 -168)">
+<g class="key keypos-35 transparent" transform="translate(1050 1428) rotate(0 -756 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-36 transparent" transform="translate(1134 1404) rotate(0 -840 -168)">
+<g class="key keypos-36 transparent" transform="translate(1134 1428) rotate(0 -840 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-37 transparent" transform="translate(1218 1404) rotate(0 -924 -168)">
+<g class="key keypos-37 transparent" transform="translate(1218 1428) rotate(0 -924 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-38 transparent" transform="translate(1302 1404) rotate(0 -1008 -168)">
+<g class="key keypos-38 transparent" transform="translate(1302 1428) rotate(0 -1008 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-39 transparent" transform="translate(646.8 1290.6) rotate(0 -84 -252)">
+<g class="key keypos-39 transparent" transform="translate(646.8 1314.6) rotate(0 -84 -252)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-40 transparent" transform="translate(730.8 1290.6) rotate(0 -168 -252)">
+<g class="key keypos-40 transparent" transform="translate(730.8 1314.6) rotate(0 -168 -252)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-41 transparent" transform="translate(336 1488) rotate(0 -252 -252)">
+<g class="key keypos-41 transparent" transform="translate(336 1512) rotate(0 -252 -252)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-42 transparent" transform="translate(420 1488) rotate(0 -336 -252)">
+<g class="key keypos-42 transparent" transform="translate(420 1512) rotate(0 -336 -252)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-43 transparent" transform="translate(504 1488) rotate(0 -420 -252)">
+<g class="key keypos-43 transparent" transform="translate(504 1512) rotate(0 -420 -252)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-44 transparent" transform="translate(688.8 1488) rotate(0 -504 -252)">
+<g class="key keypos-44 transparent" transform="translate(688.8 1512) rotate(0 -504 -252)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-45 transparent" transform="translate(882 1488) rotate(0 -588 -252)">
+<g class="key keypos-45 transparent" transform="translate(882 1512) rotate(0 -588 -252)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-46 transparent" transform="translate(966 1488) rotate(0 -672 -252)">
+<g class="key keypos-46 transparent" transform="translate(966 1512) rotate(0 -672 -252)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-47 transparent" transform="translate(1050 1488) rotate(0 -756 -252)">
+<g class="key keypos-47 transparent" transform="translate(1050 1512) rotate(0 -756 -252)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-48 " transform="translate(688.8 1420.8) rotate(0 0 -336)">
+<g class="key keypos-48 " transform="translate(688.8 1444.8) rotate(0 0 -336)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">ENTER</text>
 </g>
 </g>
 <g class="layer layer-layer_4" transform="translate(0 2224)">
-<text class="title" x="84" y="1604">layer_4</text>
-<text class="subtitle" x="84" y="1621">49 bindings</text>
-<g class="key keypos-0 transparent" transform="translate(84 1636) rotate(0 0 0)">
+<text class="title" x="84" y="1626">layer_4</text>
+<text class="subtitle" x="84" y="1643">49 bindings</text>
+<g class="key keypos-0 transparent" transform="translate(84 1664) rotate(0 0 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-1 transparent" transform="translate(168 1636) rotate(0 -84 0)">
+<g class="key keypos-1 transparent" transform="translate(168 1664) rotate(0 -84 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-2 transparent" transform="translate(252 1636) rotate(0 -168 0)">
+<g class="key keypos-2 transparent" transform="translate(252 1664) rotate(0 -168 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-3 transparent" transform="translate(336 1636) rotate(0 -252 0)">
+<g class="key keypos-3 transparent" transform="translate(336 1664) rotate(0 -252 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-4 transparent" transform="translate(420 1636) rotate(0 -336 0)">
+<g class="key keypos-4 transparent" transform="translate(420 1664) rotate(0 -336 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-5 transparent" transform="translate(504 1636) rotate(0 -420 0)">
+<g class="key keypos-5 transparent" transform="translate(504 1664) rotate(0 -420 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-6 transparent" transform="translate(688.8 1753.6) rotate(0 -504 0)">
+<g class="key keypos-6 transparent" transform="translate(688.8 1781.6) rotate(0 -504 0)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-7 transparent" transform="translate(882 1636) rotate(0 -588 0)">
+<g class="key keypos-7 transparent" transform="translate(882 1664) rotate(0 -588 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-8 transparent" transform="translate(966 1636) rotate(0 -672 0)">
+<g class="key keypos-8 transparent" transform="translate(966 1664) rotate(0 -672 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-9 transparent" transform="translate(1050 1636) rotate(0 -756 0)">
+<g class="key keypos-9 transparent" transform="translate(1050 1664) rotate(0 -756 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-10 transparent" transform="translate(1134 1636) rotate(0 -840 0)">
+<g class="key keypos-10 transparent" transform="translate(1134 1664) rotate(0 -840 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-11 transparent" transform="translate(1218 1636) rotate(0 -924 0)">
+<g class="key keypos-11 transparent" transform="translate(1218 1664) rotate(0 -924 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-12 transparent" transform="translate(1302 1636) rotate(0 -1008 0)">
+<g class="key keypos-12 transparent" transform="translate(1302 1664) rotate(0 -1008 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-13 transparent" transform="translate(84 1720) rotate(0 0 -84)">
+<g class="key keypos-13 transparent" transform="translate(84 1748) rotate(0 0 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-14 transparent" transform="translate(168 1720) rotate(0 -84 -84)">
+<g class="key keypos-14 transparent" transform="translate(168 1748) rotate(0 -84 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-15 transparent" transform="translate(252 1720) rotate(0 -168 -84)">
+<g class="key keypos-15 transparent" transform="translate(252 1748) rotate(0 -168 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-16 transparent" transform="translate(336 1720) rotate(0 -252 -84)">
+<g class="key keypos-16 transparent" transform="translate(336 1748) rotate(0 -252 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-17 transparent" transform="translate(420 1720) rotate(0 -336 -84)">
+<g class="key keypos-17 transparent" transform="translate(420 1748) rotate(0 -336 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-18 transparent" transform="translate(504 1720) rotate(0 -420 -84)">
+<g class="key keypos-18 transparent" transform="translate(504 1748) rotate(0 -420 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-19 transparent" transform="translate(621.6 1820.8) rotate(0 -504 -84)">
+<g class="key keypos-19 transparent" transform="translate(621.6 1848.8) rotate(0 -504 -84)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-20 transparent" transform="translate(882 1720) rotate(0 -588 -84)">
+<g class="key keypos-20 transparent" transform="translate(882 1748) rotate(0 -588 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-21 transparent" transform="translate(966 1720) rotate(0 -672 -84)">
+<g class="key keypos-21 transparent" transform="translate(966 1748) rotate(0 -672 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-22 transparent" transform="translate(1050 1720) rotate(0 -756 -84)">
+<g class="key keypos-22 transparent" transform="translate(1050 1748) rotate(0 -756 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-23 transparent" transform="translate(1134 1720) rotate(0 -840 -84)">
+<g class="key keypos-23 transparent" transform="translate(1134 1748) rotate(0 -840 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-24 transparent" transform="translate(1218 1720) rotate(0 -924 -84)">
+<g class="key keypos-24 transparent" transform="translate(1218 1748) rotate(0 -924 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-25 transparent" transform="translate(1302 1720) rotate(0 -1008 -84)">
+<g class="key keypos-25 transparent" transform="translate(1302 1748) rotate(0 -1008 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-26 transparent" transform="translate(84 1804) rotate(0 0 -168)">
+<g class="key keypos-26 transparent" transform="translate(84 1832) rotate(0 0 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-27 transparent" transform="translate(168 1804) rotate(0 -84 -168)">
+<g class="key keypos-27 transparent" transform="translate(168 1832) rotate(0 -84 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-28 transparent" transform="translate(252 1804) rotate(0 -168 -168)">
+<g class="key keypos-28 transparent" transform="translate(252 1832) rotate(0 -168 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-29 transparent" transform="translate(336 1804) rotate(0 -252 -168)">
+<g class="key keypos-29 transparent" transform="translate(336 1832) rotate(0 -252 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-30 transparent" transform="translate(420 1804) rotate(0 -336 -168)">
+<g class="key keypos-30 transparent" transform="translate(420 1832) rotate(0 -336 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-31 transparent" transform="translate(504 1804) rotate(0 -420 -168)">
+<g class="key keypos-31 transparent" transform="translate(504 1832) rotate(0 -420 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-32 transparent" transform="translate(756 1820.8) rotate(0 -504 -168)">
+<g class="key keypos-32 transparent" transform="translate(756 1848.8) rotate(0 -504 -168)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-33 transparent" transform="translate(882 1804) rotate(0 -588 -168)">
+<g class="key keypos-33 transparent" transform="translate(882 1832) rotate(0 -588 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-34 transparent" transform="translate(966 1804) rotate(0 -672 -168)">
+<g class="key keypos-34 transparent" transform="translate(966 1832) rotate(0 -672 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-35 transparent" transform="translate(1050 1804) rotate(0 -756 -168)">
+<g class="key keypos-35 transparent" transform="translate(1050 1832) rotate(0 -756 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-36 transparent" transform="translate(1134 1804) rotate(0 -840 -168)">
+<g class="key keypos-36 transparent" transform="translate(1134 1832) rotate(0 -840 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-37 transparent" transform="translate(1218 1804) rotate(0 -924 -168)">
+<g class="key keypos-37 transparent" transform="translate(1218 1832) rotate(0 -924 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-38 transparent" transform="translate(1302 1804) rotate(0 -1008 -168)">
+<g class="key keypos-38 transparent" transform="translate(1302 1832) rotate(0 -1008 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-39 transparent" transform="translate(646.8 1690.6) rotate(0 -84 -252)">
+<g class="key keypos-39 transparent" transform="translate(646.8 1718.6) rotate(0 -84 -252)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-40 transparent" transform="translate(730.8 1690.6) rotate(0 -168 -252)">
+<g class="key keypos-40 transparent" transform="translate(730.8 1718.6) rotate(0 -168 -252)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-41 transparent" transform="translate(336 1888) rotate(0 -252 -252)">
+<g class="key keypos-41 transparent" transform="translate(336 1916) rotate(0 -252 -252)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-42 transparent" transform="translate(420 1888) rotate(0 -336 -252)">
+<g class="key keypos-42 transparent" transform="translate(420 1916) rotate(0 -336 -252)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-43 transparent" transform="translate(504 1888) rotate(0 -420 -252)">
+<g class="key keypos-43 transparent" transform="translate(504 1916) rotate(0 -420 -252)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-44 transparent" transform="translate(688.8 1888) rotate(0 -504 -252)">
+<g class="key keypos-44 transparent" transform="translate(688.8 1916) rotate(0 -504 -252)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-45 transparent" transform="translate(882 1888) rotate(0 -588 -252)">
+<g class="key keypos-45 transparent" transform="translate(882 1916) rotate(0 -588 -252)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-46 transparent" transform="translate(966 1888) rotate(0 -672 -252)">
+<g class="key keypos-46 transparent" transform="translate(966 1916) rotate(0 -672 -252)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-47 transparent" transform="translate(1050 1888) rotate(0 -756 -252)">
+<g class="key keypos-47 transparent" transform="translate(1050 1916) rotate(0 -756 -252)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-48 " transform="translate(688.8 1820.8) rotate(0 0 -336)">
+<g class="key keypos-48 " transform="translate(688.8 1848.8) rotate(0 0 -336)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">ENTER</text>
 </g>
 </g>
 <g class="layer layer-layer_5" transform="translate(0 2780)">
-<text class="title" x="84" y="2004">layer_5</text>
-<text class="subtitle" x="84" y="2021">49 bindings</text>
-<g class="key keypos-0 transparent" transform="translate(84 2036) rotate(0 0 0)">
+<text class="title" x="84" y="2030">layer_5</text>
+<text class="subtitle" x="84" y="2047">49 bindings</text>
+<g class="key keypos-0 transparent" transform="translate(84 2068) rotate(0 0 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-1 transparent" transform="translate(168 2036) rotate(0 -84 0)">
+<g class="key keypos-1 transparent" transform="translate(168 2068) rotate(0 -84 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-2 transparent" transform="translate(252 2036) rotate(0 -168 0)">
+<g class="key keypos-2 transparent" transform="translate(252 2068) rotate(0 -168 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-3 transparent" transform="translate(336 2036) rotate(0 -252 0)">
+<g class="key keypos-3 transparent" transform="translate(336 2068) rotate(0 -252 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-4 transparent" transform="translate(420 2036) rotate(0 -336 0)">
+<g class="key keypos-4 transparent" transform="translate(420 2068) rotate(0 -336 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-5 transparent" transform="translate(504 2036) rotate(0 -420 0)">
+<g class="key keypos-5 transparent" transform="translate(504 2068) rotate(0 -420 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-6 transparent" transform="translate(688.8 2153.6) rotate(0 -504 0)">
+<g class="key keypos-6 transparent" transform="translate(688.8 2185.6) rotate(0 -504 0)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-7 transparent" transform="translate(882 2036) rotate(0 -588 0)">
+<g class="key keypos-7 transparent" transform="translate(882 2068) rotate(0 -588 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-8 transparent" transform="translate(966 2036) rotate(0 -672 0)">
+<g class="key keypos-8 transparent" transform="translate(966 2068) rotate(0 -672 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-9 transparent" transform="translate(1050 2036) rotate(0 -756 0)">
+<g class="key keypos-9 transparent" transform="translate(1050 2068) rotate(0 -756 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-10 transparent" transform="translate(1134 2036) rotate(0 -840 0)">
+<g class="key keypos-10 transparent" transform="translate(1134 2068) rotate(0 -840 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-11 transparent" transform="translate(1218 2036) rotate(0 -924 0)">
+<g class="key keypos-11 transparent" transform="translate(1218 2068) rotate(0 -924 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-12 transparent" transform="translate(1302 2036) rotate(0 -1008 0)">
+<g class="key keypos-12 transparent" transform="translate(1302 2068) rotate(0 -1008 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-13 transparent" transform="translate(84 2120) rotate(0 0 -84)">
+<g class="key keypos-13 transparent" transform="translate(84 2152) rotate(0 0 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-14 transparent" transform="translate(168 2120) rotate(0 -84 -84)">
+<g class="key keypos-14 transparent" transform="translate(168 2152) rotate(0 -84 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-15 transparent" transform="translate(252 2120) rotate(0 -168 -84)">
+<g class="key keypos-15 transparent" transform="translate(252 2152) rotate(0 -168 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-16 transparent" transform="translate(336 2120) rotate(0 -252 -84)">
+<g class="key keypos-16 transparent" transform="translate(336 2152) rotate(0 -252 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-17 transparent" transform="translate(420 2120) rotate(0 -336 -84)">
+<g class="key keypos-17 transparent" transform="translate(420 2152) rotate(0 -336 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-18 transparent" transform="translate(504 2120) rotate(0 -420 -84)">
+<g class="key keypos-18 transparent" transform="translate(504 2152) rotate(0 -420 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-19 transparent" transform="translate(621.6 2220.8) rotate(0 -504 -84)">
+<g class="key keypos-19 transparent" transform="translate(621.6 2252.8) rotate(0 -504 -84)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-20 transparent" transform="translate(882 2120) rotate(0 -588 -84)">
+<g class="key keypos-20 transparent" transform="translate(882 2152) rotate(0 -588 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-21 transparent" transform="translate(966 2120) rotate(0 -672 -84)">
+<g class="key keypos-21 transparent" transform="translate(966 2152) rotate(0 -672 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-22 transparent" transform="translate(1050 2120) rotate(0 -756 -84)">
+<g class="key keypos-22 transparent" transform="translate(1050 2152) rotate(0 -756 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-23 transparent" transform="translate(1134 2120) rotate(0 -840 -84)">
+<g class="key keypos-23 transparent" transform="translate(1134 2152) rotate(0 -840 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-24 transparent" transform="translate(1218 2120) rotate(0 -924 -84)">
+<g class="key keypos-24 transparent" transform="translate(1218 2152) rotate(0 -924 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-25 transparent" transform="translate(1302 2120) rotate(0 -1008 -84)">
+<g class="key keypos-25 transparent" transform="translate(1302 2152) rotate(0 -1008 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-26 transparent" transform="translate(84 2204) rotate(0 0 -168)">
+<g class="key keypos-26 transparent" transform="translate(84 2236) rotate(0 0 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-27 transparent" transform="translate(168 2204) rotate(0 -84 -168)">
+<g class="key keypos-27 transparent" transform="translate(168 2236) rotate(0 -84 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-28 transparent" transform="translate(252 2204) rotate(0 -168 -168)">
+<g class="key keypos-28 transparent" transform="translate(252 2236) rotate(0 -168 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-29 transparent" transform="translate(336 2204) rotate(0 -252 -168)">
+<g class="key keypos-29 transparent" transform="translate(336 2236) rotate(0 -252 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-30 transparent" transform="translate(420 2204) rotate(0 -336 -168)">
+<g class="key keypos-30 transparent" transform="translate(420 2236) rotate(0 -336 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-31 transparent" transform="translate(504 2204) rotate(0 -420 -168)">
+<g class="key keypos-31 transparent" transform="translate(504 2236) rotate(0 -420 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-32 transparent" transform="translate(756 2220.8) rotate(0 -504 -168)">
+<g class="key keypos-32 transparent" transform="translate(756 2252.8) rotate(0 -504 -168)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-33 transparent" transform="translate(882 2204) rotate(0 -588 -168)">
+<g class="key keypos-33 transparent" transform="translate(882 2236) rotate(0 -588 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-34 transparent" transform="translate(966 2204) rotate(0 -672 -168)">
+<g class="key keypos-34 transparent" transform="translate(966 2236) rotate(0 -672 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-35 transparent" transform="translate(1050 2204) rotate(0 -756 -168)">
+<g class="key keypos-35 transparent" transform="translate(1050 2236) rotate(0 -756 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-36 transparent" transform="translate(1134 2204) rotate(0 -840 -168)">
+<g class="key keypos-36 transparent" transform="translate(1134 2236) rotate(0 -840 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-37 transparent" transform="translate(1218 2204) rotate(0 -924 -168)">
+<g class="key keypos-37 transparent" transform="translate(1218 2236) rotate(0 -924 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-38 transparent" transform="translate(1302 2204) rotate(0 -1008 -168)">
+<g class="key keypos-38 transparent" transform="translate(1302 2236) rotate(0 -1008 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-39 transparent" transform="translate(646.8 2090.6) rotate(0 -84 -252)">
+<g class="key keypos-39 transparent" transform="translate(646.8 2122.6) rotate(0 -84 -252)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-40 transparent" transform="translate(730.8 2090.6) rotate(0 -168 -252)">
+<g class="key keypos-40 transparent" transform="translate(730.8 2122.6) rotate(0 -168 -252)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-41 transparent" transform="translate(336 2288) rotate(0 -252 -252)">
+<g class="key keypos-41 transparent" transform="translate(336 2320) rotate(0 -252 -252)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-42 transparent" transform="translate(420 2288) rotate(0 -336 -252)">
+<g class="key keypos-42 transparent" transform="translate(420 2320) rotate(0 -336 -252)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-43 transparent" transform="translate(504 2288) rotate(0 -420 -252)">
+<g class="key keypos-43 transparent" transform="translate(504 2320) rotate(0 -420 -252)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-44 transparent" transform="translate(688.8 2288) rotate(0 -504 -252)">
+<g class="key keypos-44 transparent" transform="translate(688.8 2320) rotate(0 -504 -252)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-45 transparent" transform="translate(882 2288) rotate(0 -588 -252)">
+<g class="key keypos-45 transparent" transform="translate(882 2320) rotate(0 -588 -252)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-46 transparent" transform="translate(966 2288) rotate(0 -672 -252)">
+<g class="key keypos-46 transparent" transform="translate(966 2320) rotate(0 -672 -252)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-47 transparent" transform="translate(1050 2288) rotate(0 -756 -252)">
+<g class="key keypos-47 transparent" transform="translate(1050 2320) rotate(0 -756 -252)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-48 " transform="translate(688.8 2220.8) rotate(0 0 -336)">
+<g class="key keypos-48 " transform="translate(688.8 2252.8) rotate(0 0 -336)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">ENTER</text>
 </g>
 </g>
 <g class="layer layer-layer_6" transform="translate(0 3336)">
-<text class="title" x="84" y="2404">layer_6</text>
-<text class="subtitle" x="84" y="2421">49 bindings</text>
-<g class="key keypos-0 transparent" transform="translate(84 2436) rotate(0 0 0)">
+<text class="title" x="84" y="2434">layer_6</text>
+<text class="subtitle" x="84" y="2451">49 bindings</text>
+<g class="key keypos-0 transparent" transform="translate(84 2472) rotate(0 0 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-1 transparent" transform="translate(168 2436) rotate(0 -84 0)">
+<g class="key keypos-1 transparent" transform="translate(168 2472) rotate(0 -84 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-2 transparent" transform="translate(252 2436) rotate(0 -168 0)">
+<g class="key keypos-2 transparent" transform="translate(252 2472) rotate(0 -168 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-3 transparent" transform="translate(336 2436) rotate(0 -252 0)">
+<g class="key keypos-3 transparent" transform="translate(336 2472) rotate(0 -252 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-4 transparent" transform="translate(420 2436) rotate(0 -336 0)">
+<g class="key keypos-4 transparent" transform="translate(420 2472) rotate(0 -336 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-5 transparent" transform="translate(504 2436) rotate(0 -420 0)">
+<g class="key keypos-5 transparent" transform="translate(504 2472) rotate(0 -420 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-6 transparent" transform="translate(688.8 2553.6) rotate(0 -504 0)">
+<g class="key keypos-6 transparent" transform="translate(688.8 2589.6) rotate(0 -504 0)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-7 transparent" transform="translate(882 2436) rotate(0 -588 0)">
+<g class="key keypos-7 transparent" transform="translate(882 2472) rotate(0 -588 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-8 transparent" transform="translate(966 2436) rotate(0 -672 0)">
+<g class="key keypos-8 transparent" transform="translate(966 2472) rotate(0 -672 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-9 transparent" transform="translate(1050 2436) rotate(0 -756 0)">
+<g class="key keypos-9 transparent" transform="translate(1050 2472) rotate(0 -756 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-10 transparent" transform="translate(1134 2436) rotate(0 -840 0)">
+<g class="key keypos-10 transparent" transform="translate(1134 2472) rotate(0 -840 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-11 transparent" transform="translate(1218 2436) rotate(0 -924 0)">
+<g class="key keypos-11 transparent" transform="translate(1218 2472) rotate(0 -924 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-12 transparent" transform="translate(1302 2436) rotate(0 -1008 0)">
+<g class="key keypos-12 transparent" transform="translate(1302 2472) rotate(0 -1008 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-13 transparent" transform="translate(84 2520) rotate(0 0 -84)">
+<g class="key keypos-13 transparent" transform="translate(84 2556) rotate(0 0 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-14 transparent" transform="translate(168 2520) rotate(0 -84 -84)">
+<g class="key keypos-14 transparent" transform="translate(168 2556) rotate(0 -84 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-15 transparent" transform="translate(252 2520) rotate(0 -168 -84)">
+<g class="key keypos-15 transparent" transform="translate(252 2556) rotate(0 -168 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-16 transparent" transform="translate(336 2520) rotate(0 -252 -84)">
+<g class="key keypos-16 transparent" transform="translate(336 2556) rotate(0 -252 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-17 transparent" transform="translate(420 2520) rotate(0 -336 -84)">
+<g class="key keypos-17 transparent" transform="translate(420 2556) rotate(0 -336 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-18 transparent" transform="translate(504 2520) rotate(0 -420 -84)">
+<g class="key keypos-18 transparent" transform="translate(504 2556) rotate(0 -420 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-19 transparent" transform="translate(621.6 2620.8) rotate(0 -504 -84)">
+<g class="key keypos-19 transparent" transform="translate(621.6 2656.8) rotate(0 -504 -84)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-20 transparent" transform="translate(882 2520) rotate(0 -588 -84)">
+<g class="key keypos-20 transparent" transform="translate(882 2556) rotate(0 -588 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-21 transparent" transform="translate(966 2520) rotate(0 -672 -84)">
+<g class="key keypos-21 transparent" transform="translate(966 2556) rotate(0 -672 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-22 transparent" transform="translate(1050 2520) rotate(0 -756 -84)">
+<g class="key keypos-22 transparent" transform="translate(1050 2556) rotate(0 -756 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-23 transparent" transform="translate(1134 2520) rotate(0 -840 -84)">
+<g class="key keypos-23 transparent" transform="translate(1134 2556) rotate(0 -840 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-24 transparent" transform="translate(1218 2520) rotate(0 -924 -84)">
+<g class="key keypos-24 transparent" transform="translate(1218 2556) rotate(0 -924 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-25 transparent" transform="translate(1302 2520) rotate(0 -1008 -84)">
+<g class="key keypos-25 transparent" transform="translate(1302 2556) rotate(0 -1008 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-26 transparent" transform="translate(84 2604) rotate(0 0 -168)">
+<g class="key keypos-26 transparent" transform="translate(84 2640) rotate(0 0 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-27 transparent" transform="translate(168 2604) rotate(0 -84 -168)">
+<g class="key keypos-27 transparent" transform="translate(168 2640) rotate(0 -84 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-28 transparent" transform="translate(252 2604) rotate(0 -168 -168)">
+<g class="key keypos-28 transparent" transform="translate(252 2640) rotate(0 -168 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-29 transparent" transform="translate(336 2604) rotate(0 -252 -168)">
+<g class="key keypos-29 transparent" transform="translate(336 2640) rotate(0 -252 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-30 transparent" transform="translate(420 2604) rotate(0 -336 -168)">
+<g class="key keypos-30 transparent" transform="translate(420 2640) rotate(0 -336 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-31 transparent" transform="translate(504 2604) rotate(0 -420 -168)">
+<g class="key keypos-31 transparent" transform="translate(504 2640) rotate(0 -420 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-32 transparent" transform="translate(756 2620.8) rotate(0 -504 -168)">
+<g class="key keypos-32 transparent" transform="translate(756 2656.8) rotate(0 -504 -168)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-33 transparent" transform="translate(882 2604) rotate(0 -588 -168)">
+<g class="key keypos-33 transparent" transform="translate(882 2640) rotate(0 -588 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-34 transparent" transform="translate(966 2604) rotate(0 -672 -168)">
+<g class="key keypos-34 transparent" transform="translate(966 2640) rotate(0 -672 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-35 transparent" transform="translate(1050 2604) rotate(0 -756 -168)">
+<g class="key keypos-35 transparent" transform="translate(1050 2640) rotate(0 -756 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-36 transparent" transform="translate(1134 2604) rotate(0 -840 -168)">
+<g class="key keypos-36 transparent" transform="translate(1134 2640) rotate(0 -840 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-37 transparent" transform="translate(1218 2604) rotate(0 -924 -168)">
+<g class="key keypos-37 transparent" transform="translate(1218 2640) rotate(0 -924 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-38 transparent" transform="translate(1302 2604) rotate(0 -1008 -168)">
+<g class="key keypos-38 transparent" transform="translate(1302 2640) rotate(0 -1008 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-39 transparent" transform="translate(646.8 2490.6) rotate(0 -84 -252)">
+<g class="key keypos-39 transparent" transform="translate(646.8 2526.6) rotate(0 -84 -252)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-40 transparent" transform="translate(730.8 2490.6) rotate(0 -168 -252)">
+<g class="key keypos-40 transparent" transform="translate(730.8 2526.6) rotate(0 -168 -252)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-41 transparent" transform="translate(336 2688) rotate(0 -252 -252)">
+<g class="key keypos-41 transparent" transform="translate(336 2724) rotate(0 -252 -252)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-42 transparent" transform="translate(420 2688) rotate(0 -336 -252)">
+<g class="key keypos-42 transparent" transform="translate(420 2724) rotate(0 -336 -252)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-43 transparent" transform="translate(504 2688) rotate(0 -420 -252)">
+<g class="key keypos-43 transparent" transform="translate(504 2724) rotate(0 -420 -252)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-44 transparent" transform="translate(688.8 2688) rotate(0 -504 -252)">
+<g class="key keypos-44 transparent" transform="translate(688.8 2724) rotate(0 -504 -252)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-45 transparent" transform="translate(882 2688) rotate(0 -588 -252)">
+<g class="key keypos-45 transparent" transform="translate(882 2724) rotate(0 -588 -252)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-46 transparent" transform="translate(966 2688) rotate(0 -672 -252)">
+<g class="key keypos-46 transparent" transform="translate(966 2724) rotate(0 -672 -252)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-47 transparent" transform="translate(1050 2688) rotate(0 -756 -252)">
+<g class="key keypos-47 transparent" transform="translate(1050 2724) rotate(0 -756 -252)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-48 " transform="translate(688.8 2620.8) rotate(0 0 -336)">
+<g class="key keypos-48 " transform="translate(688.8 2656.8) rotate(0 0 -336)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">ENTER</text>
 </g>
