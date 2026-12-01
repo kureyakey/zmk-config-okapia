@@ -1,3 +1,5 @@
+git rebase --abort
+mkdir -p scripts
 cat <<'EOF' > scripts/customize_okapia_svg.py
 import html
 import json
