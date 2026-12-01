@@ -1,3 +1,4 @@
+cat <<'EOF' > scripts/customize_okapia_svg.py
 import html
 import json
 import re
@@ -9,13 +10,12 @@ def main() -> None:
     json_path = Path("config/okapia.json")
     unit_px = 84.0
     circle_radius = 28.0
-    left_margin_px = 1.0 * unit_px  # 84px（最左キーのx位置に揃える）
-    top_pad_px = 48.0               # 上部余白（タイトル＋サブタイトル＋少しの余白）
-    layer_gap_px = 20.0             # レイヤー間の余白（詰める）
+    left_margin_px = 1.0 * unit_px
+    top_pad_px = 48.0
+    layer_gap_px = 20.0
 
     s = svg_path.read_text(encoding="utf-8")
 
-    # 1. 4色構成（藍色ベース + オレンジ差し色）
     color_map = {
         "#f8faf7": "#162238",
         "#f3f5f2": "#162238",
@@ -38,11 +38,9 @@ def main() -> None:
     for k, v in color_map.items():
         s = s.replace(k, v).replace(k.upper(), v)
 
-    # 2. 円形キーを他キーと同じ色にする
     s = re.sub(r'(\.key\s+)(rect)\b', r'\1rect, \1circle', s)
     s = re.sub(r'\b(rect)(\.key)\b', r'rect\2, circle\2', s)
 
-    # 3. 補助文字・コンボ文字・サブタイトル拡大
     sizes = {
         ".key .hold, .key .matrix": "10px",
         ".combo .combo-label": "12px",
@@ -57,7 +55,6 @@ def main() -> None:
             flags=re.S,
         )
 
-    # 4. 長いキーラベル（8文字以上）のみ <tspan> で2行折り返し
     pat = re.compile(r'(<text\b[^>]*class="[^"]*\btap\b[^"]*"[^>]*>)([^<]+)(</text>)')
 
     def split_label(txt: str):
@@ -92,7 +89,6 @@ def main() -> None:
 
     s = pat.sub(repl_text, s)
 
-    # 5. config/okapia.json の座標反映と指定7キーの円形化
     max_x_px = 16.5 * unit_px
     key_span_h_px = 4.0 * unit_px
     total_layers = 1
@@ -107,13 +103,13 @@ def main() -> None:
         layer_block_h = key_span_h_px + top_pad_px + layer_gap_px
 
         target_coords = {
-            (0, 6),  # ANO 上
-            (1, 6),  # ANO 左
-            (2, 6),  # ANO 右
-            (3, 6),  # ANO 下
-            (4, 0),  # ANO 中央
-            (3, 1),  # エンコーダプッシュボタン 1
-            (3, 2),  # エンコーダプッシュボタン 2
+            (0, 6),
+            (1, 6),
+            (2, 6),
+            (3, 6),
+            (4, 0),
+            (3, 1),
+            (3, 2),
         }
         circle_indices = {
             i for i, item in enumerate(layout_items)
@@ -162,7 +158,6 @@ def main() -> None:
     else:
         layer_block_h = key_span_h_px + top_pad_px + layer_gap_px
 
-    # 6. レイヤー名（class="title"）とサブタイトル（class="subtitle"）を最左キーのx位置・すぐ上に配置
     title_pat = re.compile(r'(<text\b[^>]*class="[^"]*\btitle\b[^"]*"[^>]*>)(.*?)(</text>)', re.S)
     subtitle_pat = re.compile(r'(<text\b[^>]*class="[^"]*\bsubtitle\b[^"]*"[^>]*>)(.*?)(</text>)', re.S)
     title_idx = {"n": 0}
@@ -196,7 +191,6 @@ def main() -> None:
     s = title_pat.sub(fix_title, s)
     s = subtitle_pat.sub(fix_subtitle, s)
 
-    # 7. 左右等間隔の余白と、全レイヤーが切れずに収まる viewBox / svg サイズ調整
     right_margin_px = 1.0 * unit_px
     total_w = max_x_px + right_margin_px
     total_h = total_layers * layer_block_h + 16.0
@@ -220,3 +214,4 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+EOF
