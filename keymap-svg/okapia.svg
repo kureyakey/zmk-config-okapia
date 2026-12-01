@@ -3,22 +3,22 @@
 svg.physical-layout { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; background: #162238; color: #eef3fc; }
 .key rect { fill: #223354; stroke: #eef3fc; stroke-width: 1.25; }
 .key text { text-anchor: middle; dominant-baseline: middle; fill: #eef3fc; }
-.key .tap { font-size: 11px; font-weight: 700; }
-.key .hold, .key .matrix { font-size: 7.5px; fill: #f97316; }
+.key .tap { font-size: 14.9px; font-weight: 700; }
+.key .hold, .key .matrix { font-size: 10px; fill: #f97316; }
 .key.transparent rect { fill: #162238; stroke-dasharray: 4 3; }
 .key.transparent text { fill: #eef3fc; }
 .key.none rect { fill: #162238; }
 .module rect, .module circle { fill: #e8f1f2; stroke: #f97316; stroke-width: 1.25; stroke-dasharray: 5 3; }
 .module-trackball circle, .module-rotary-encoder circle { fill: #223354; stroke: #f97316; stroke-dasharray: none; }
 .module text { text-anchor: middle; dominant-baseline: middle; fill: #eef3fc; }
-.module .module-label { font-size: 10px; font-weight: 700; }
-.module .module-type { font-size: 7.5px; fill: #f97316; }
+.module .module-label { font-size: 13.5px; font-weight: 700; }
+.module .module-type { font-size: 10px; fill: #f97316; }
 .combo polyline { fill: none; stroke: #f97316; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; opacity: 0.92; }
 .combo .combo-dot { fill: #f97316; stroke: #223354; stroke-width: 1.2; }
 .combo .combo-label-bg { fill: #223354; stroke: #f97316; stroke-width: 1.1; }
-.combo .combo-label { font-size: 9px; font-weight: 700; text-anchor: middle; dominant-baseline: middle; fill: #eef3fc; }
-.title { font-size: 16px; font-weight: 700; text-anchor: start; dominant-baseline: hanging; fill: #eef3fc; }
-.subtitle { font-size: 10px; fill: #f97316; text-anchor: start; dominant-baseline: hanging; }
+.combo .combo-label { font-size: 12px; font-weight: 700; text-anchor: middle; dominant-baseline: middle; fill: #eef3fc; }
+.title { font-size: 21.6px; font-weight: 700; text-anchor: start; dominant-baseline: hanging; fill: #eef3fc; }
+.subtitle { font-size: 12px; fill: #f97316; text-anchor: start; dominant-baseline: hanging; }
 .origin { fill: #f97316; opacity: 0.75; }
 </style>
 <title>default</title>
