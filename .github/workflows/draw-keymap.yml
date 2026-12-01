@@ -40,6 +40,89 @@ jobs:
             --keymap config/okapia.keymap \
             --key-unit-px 84
 
+      - name: Customize SVG colors, sub-fonts, and wrap long labels
+        run: |
+          python3 - <<'EOF'
+          import re
+          from pathlib import Path
+
+          p = Path("keymap-svg/okapia.svg")
+          s = p.read_text(encoding="utf-8")
+
+          # 1. 4色構成（藍色ベース + オレンジ差し色）
+          r = {
+              "#f8faf7": "#162238",
+              "#f3f5f2": "#162238",
+              "#ecefed": "#162238",
+              "#ffffff": "#223354",
+              "#e8f1f2": "#223354",
+              "#edf4e8": "#223354",
+              "#fff4df": "#223354",
+              "#1d2520": "#eef3fc",
+              "#24434a": "#eef3fc",
+              "#8a958d": "#eef3fc",
+              "#9aa39d": "#eef3fc",
+              "#6f330f": "#eef3fc",
+              "#69736c": "#f97316",
+              "#6e8a52": "#f97316",
+              "#527a82": "#f97316",
+              "#d46f2c": "#f97316",
+              "#d1495b": "#f97316",
+          }
+          for k, v in r.items():
+              s = s.replace(k, v).replace(k.upper(), v)
+
+          # 2. メインのキー文字（.key .tap）は維持し、補助文字・コンボ文字・サブタイトルを拡大
+          sizes = {
+              ".key .hold, .key .matrix": "10px",
+              ".combo .combo-label": "12px",
+              ".module .module-type": "10px",
+              ".subtitle": "12px",
+          }
+          for sel, val in sizes.items():
+              s = re.sub(
+                  rf"({re.escape(sel)}\s*\{{[^}}]*?font-size:\s*)([0-9.]+px)",
+                  rf"\g<1>{val}",
+                  s,
+                  flags=re.S,
+              )
+
+          # 3. 長いキーラベル（8文字以上）のみ <tspan> で2行折り返し
+          pat = re.compile(r'(<text\b[^>]*class="[^"]*\btap\b[^"]*"[^>]*>)([^<]+)(</text>)')
+
+          def split_label(txt: str):
+              t = txt.strip()
+              if len(t) < 8:
+                  return [t]
+              mid = len(t) // 2
+              left_idx = t.rfind("_", 0, mid + 2)
+              right_idx = t.find("_", max(0, mid - 2))
+              if left_idx > 0:
+                  return [t[:left_idx], t[left_idx + 1:]]
+              if right_idx > 0:
+                  return [t[:right_idx], t[right_idx + 1:]]
+              return [t[:mid], t[mid:]]
+
+          def repl(m):
+              open_tag, txt, close_tag = m.groups()
+              parts = split_label(txt)
+              if len(parts) == 1:
+                  return m.group(0)
+              xm = re.search(r'\bx="([^"]+)"', open_tag)
+              ym = re.search(r'\by="([^"]+)"', open_tag)
+              x = xm.group(1) if xm else "42"
+              y = float(ym.group(1)) if ym else 42.0
+              dy_step = 11.0
+              start_y = y - (dy_step * (len(parts) - 1)) / 2.0
+              spans = "".join(
+                  f'<tspan x="{x}" y="{start_y + i * dy_step:g}">{pt}</tspan>'
+                  for i, pt in enumerate(parts)
+              )
+              return f"{open_tag}{spans}{close_tag}"
+
+          p.write_text(pat.sub(repl, s), encoding="utf-8")
+          EOF
+
       - name: Commit updated SVG
         env:
           COMMIT_MESSAGE: "[Draw keymap-svg] ${{ github.event.head_commit.message || 'manual run' }}"
