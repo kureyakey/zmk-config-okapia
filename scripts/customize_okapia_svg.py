@@ -9,10 +9,10 @@ def main() -> None:
     json_path = Path("config/okapia.json")
     unit_px = 84.0
     circle_radius = 28.0
-    left_margin_px = 1.0 * unit_px  # 84px（左マージン・レイヤー見出しx座標）
-    right_margin_px = 1.0 * unit_px  # 84px（右マージン）
-    top_pad_px = 42.0                # タイトル・サブタイトル＋上余白
-    layer_gap_px = 8.0               # レイヤー同士の隙間（最小限に詰める）
+    left_margin_px = 1.0 * unit_px   # 84px（左余白・レイヤータイトルx座標）
+    right_margin_px = 1.0 * unit_px  # 84px（右余白）
+    top_pad_px = 42.0                # レイヤー上部のタイトル・サブタイトル余白
+    layer_gap_px = 12.0              # レイヤー間の縦余白
     bottom_pad_px = 16.0             # 最下部余白
 
     s = svg_path.read_text(encoding="utf-8")
@@ -149,11 +149,7 @@ def main() -> None:
                 pos_idx = idx % n_keys
                 item = layout_items[pos_idx]
 
-                # min_x が 0 以上の場合はそのまま unit_px 基準で左マージンへ合わせる
-                x_offset = min_x if min_x > 0 else 0.0
-                px = (float(item["x"]) - x_offset) * unit_px + (
-                    left_margin_px if min_x == 0 else 0.0
-                )
+                px = (float(item["x"]) - min_x) * unit_px + left_margin_px
                 py = (
                     layer_i * layer_block_h
                     + top_pad_px
