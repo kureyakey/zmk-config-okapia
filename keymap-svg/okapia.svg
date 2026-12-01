@@ -1,7 +1,7 @@
-<svg width="1152" height="3850" viewBox="0 0 1152 3850" class="physical-layout" xmlns="http://www.w3.org/2000/svg">
+<svg width="1152" height="3850" viewBox="0 0 1450 3850" class="physical-layout" xmlns="http://www.w3.org/2000/svg">
 <style>
 svg.physical-layout { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; background: #162238; color: #eef3fc; }
-.key rect { fill: #223354; stroke: #eef3fc; stroke-width: 1.25; }
+.key rect, .key circle { fill: #223354; stroke: #eef3fc; stroke-width: 1.25; }
 .key text { text-anchor: middle; dominant-baseline: middle; fill: #eef3fc; }
 .key .tap { font-size: 11px; font-weight: 700; }
 .key .hold, .key .matrix { font-size: 10px; fill: #f97316; }
