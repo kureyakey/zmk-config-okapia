@@ -10,8 +10,8 @@ def main() -> None:
     unit_px = 84.0
     circle_radius = 28.0
     left_margin_px = 1.0 * unit_px
-    top_pad_px = 48.0
-    layer_gap_px = 20.0
+    top_pad_px = 44.0
+    layer_gap_px = 12.0
 
     s = svg_path.read_text(encoding="utf-8")
 
@@ -89,6 +89,7 @@ def main() -> None:
     s = pat.sub(repl_text, s)
 
     max_x_px = 16.5 * unit_px
+    min_y_units = 0.0
     key_span_h_px = 4.0 * unit_px
     total_layers = 1
 
@@ -97,7 +98,9 @@ def main() -> None:
         layout_items = data.get("layouts", {}).get("default_layout", {}).get("layout", [])
         if layout_items:
             max_x_px = max(float(it["x"]) for it in layout_items) * unit_px + unit_px
-            key_span_h_px = (max(float(it["y"]) for it in layout_items) + 1.0) * unit_px
+            min_y_units = min(float(it["y"]) for it in layout_items)
+            max_y_units = max(float(it["y"]) for it in layout_items) + 1.0
+            key_span_h_px = max(unit_px, (max_y_units - min_y_units) * unit_px)
 
         layer_block_h = key_span_h_px + top_pad_px + layer_gap_px
 
@@ -130,7 +133,7 @@ def main() -> None:
                 pos_idx = idx % n_keys
                 item = layout_items[pos_idx]
                 px = float(item["x"]) * unit_px
-                py = layer_i * layer_block_h + top_pad_px + float(item["y"]) * unit_px
+                py = layer_i * layer_block_h + top_pad_px + (float(item["y"]) - min_y_units) * unit_px
 
                 if re.search(r'\btransform="[^"]*"', open_g):
                     tr_m = re.search(r'\btransform="([^"]*)"', open_g)
@@ -177,14 +180,14 @@ def main() -> None:
         open_t, inner_t, close_t = m.groups()
         l_num = title_idx["n"]
         title_idx["n"] += 1
-        target_y = l_num * layer_block_h + 10.0
+        target_y = l_num * layer_block_h + 8.0
         return f"{set_xy(open_t, left_margin_px, target_y)}{inner_t}{close_t}"
 
     def fix_subtitle(m):
         open_t, inner_t, close_t = m.groups()
         l_num = subtitle_idx["n"]
         subtitle_idx["n"] += 1
-        target_y = l_num * layer_block_h + 27.0
+        target_y = l_num * layer_block_h + 25.0
         return f"{set_xy(open_t, left_margin_px, target_y)}{inner_t}{close_t}"
 
     s = title_pat.sub(fix_title, s)
@@ -192,7 +195,7 @@ def main() -> None:
 
     right_margin_px = 1.0 * unit_px
     total_w = max_x_px + right_margin_px
-    total_h = total_layers * layer_block_h + 16.0
+    total_h = total_layers * layer_block_h + 12.0
 
     def fix_svg_tag(m):
         tag = m.group(0)
