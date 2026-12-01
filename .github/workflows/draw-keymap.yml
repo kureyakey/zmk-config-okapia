@@ -43,13 +43,13 @@ jobs:
       - name: Customize SVG colors, sub-fonts, and wrap long labels
         run: |
           python3 - <<'EOF'
+          import html
           import re
           from pathlib import Path
 
           p = Path("keymap-svg/okapia.svg")
           s = p.read_text(encoding="utf-8")
 
-          # 1. 4色構成（藍色ベース + オレンジ差し色）
           r = {
               "#f8faf7": "#162238",
               "#f3f5f2": "#162238",
@@ -72,7 +72,6 @@ jobs:
           for k, v in r.items():
               s = s.replace(k, v).replace(k.upper(), v)
 
-          # 2. メインのキー文字（.key .tap）は維持し、補助文字・コンボ文字・サブタイトルを拡大
           sizes = {
               ".key .hold, .key .matrix": "10px",
               ".combo .combo-label": "12px",
@@ -87,7 +86,6 @@ jobs:
                   flags=re.S,
               )
 
-          # 3. 長いキーラベル（8文字以上）のみ <tspan> で2行折り返し
           pat = re.compile(r'(<text\b[^>]*class="[^"]*\btap\b[^"]*"[^>]*>)([^<]+)(</text>)')
 
           def split_label(txt: str):
@@ -115,7 +113,7 @@ jobs:
               dy_step = 11.0
               start_y = y - (dy_step * (len(parts) - 1)) / 2.0
               spans = "".join(
-                  f'<tspan x="{x}" y="{start_y + i * dy_step:g}">{pt}</tspan>'
+                  f'<tspan x="{x}" y="{start_y + i * dy_step:g}">{html.escape(pt, quote=False)}</tspan>'
                   for i, pt in enumerate(parts)
               )
               return f"{open_tag}{spans}{close_tag}"
