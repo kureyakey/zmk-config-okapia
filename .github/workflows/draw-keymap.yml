@@ -177,4 +177,62 @@ jobs:
                   total_layers = max(1, (len(key_groups_all) + n_keys - 1) // n_keys)
 
                   key_counter = {"idx": 0}
-                  key
+                  key_g_pat = re.compile(r'(<g\b[^>]*class="[^"]*\bkey\b[^"]*"[^>]*>)(.*?)(</g>)', re.S)
+
+                  def repl_key_group(m):
+                      open_g, inner, close_g = m.groups()
+                      idx = key_counter["idx"]
+                      key_counter["idx"] += 1
+                      layer_i = idx // n_keys
+                      pos_idx = idx % n_keys
+                      item = layout_items[pos_idx]
+                      px = float(item["x"]) * unit_px
+                      py = layer_i * layer_block_h + top_pad_px + float(item["y"]) * unit_px
+
+                      if re.search(r'\btransform="[^"]*"', open_g):
+                          tr_m = re.search(r'\btransform="([^"]*)"', open_g)
+                          tr_val = tr_m.group(1)
+                          if re.search(r"translate\([^)]*\)", tr_val):
+                              new_tr = re.sub(r"translate\([^)]*\)", f"translate({px:g} {py:g})", tr_val, count=1)
+                          else:
+                              new_tr = f"translate({px:g} {py:g}) {tr_val}".strip()
+                          open_g = re.sub(r'\btransform="[^"]*"', f'transform="{new_tr}"', open_g, count=1)
+                      else:
+                          open_g = open_g[:-1] + f' transform="translate({px:g} {py:g})">'
+
+                      if pos_idx in circle_indices:
+                          def rect_to_circle(rm):
+                              r_attrs = rm.group(1)
+                              cleaned = re.sub(r'\s*\b(?:x|y|width|height|rx|ry)="[^"]*"', "", r_attrs)
+                              return f'<circle cx="{unit_px / 2:g}" cy="{unit_px / 2:g}" r="{circle_radius:g}"{cleaned}/>'
+
+                          inner = re.sub(r'<rect\b([^>]*?)/?>', rect_to_circle, inner, count=1)
+
+                      return f"{open_g}{inner}{close_g}"
+
+                  s = key_g_pat.sub(repl_key_group, s)
+
+          # 6. レイヤー名を最左キーのx位置・すぐ上に配置
+          label_pat = re.compile(r'(<text\b[^>]*class="[^"]*\blabel\b[^"]*"[^>]*>)(.*?)(</text>)', re.S)
+          layer_idx = {"n": 0}
+
+          def fix_label(m):
+              open_t, inner_t, close_t = m.groups()
+              l_num = layer_idx["n"]
+              layer_idx["n"] += 1
+              target_y = l_num * layer_block_h + 16.0
+              if re.search(r'\bx="[^"]*"', open_t):
+                  open_t = re.sub(r'\bx="[^"]*"', f'x="{left_margin_px:g}"', open_t, count=1)
+              else:
+                  open_t = open_t[:-1] + f' x="{left_margin_px:g}">'
+              if re.search(r'\by="[^"]*"', open_t):
+                  open_t = re.sub(r'\by="[^"]*"', f'y="{target_y:g}"', open_t, count=1)
+              else:
+                  open_t = open_t[:-1] + f' y="{target_y:g}">'
+              if "fill=" not in open_t:
+                  open_t = open_t[:-1] + ' fill="#eef3fc">'
+              if "font-size" not in open_t:
+                  open_t = open_t[:-1] + ' font-size="18">'
+              return f"{open_t}{inner_t}{close_t}"
+
+          s = label_pat.
