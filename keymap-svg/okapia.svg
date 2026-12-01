@@ -3,21 +3,21 @@
 svg.physical-layout { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; background: #162238; color: #eef3fc; }
 .key rect { fill: #223354; stroke: #eef3fc; stroke-width: 1.25; }
 .key text { text-anchor: middle; dominant-baseline: middle; fill: #eef3fc; }
-.key .tap { font-size: 14.9px; font-weight: 700; }
+.key .tap { font-size: 11px; font-weight: 700; }
 .key .hold, .key .matrix { font-size: 10px; fill: #f97316; }
 .key.transparent rect { fill: #162238; stroke-dasharray: 4 3; }
 .key.transparent text { fill: #eef3fc; }
 .key.none rect { fill: #162238; }
-.module rect, .module circle { fill: #e8f1f2; stroke: #f97316; stroke-width: 1.25; stroke-dasharray: 5 3; }
+.module rect, .module circle { fill: #223354; stroke: #f97316; stroke-width: 1.25; stroke-dasharray: 5 3; }
 .module-trackball circle, .module-rotary-encoder circle { fill: #223354; stroke: #f97316; stroke-dasharray: none; }
 .module text { text-anchor: middle; dominant-baseline: middle; fill: #eef3fc; }
-.module .module-label { font-size: 13.5px; font-weight: 700; }
+.module .module-label { font-size: 10px; font-weight: 700; }
 .module .module-type { font-size: 10px; fill: #f97316; }
 .combo polyline { fill: none; stroke: #f97316; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; opacity: 0.92; }
 .combo .combo-dot { fill: #f97316; stroke: #223354; stroke-width: 1.2; }
 .combo .combo-label-bg { fill: #223354; stroke: #f97316; stroke-width: 1.1; }
 .combo .combo-label { font-size: 12px; font-weight: 700; text-anchor: middle; dominant-baseline: middle; fill: #eef3fc; }
-.title { font-size: 21.6px; font-weight: 700; text-anchor: start; dominant-baseline: hanging; fill: #eef3fc; }
+.title { font-size: 16px; font-weight: 700; text-anchor: start; dominant-baseline: hanging; fill: #eef3fc; }
 .subtitle { font-size: 12px; fill: #f97316; text-anchor: start; dominant-baseline: hanging; }
 .origin { fill: #f97316; opacity: 0.75; }
 </style>
@@ -127,11 +127,11 @@ svg.physical-layout { font-family: ui-monospace, SFMono-Regular, Consolas, monos
 </g>
 <g class="key keypos-25 " transform="translate(1038 148) rotate(0 -1008 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
-<text class="tap" x="42" y="42">LEFT_BRACKET</text>
+<text class="tap" x="42" y="42"><tspan x="42" y="36.5">LEFT</tspan><tspan x="42" y="47.5">BRACKET</tspan></text>
 </g>
 <g class="key keypos-26 " transform="translate(30 232) rotate(0 0 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
-<text class="tap" x="42" y="42">LEFT_SHIFT</text>
+<text class="tap" x="42" y="42"><tspan x="42" y="36.5">LEFT</tspan><tspan x="42" y="47.5">SHIFT</tspan></text>
 </g>
 <g class="key keypos-27 " transform="translate(114 232) rotate(0 -84 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
@@ -182,7 +182,7 @@ svg.physical-layout { font-family: ui-monospace, SFMono-Regular, Consolas, monos
 </g>
 <g class="key keypos-38 " transform="translate(1038 232) rotate(0 -1008 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
-<text class="tap" x="42" y="42">RIGHT_BRACKET</text>
+<text class="tap" x="42" y="42"><tspan x="42" y="36.5">RIGHT</tspan><tspan x="42" y="47.5">BRACKET</tspan></text>
 </g>
 <g class="key keypos-39 transparent" transform="translate(114 316) rotate(0 -84 -252)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
@@ -194,7 +194,7 @@ svg.physical-layout { font-family: ui-monospace, SFMono-Regular, Consolas, monos
 </g>
 <g class="key keypos-41 " transform="translate(282 316) rotate(0 -252 -252)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
-<text class="tap" x="42" y="36">INT_HENKAN</text>
+<text class="tap" x="42" y="36"><tspan x="42" y="30.5">INT</tspan><tspan x="42" y="41.5">HENKAN</tspan></text>
 <text class="hold" x="42" y="53">LT 3</text>
 </g>
 <g class="key keypos-42 " transform="translate(366 316) rotate(0 -336 -252)">
@@ -204,7 +204,7 @@ svg.physical-layout { font-family: ui-monospace, SFMono-Regular, Consolas, monos
 </g>
 <g class="key keypos-43 " transform="translate(450 316) rotate(0 -420 -252)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
-<text class="tap" x="42" y="36">INT_MUHENKAN</text>
+<text class="tap" x="42" y="36"><tspan x="42" y="30.5">INT</tspan><tspan x="42" y="41.5">MUHENKAN</tspan></text>
 <text class="hold" x="42" y="53">LT 1</text>
 </g>
 <g class="key keypos-44 " transform="translate(534 316) rotate(0 -504 -252)">
@@ -393,7 +393,7 @@ svg.physical-layout { font-family: ui-monospace, SFMono-Regular, Consolas, monos
 </g>
 <g class="key keypos-40 " transform="translate(198 316) rotate(0 -168 -252)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
-<text class="tap" x="42" y="42">trans&amp;trans</text>
+<text class="tap" x="42" y="42"><tspan x="42" y="36.5">trans&a</tspan><tspan x="42" y="47.5">mp;trans</tspan></text>
 </g>
 <g class="key keypos-41 transparent" transform="translate(282 316) rotate(0 -252 -252)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
