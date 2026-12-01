@@ -37,7 +37,7 @@ jobs:
             --keymap config/okapia.keymap \
             --key-unit-px 84
 
-      - name: Customize SVG colors, sub-fonts, layout, circles, and wrap long labels
+      - name: Customize SVG colors, sub-fonts, layout, circles, layer titles, and wrap long labels
         run: |
           python3 - <<'EOF'
           import html
@@ -75,7 +75,25 @@ jobs:
           for k, v in r.items():
               s = s.replace(k, v).replace(k.upper(), v)
 
-          # 2. 補助文字・コンボ文字・サブタイトル拡大
+          # 2. CSS の rect セレクタに circle も含めて、円形キーを他キーと同じ色にする
+          s = re.sub(r'(\.key\s+)(rect)\b', r'\1rect, \1circle', s)
+          s = re.sub(r'\b(rect)(\.key)\b', r'rect\2, circle\2', s)
+
+          # レイヤー見出しやラベルが非表示・透明になっていたら見える色とサイズにする
+          s = re.sub(
+              r'(\.(?:label|layer-name|layer)\b[^{]*\{[^}]*?)(?:display\s*:\s*none\s*;?|opacity\s*:\s*0(?:\.0+)?\s*;?)',
+              r'\1',
+              s,
+              flags=re.S,
+          )
+          s = re.sub(
+              r'(\.label\b[^{]*\{[^}]*?fill\s*:\s*)[^;}\s]+',
+              r'\1#eef3fc',
+              s,
+              flags=re.S,
+          )
+
+          # 3. 補助文字・コンボ文字・サブタイトル拡大
           sizes = {
               ".key .hold, .key .matrix": "10px",
               ".combo .combo-label": "12px",
@@ -90,7 +108,7 @@ jobs:
                   flags=re.S,
               )
 
-          # 3. 長いキーラベル（8文字以上）のみ <tspan> で2行折り返し
+          # 4. 長いキーラベル（8文字以上）のみ <tspan> で2行折り返し
           pat = re.compile(r'(<text\b[^>]*class="[^"]*\btap\b[^"]*"[^>]*>)([^<]+)(</text>)')
 
           def split_label(txt: str):
@@ -125,7 +143,7 @@ jobs:
 
           s = pat.sub(repl_text, s)
 
-          # 4. config/okapia.json の座標反映と指定7キーの円形化（既存属性・色保持）
+          # 5. config/okapia.json の座標反映と指定7キーの円形化
           if json_path.exists():
               data = json.loads(json_path.read_text(encoding="utf-8"))
               layout_items = data.get("layouts", {}).get("default_layout", {}).get("layout", [])
@@ -178,6 +196,20 @@ jobs:
                       return f"{open_g}{inner}{close_g}"
 
                   s = key_g_pat.sub(repl_key_group, s)
+
+          # 6. viewBox の右端・下端を広げ、キー群・レイヤー名が切れずに収まるように調整
+          vb_m = re.search(r'\bviewBox="([^"]+)"', s)
+          if vb_m:
+              parts_vb = [float(v) for v in vb_m.group(1).strip().split()]
+              if len(parts_vb) == 4:
+                  vx, vy, vw, vh = parts_vb
+                  new_vw = max(vw, 1450.0)
+                  new_vh = max(vh, 420.0)
+                  s = s.replace(
+                      f'viewBox="{vb_m.group(1)}"',
+                      f'viewBox="{vx:g} {vy:g} {new_vw:g} {new_vh:g}"',
+                      1,
+                  )
 
           svg_path.write_text(s, encoding="utf-8")
           EOF
