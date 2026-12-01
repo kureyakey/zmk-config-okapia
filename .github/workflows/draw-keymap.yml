@@ -43,13 +43,12 @@ jobs:
           import html
           import json
           import re
-          import xml.etree.ElementTree as ET
           from pathlib import Path
 
           svg_path = Path("keymap-svg/okapia.svg")
           json_path = Path("config/okapia.json")
           unit_px = 84.0
-          circle_radius = 30.0
+          circle_radius = 28.0
 
           s = svg_path.read_text(encoding="utf-8")
 
@@ -107,7 +106,7 @@ jobs:
                   return [t[:right_idx], t[right_idx + 1:]]
               return [t[:mid], t[mid:]]
 
-          def repl(m):
+          def repl_text(m):
               open_tag, txt, close_tag = m.groups()
               parts = split_label(txt)
               if len(parts) == 1:
@@ -124,9 +123,9 @@ jobs:
               )
               return f"{open_tag}{spans}{close_tag}"
 
-          s = pat.sub(repl, s)
+          s = pat.sub(repl_text, s)
 
-          # 4. config/okapia.json の座標反映と指定7キーの円形化
+          # 4. config/okapia.json の座標反映と指定7キーの円形化（既存属性・色保持）
           if json_path.exists():
               data = json.loads(json_path.read_text(encoding="utf-8"))
               layout_items = data.get("layouts", {}).get("default_layout", {}).get("layout", [])
@@ -143,45 +142,42 @@ jobs:
                   i for i, item in enumerate(layout_items)
                   if (item.get("row"), item.get("col")) in target_coords
               }
-
-              ET.register_namespace("", "http://www.w3.org/2000/svg")
-              svg_ns = "http://www.w3.org/2000/svg"
-              root = ET.fromstring(s)
-
-              # レイヤーごとにキー群が繰り返される構造に対応するため、49キー単位でインデックスを割り当て
-              key_groups = [
-                  el for el in root.findall(f".//{{{svg_ns}}}g")
-                  if "key" in el.attrib.get("class", "").split()
-              ]
               n_keys = len(layout_items)
               if n_keys > 0:
-                  for idx, g in enumerate(key_groups):
+                  key_counter = {"idx": 0}
+                  key_g_pat = re.compile(r'(<g\b[^>]*class="[^"]*\bkey\b[^"]*"[^>]*>)(.*?)(</g>)', re.S)
+
+                  def repl_key_group(m):
+                      open_g, inner, close_g = m.groups()
+                      idx = key_counter["idx"]
+                      key_counter["idx"] += 1
                       pos_idx = idx % n_keys
                       item = layout_items[pos_idx]
                       px = float(item["x"]) * unit_px
                       py = float(item["y"]) * unit_px
-                      tr = g.attrib.get("transform", "")
-                      if re.search(r"translate\([^)]*\)", tr):
-                          g.set("transform", re.sub(r"translate\([^)]*\)", f"translate({px:g} {py:g})", tr, count=1))
+
+                      if re.search(r'\btransform="[^"]*"', open_g):
+                          tr_m = re.search(r'\btransform="([^"]*)"', open_g)
+                          tr_val = tr_m.group(1)
+                          if re.search(r"translate\([^)]*\)", tr_val):
+                              new_tr = re.sub(r"translate\([^)]*\)", f"translate({px:g} {py:g})", tr_val, count=1)
+                          else:
+                              new_tr = f"translate({px:g} {py:g}) {tr_val}".strip()
+                          open_g = re.sub(r'\btransform="[^"]*"', f'transform="{new_tr}"', open_g, count=1)
                       else:
-                          g.set("transform", f"translate({px:g} {py:g}) {tr}".strip())
+                          open_g = open_g[:-1] + f' transform="translate({px:g} {py:g})">'
 
                       if pos_idx in circle_indices:
-                          children = list(g)
-                          for c_idx, child in enumerate(children):
-                              if child.tag == f"{{{svg_ns}}}rect":
-                                  attrs = {
-                                      k: v for k, v in child.attrib.items()
-                                      if k not in {"x", "y", "width", "height", "rx", "ry"}
-                                  }
-                                  attrs["cx"] = f"{unit_px / 2:g}"
-                                  attrs["cy"] = f"{unit_px / 2:g}"
-                                  attrs["r"] = f"{circle_radius:g}"
-                                  g.remove(child)
-                                  circle = ET.Element(f"{{{svg_ns}}}circle", attrs)
-                                  g.insert(c_idx, circle)
+                          def rect_to_circle(rm):
+                              r_attrs = rm.group(1)
+                              cleaned = re.sub(r'\s*\b(?:x|y|width|height|rx|ry)="[^"]*"', "", r_attrs)
+                              return f'<circle cx="{unit_px / 2:g}" cy="{unit_px / 2:g}" r="{circle_radius:g}"{cleaned}/>'
 
-              s = ET.tostring(root, encoding="unicode")
+                          inner = re.sub(r'<rect\b([^>]*?)/?>', rect_to_circle, inner, count=1)
+
+                      return f"{open_g}{inner}{close_g}"
+
+                  s = key_g_pat.sub(repl_key_group, s)
 
           svg_path.write_text(s, encoding="utf-8")
           EOF
