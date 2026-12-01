@@ -1,4 +1,4 @@
-<svg width="1152" height="3850" viewBox="0 0 1450 3850" class="physical-layout" xmlns="http://www.w3.org/2000/svg">
+<svg width="1152" height="3850" viewBox="0 0 1650 3850" class="physical-layout" xmlns="http://www.w3.org/2000/svg">
 <style>
 svg.physical-layout { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; background: #162238; color: #eef3fc; }
 .key rect, .key circle { fill: #223354; stroke: #eef3fc; stroke-width: 1.25; }
