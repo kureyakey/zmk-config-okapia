@@ -11,9 +11,11 @@ def main() -> None:
     circle_radius = 28.0
     left_margin_px = 1.0 * unit_px   # 84px（左余白・レイヤータイトルx座標）
     right_margin_px = 1.0 * unit_px  # 84px（右余白）
-    top_pad_px = 42.0                # レイヤー上部のタイトル・サブタイトル余白
-    layer_gap_px = 12.0              # レイヤー間の縦余白
-    bottom_pad_px = 16.0             # 最下部余白
+    title_y_px = 14.0                # レイヤー内でのタイトルy座標
+    subtitle_y_px = 29.0             # レイヤー内でのサブタイトルy座標
+    key_top_y_px = 44.0              # レイヤー内でのキー群開始y座標
+    layer_gap_px = 12.0              # レイヤー同士の隙間
+    bottom_pad_px = 12.0             # 最下部余白
 
     s = svg_path.read_text(encoding="utf-8")
 
@@ -94,12 +96,12 @@ def main() -> None:
 
     s = pat.sub(repl_text, s)
 
-    # 5. config/okapia.json に基づく座標配置と指定7キーの円形化
+    # 5. config/okapia.json からレイアウト座標・円形対象キーを取得
     min_x = 0.0
+    max_x = 15.5
     min_y = 0.0
-    key_span_w_px = 16.5 * unit_px
-    key_span_h_px = 4.0 * unit_px
-    total_layers = 1
+    max_y = 4.0
+    layout_items: list[dict] = []
 
     if json_path.exists():
         data = json.loads(json_path.read_text(encoding="utf-8"))
@@ -110,99 +112,43 @@ def main() -> None:
             min_y = min(float(it["y"]) for it in layout_items)
             max_y = max(float(it["y"]) for it in layout_items)
 
-            key_span_w_px = max(unit_px, (max_x - min_x + 1.0) * unit_px)
-            key_span_h_px = max(unit_px, (max_y - min_y + 1.0) * unit_px)
+    key_span_w_px = max(unit_px, (max_x - min_x + 1.0) * unit_px)
+    key_span_h_px = max(unit_px, (max_y - min_y + 1.0) * unit_px)
+    layer_block_h = key_top_y_px + key_span_h_px + layer_gap_px
 
-        layer_block_h = key_span_h_px + top_pad_px + layer_gap_px
+    target_coords = {
+        (0, 6),  # ANO 上
+        (1, 6),  # ANO 左
+        (2, 6),  # ANO 右
+        (3, 6),  # ANO 下
+        (4, 0),  # ANO 中央
+        (3, 1),  # エンコーダプッシュボタン 1
+        (3, 2),  # エンコーダプッシュボタン 2
+    }
+    circle_indices = {
+        i
+        for i, item in enumerate(layout_items)
+        if (item.get("row"), item.get("col")) in target_coords
+    }
+    n_keys = len(layout_items)
 
-        target_coords = {
-            (0, 6),  # ANO 上
-            (1, 6),  # ANO 左
-            (2, 6),  # ANO 右
-            (3, 6),  # ANO 下
-            (4, 0),  # ANO 中央
-            (3, 1),  # エンコーダプッシュボタン 1
-            (3, 2),  # エンコーダプッシュボタン 2
-        }
-        circle_indices = {
-            i
-            for i, item in enumerate(layout_items)
-            if (item.get("row"), item.get("col")) in target_coords
-        }
-        n_keys = len(layout_items)
-        if n_keys > 0:
-            key_groups_all = re.findall(
-                r'<g\b[^>]*class="[^"]*\bkey\b[^"]*"[^>]*>.*?</g>', s, flags=re.S
-            )
-            total_layers = max(1, (len(key_groups_all) + n_keys - 1) // n_keys)
-
-            key_counter = {"idx": 0}
-            key_g_pat = re.compile(
-                r'(<g\b[^>]*class="[^"]*\bkey\b[^"]*"[^>]*>)(.*?)(</g>)', flags=re.S
-            )
-
-            def repl_key_group(m: re.Match) -> str:
-                open_g, inner, close_g = m.groups()
-                idx = key_counter["idx"]
-                key_counter["idx"] += 1
-                layer_i = idx // n_keys
-                pos_idx = idx % n_keys
-                item = layout_items[pos_idx]
-
-                px = (float(item["x"]) - min_x) * unit_px + left_margin_px
-                py = (
-                    layer_i * layer_block_h
-                    + top_pad_px
-                    + (float(item["y"]) - min_y) * unit_px
+    def set_translate_xy(open_tag: str, tx: float, ty: float) -> str:
+        if re.search(r'\btransform="[^"]*"', open_tag):
+            tr_m = re.search(r'\btransform="([^"]*)"', open_tag)
+            tr_val = tr_m.group(1)
+            if re.search(r"translate\([^)]*\)", tr_val):
+                new_tr = re.sub(
+                    r"translate\([^)]*\)",
+                    f"translate({tx:g} {ty:g})",
+                    tr_val,
+                    count=1,
                 )
-
-                if re.search(r'\btransform="[^"]*"', open_g):
-                    tr_m = re.search(r'\btransform="([^"]*)"', open_g)
-                    tr_val = tr_m.group(1)
-                    if re.search(r"translate\([^)]*\)", tr_val):
-                        new_tr = re.sub(
-                            r"translate\([^)]*\)",
-                            f"translate({px:g} {py:g})",
-                            tr_val,
-                            count=1,
-                        )
-                    else:
-                        new_tr = f"translate({px:g} {py:g}) {tr_val}".strip()
-                    open_g = re.sub(
-                        r'\btransform="[^"]*"', f'transform="{new_tr}"', open_g, count=1
-                    )
-                else:
-                    open_g = open_g[:-1] + f' transform="translate({px:g} {py:g})">'
-
-                if pos_idx in circle_indices:
-
-                    def rect_to_circle(rm: re.Match) -> str:
-                        r_attrs = rm.group(1)
-                        cleaned = re.sub(
-                            r'\s*\b(?:x|y|width|height|rx|ry)="[^"]*"', "", r_attrs
-                        )
-                        return (
-                            f'<circle cx="{unit_px / 2:g}" cy="{unit_px / 2:g}" '
-                            f'r="{circle_radius:g}"{cleaned}/>'
-                        )
-
-                    inner = re.sub(r"<rect\b([^>]*?)/?>", rect_to_circle, inner, count=1)
-
-                return f"{open_g}{inner}{close_g}"
-
-            s = key_g_pat.sub(repl_key_group, s)
-    else:
-        layer_block_h = key_span_h_px + top_pad_px + layer_gap_px
-
-    # 6. レイヤータイトル・サブタイトルの位置調整
-    title_pat = re.compile(
-        r'(<text\b[^>]*class="[^"]*\btitle\b[^"]*"[^>]*>)(.*?)(</text>)', flags=re.S
-    )
-    subtitle_pat = re.compile(
-        r'(<text\b[^>]*class="[^"]*\bsubtitle\b[^"]*"[^>]*>)(.*?)(</text>)', flags=re.S
-    )
-    title_idx = {"n": 0}
-    subtitle_idx = {"n": 0}
+            else:
+                new_tr = f"translate({tx:g} {ty:g}) {tr_val}".strip()
+            return re.sub(
+                r'\btransform="[^"]*"', f'transform="{new_tr}"', open_tag, count=1
+            )
+        return open_tag[:-1] + f' transform="translate({tx:g} {ty:g})">'
 
     def set_xy(open_t: str, x_val: float, y_val: float) -> str:
         if re.search(r'\bx="[^"]*"', open_t):
@@ -215,24 +161,77 @@ def main() -> None:
             open_t = open_t[:-1] + f' y="{y_val:g}">'
         return open_t
 
-    def fix_title(m: re.Match) -> str:
-        open_t, inner_t, close_t = m.groups()
-        l_num = title_idx["n"]
-        title_idx["n"] += 1
-        target_y = l_num * layer_block_h + 12.0
-        return f"{set_xy(open_t, left_margin_px, target_y)}{inner_t}{close_t}"
+    # 6. 各レイヤーグループ（<g class="layer ...">）の縦位置を詰める
+    layer_counter = {"idx": 0}
+    layer_g_pat = re.compile(r'(<g\b[^>]*class="[^"]*\blayer\b[^"]*"[^>]*>)', flags=re.S)
 
-    def fix_subtitle(m: re.Match) -> str:
-        open_t, inner_t, close_t = m.groups()
-        l_num = subtitle_idx["n"]
-        subtitle_idx["n"] += 1
-        target_y = l_num * layer_block_h + 27.0
-        return f"{set_xy(open_t, left_margin_px, target_y)}{inner_t}{close_t}"
+    def repl_layer_open(m: re.Match) -> str:
+        open_g = m.group(1)
+        l_idx = layer_counter["idx"]
+        layer_counter["idx"] += 1
+        return set_translate_xy(open_g, 0.0, l_idx * layer_block_h)
 
-    s = title_pat.sub(fix_title, s)
-    s = subtitle_pat.sub(fix_subtitle, s)
+    s = layer_g_pat.sub(repl_layer_open, s)
 
-    # 7. viewBox / width / height の更新
+    # 7. 各レイヤー内のタイトル・サブタイトルをローカル座標で揃える
+    title_pat = re.compile(
+        r'(<text\b[^>]*class="[^"]*\btitle\b[^"]*"[^>]*>)(.*?)(</text>)', flags=re.S
+    )
+    subtitle_pat = re.compile(
+        r'(<text\b[^>]*class="[^"]*\bsubtitle\b[^"]*"[^>]*>)(.*?)(</text>)', flags=re.S
+    )
+    s = title_pat.sub(
+        lambda m: f"{set_xy(m.group(1), left_margin_px, title_y_px)}{m.group(2)}{m.group(3)}",
+        s,
+    )
+    s = subtitle_pat.sub(
+        lambda m: f"{set_xy(m.group(1), left_margin_px, subtitle_y_px)}{m.group(2)}{m.group(3)}",
+        s,
+    )
+
+    # 8. 各キー（<g class="key ...">）をレイヤー内ローカル座標で配置＆円形化
+    key_groups_all = re.findall(
+        r'<g\b[^>]*class="[^"]*\bkey\b[^"]*"[^>]*>.*?</g>', s, flags=re.S
+    )
+    if n_keys > 0:
+        total_layers = max(1, (len(key_groups_all) + n_keys - 1) // n_keys)
+        key_counter = {"idx": 0}
+        key_g_pat = re.compile(
+            r'(<g\b[^>]*class="[^"]*\bkey\b[^"]*"[^>]*>)(.*?)(</g>)', flags=re.S
+        )
+
+        def repl_key_group(m: re.Match) -> str:
+            open_g, inner, close_g = m.groups()
+            idx = key_counter["idx"]
+            key_counter["idx"] += 1
+            pos_idx = idx % n_keys
+            item = layout_items[pos_idx]
+
+            px = (float(item["x"]) - min_x) * unit_px + left_margin_px
+            py = key_top_y_px + (float(item["y"]) - min_y) * unit_px
+            open_g = set_translate_xy(open_g, px, py)
+
+            if pos_idx in circle_indices:
+
+                def rect_to_circle(rm: re.Match) -> str:
+                    r_attrs = rm.group(1)
+                    cleaned = re.sub(
+                        r'\s*\b(?:x|y|width|height|rx|ry)="[^"]*"', "", r_attrs
+                    )
+                    return (
+                        f'<circle cx="{unit_px / 2:g}" cy="{unit_px / 2:g}" '
+                        f'r="{circle_radius:g}"{cleaned}/>'
+                    )
+
+                inner = re.sub(r"<rect\b([^>]*?)/?>", rect_to_circle, inner, count=1)
+
+            return f"{open_g}{inner}{close_g}"
+
+        s = key_g_pat.sub(repl_key_group, s)
+    else:
+        total_layers = max(1, layer_counter["idx"])
+
+    # 9. viewBox / width / height を全レイヤーが収まるサイズに更新
     total_w = key_span_w_px + left_margin_px + right_margin_px
     total_h = total_layers * layer_block_h + bottom_pad_px
 
