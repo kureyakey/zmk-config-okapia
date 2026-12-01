@@ -197,17 +197,46 @@ jobs:
 
                   s = key_g_pat.sub(repl_key_group, s)
 
-          # 6. viewBox の右端・下端を広げ、キー群・レイヤー名が切れずに収まるように調整
+          # 6. レイヤー名（<text class="label"> など）を各レイヤー左上に表示
+          left_margin_px = 1.5 * unit_px
+          label_pat = re.compile(r'(<text\b[^>]*class="[^"]*\blabel\b[^"]*"[^>]*>)(.*?)(</text>)', re.S)
+          layer_idx = {"n": 0}
+
+          def fix_label(m):
+              open_t, inner_t, close_t = m.groups()
+              l_num = layer_idx["n"]
+              layer_idx["n"] += 1
+              # 1レイヤー目上部付近、2レイヤー目以降はその下に配置
+              target_y = 32.0 if l_num == 0 else (32.0 + l_num * 460.0)
+              if re.search(r'\bx="[^"]*"', open_t):
+                  open_t = re.sub(r'\bx="[^"]*"', f'x="{left_margin_px:g}"', open_t, count=1)
+              else:
+                  open_t = open_t[:-1] + f' x="{left_margin_px:g}">'
+              if re.search(r'\by="[^"]*"', open_t):
+                  open_t = re.sub(r'\by="[^"]*"', f'y="{target_y:g}"', open_t, count=1)
+              else:
+                  open_t = open_t[:-1] + f' y="{target_y:g}">'
+              if "fill=" not in open_t:
+                  open_t = open_t[:-1] + ' fill="#eef3fc">'
+              if "font-size" not in open_t:
+                  open_t = open_t[:-1] + ' font-size="20">'
+              return f"{open_t}{inner_t}{close_t}"
+
+          s = label_pat.sub(fix_label, s)
+
+          # 7. 左右余白と viewBox を調整
           vb_m = re.search(r'\bviewBox="([^"]+)"', s)
           if vb_m:
               parts_vb = [float(v) for v in vb_m.group(1).strip().split()]
               if len(parts_vb) == 4:
                   vx, vy, vw, vh = parts_vb
-                  new_vw = max(vw, 1450.0)
-                  new_vh = max(vh, 420.0)
+                  new_vx = min(vx, 0.0)
+                  new_vy = min(vy, 0.0)
+                  new_vw = max(vw + left_margin_px, 1650.0)
+                  new_vh = max(vh, 450.0)
                   s = s.replace(
                       f'viewBox="{vb_m.group(1)}"',
-                      f'viewBox="{vx:g} {vy:g} {new_vw:g} {new_vh:g}"',
+                      f'viewBox="{new_vx:g} {new_vy:g} {new_vw:g} {new_vh:g}"',
                       1,
                   )
 
