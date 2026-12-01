@@ -1,6 +1,3 @@
-git rebase --abort
-mkdir -p scripts
-cat <<'EOF' > scripts/customize_okapia_svg.py
 import html
 import json
 import re
@@ -13,8 +10,8 @@ def main() -> None:
     unit_px = 84.0
     circle_radius = 28.0
     left_margin_px = 1.0 * unit_px  # 84px（最左キーのx位置に揃える）
-    top_pad_px = 36.0               # タイトル＋サブタイトル分の最小余白
-    layer_gap_px = 28.0             # レイヤー間の余白
+    top_pad_px = 48.0               # 上部余白（タイトル＋サブタイトル＋少しの余白）
+    layer_gap_px = 20.0             # レイヤー間の余白（詰める）
 
     s = svg_path.read_text(encoding="utf-8")
 
@@ -97,8 +94,7 @@ def main() -> None:
 
     # 5. config/okapia.json の座標反映と指定7キーの円形化
     max_x_px = 16.5 * unit_px
-    max_y_units = 3.0
-    layer_block_h = 4.0 * unit_px + top_pad_px + layer_gap_px
+    key_span_h_px = 4.0 * unit_px
     total_layers = 1
 
     if json_path.exists():
@@ -106,8 +102,9 @@ def main() -> None:
         layout_items = data.get("layouts", {}).get("default_layout", {}).get("layout", [])
         if layout_items:
             max_x_px = max(float(it["x"]) for it in layout_items) * unit_px + unit_px
-            max_y_units = max(float(it["y"]) for it in layout_items) + 1.0
-            layer_block_h = max_y_units * unit_px + top_pad_px + layer_gap_px
+            key_span_h_px = (max(float(it["y"]) for it in layout_items) + 1.0) * unit_px
+
+        layer_block_h = key_span_h_px + top_pad_px + layer_gap_px
 
         target_coords = {
             (0, 6),  # ANO 上
@@ -162,6 +159,8 @@ def main() -> None:
                 return f"{open_g}{inner}{close_g}"
 
             s = key_g_pat.sub(repl_key_group, s)
+    else:
+        layer_block_h = key_span_h_px + top_pad_px + layer_gap_px
 
     # 6. レイヤー名（class="title"）とサブタイトル（class="subtitle"）を最左キーのx位置・すぐ上に配置
     title_pat = re.compile(r'(<text\b[^>]*class="[^"]*\btitle\b[^"]*"[^>]*>)(.*?)(</text>)', re.S)
@@ -184,23 +183,23 @@ def main() -> None:
         open_t, inner_t, close_t = m.groups()
         l_num = title_idx["n"]
         title_idx["n"] += 1
-        target_y = l_num * layer_block_h + 4.0
+        target_y = l_num * layer_block_h + 10.0
         return f"{set_xy(open_t, left_margin_px, target_y)}{inner_t}{close_t}"
 
     def fix_subtitle(m):
         open_t, inner_t, close_t = m.groups()
         l_num = subtitle_idx["n"]
         subtitle_idx["n"] += 1
-        target_y = l_num * layer_block_h + 21.0
+        target_y = l_num * layer_block_h + 27.0
         return f"{set_xy(open_t, left_margin_px, target_y)}{inner_t}{close_t}"
 
     s = title_pat.sub(fix_title, s)
     s = subtitle_pat.sub(fix_subtitle, s)
 
-    # 7. 左右等間隔の余白と、全レイヤーが収まる viewBox / svg サイズ調整
+    # 7. 左右等間隔の余白と、全レイヤーが切れずに収まる viewBox / svg サイズ調整
     right_margin_px = 1.0 * unit_px
     total_w = max_x_px + right_margin_px
-    total_h = total_layers * layer_block_h + 8.0
+    total_h = total_layers * layer_block_h + 16.0
 
     def fix_svg_tag(m):
         tag = m.group(0)
@@ -221,5 +220,3 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-EOF
-python3 -m py_compile scripts/customize_okapia_svg.py
