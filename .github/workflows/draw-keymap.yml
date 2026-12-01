@@ -50,8 +50,8 @@ jobs:
           unit_px = 84.0
           circle_radius = 28.0
           left_margin_px = 1.0 * unit_px  # 84px（最左キーのx位置）
-          top_pad_px = 68.0               # 上部余白（1キー分弱でレイヤー名を上に配置）
-          layer_gap_px = 72.0             # レイヤー間の余白
+          top_pad_px = 28.0               # 上部余白はほぼなし
+          layer_gap_px = 56.0             # レイヤー間の余白
 
           s = svg_path.read_text(encoding="utf-8")
 
@@ -214,7 +214,7 @@ jobs:
 
                   s = key_g_pat.sub(repl_key_group, s)
 
-          # 6. レイヤー名を各レイヤーの1キー分上（左端キーのx位置）に配置
+          # 6. レイヤー名を最左キーのx位置・すぐ上に配置
           label_pat = re.compile(r'(<text\b[^>]*class="[^"]*\blabel\b[^"]*"[^>]*>)(.*?)(</text>)', re.S)
           layer_idx = {"n": 0}
 
@@ -222,8 +222,7 @@ jobs:
               open_t, inner_t, close_t = m.groups()
               l_num = layer_idx["n"]
               layer_idx["n"] += 1
-              # 各レイヤーの先頭キー y = l_num * layer_block_h + top_pad_px から1キー分（84px）上付近
-              target_y = l_num * layer_block_h + max(20.0, top_pad_px - 24.0)
+              target_y = l_num * layer_block_h + 18.0
               if re.search(r'\bx="[^"]*"', open_t):
                   open_t = re.sub(r'\bx="[^"]*"', f'x="{left_margin_px:g}"', open_t, count=1)
               else:
@@ -243,7 +242,7 @@ jobs:
           # 7. 左右等間隔の余白と、全レイヤーが切れずに収まる高さになるよう viewBox を調整
           right_margin_px = 1.0 * unit_px
           total_w = max_x_px + right_margin_px
-          total_h = total_layers * layer_block_h + 24.0
+          total_h = total_layers * layer_block_h + 16.0
           vb_m = re.search(r'\bviewBox="([^"]+)"', s)
           if vb_m:
               s = s.replace(
