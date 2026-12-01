@@ -3,21 +3,18 @@ name: Draw okapia keymap
 on:
   workflow_dispatch:
   push:
+    branches:
+      - main
     paths:
-      - "config/*.keymap"
-      - "config/**/*.dtsi"
-      - "config/**/*.overlay"
+      - "config/**"
       - ".github/workflows/draw-keymap.yml"
 
-concurrency:
-  group: draw-keymap-${{ github.ref }}
-  cancel-in-progress: true
+permissions:
+  contents: write
 
 jobs:
   draw-keymap-svg:
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
 
     steps:
       - name: Checkout okapia
@@ -81,7 +78,7 @@ jobs:
           for sel, val in sizes.items():
               s = re.sub(
                   rf"({re.escape(sel)}\s*\{{[^}}]*?font-size:\s*)([0-9.]+px)",
-                  rf"\g<1>{val}",
+                  lambda m, v=val: f"{m.group(1)}{v}",
                   s,
                   flags=re.S,
               )
@@ -122,8 +119,6 @@ jobs:
           EOF
 
       - name: Commit updated SVG
-        env:
-          COMMIT_MESSAGE: "[Draw keymap-svg] ${{ github.event.head_commit.message || 'manual run' }}"
         run: |
           git add keymap-svg/okapia.svg
           if git diff --cached --quiet; then
@@ -132,12 +127,5 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "${COMMIT_MESSAGE}"
-          git push
-
-      - name: Upload keymap SVG
-        uses: actions/upload-artifact@v4
-        with:
-          name: keymap-svg
-          path: keymap-svg/okapia.svg
-          if-no-files-found: error
+          git commit -m "[Draw keymap-svg] Update okapia.svg"
+          git push origin HEAD:main
