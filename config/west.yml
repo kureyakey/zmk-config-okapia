@@ -8,8 +8,8 @@ manifest:
   remotes:
     - name: cormoran
       url-base: https://github.com/cormoran
-    - name: englmaxi
-      url-base: https://github.com/englmaxi
+    - name: kureyakey
+      url-base: https://github.com/kureyakey
 
   projects:
     - name: zmk-west-commands
@@ -56,7 +56,7 @@ manifest:
     - name: zmk-feature-watchdog
     - name: zmk-feature-device-info
     - name: zmk-dongle-display
-      remote: englmaxi
+      remote: kureyakey
       revision: main
 
   self:
