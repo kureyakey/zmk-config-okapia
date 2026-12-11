@@ -105,11 +105,10 @@
 &kp ENTER
             >;
 
-            sensor-bindings = <
-                &tab_slide
-                &scroll_up_down
-                &scroll_up_down
-            >;
+            sensor-bindings =
+                <&tab_slide>,
+                <&scroll_up_down>,
+                <&inc_dec_kp C_VOLUME_UP C_VOLUME_DOWN>;
         };
 
         layer_2 {
@@ -121,11 +120,10 @@
 &kp ENTER
             >;
 
-            sensor-bindings = <
-                &tab_slide
-                &scroll_up_down
-                &scroll_up_down
-            >;
+            sensor-bindings =
+                <&tab_slide>,
+                <&scroll_up_down>,
+                <&inc_dec_kp C_VOLUME_UP C_VOLUME_DOWN>;
         };
 
         layer_3 {
@@ -137,11 +135,10 @@
 &kp ENTER
             >;
 
-            sensor-bindings = <
-                &tab_slide
-                &scroll_up_down
-                &scroll_up_down
-            >;
+            sensor-bindings =
+                <&tab_slide>,
+                <&scroll_up_down>,
+                <&inc_dec_kp C_VOLUME_UP C_VOLUME_DOWN>;
         };
 
         layer_4 {
@@ -153,11 +150,10 @@
 &kp ENTER
             >;
 
-            sensor-bindings = <
-                &tab_slide
-                &scroll_up_down
-                &scroll_up_down
-            >;
+            sensor-bindings =
+                <&tab_slide>,
+                <&scroll_up_down>,
+                <&inc_dec_kp C_VOLUME_UP C_VOLUME_DOWN>;
         };
 
         layer_5 {
@@ -169,11 +165,10 @@
 &kp ENTER
             >;
 
-            sensor-bindings = <
-                &tab_slide
-                &scroll_up_down
-                &scroll_up_down
-            >;
+            sensor-bindings =
+                <&tab_slide>,
+                <&scroll_up_down>,
+                <&inc_dec_kp C_VOLUME_UP C_VOLUME_DOWN>;
         };
 
         layer_6 {
@@ -185,11 +180,10 @@
 &kp ENTER
             >;
 
-            sensor-bindings = <
-                &tab_slide
-                &scroll_up_down
-                &scroll_up_down
-            >;
+            sensor-bindings =
+                <&tab_slide>,
+                <&scroll_up_down>,
+                <&inc_dec_kp C_VOLUME_UP C_VOLUME_DOWN>;
         };
     };
 };
