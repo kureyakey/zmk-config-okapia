@@ -1,4 +1,4 @@
-<svg width="1596" height="2756" viewBox="0 0 1596 2756" class="physical-layout" xmlns="http://www.w3.org/2000/svg">
+<svg width="1596" height="3344" viewBox="0 0 1596 3344" class="physical-layout" xmlns="http://www.w3.org/2000/svg">
 <style>
 svg.physical-layout { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; background: #162238; color: #eef3fc; }
 .key rect, .key circle { fill: #223354; stroke: #eef3fc; stroke-width: 1.25; }
@@ -49,7 +49,7 @@ svg.physical-layout { font-family: ui-monospace, SFMono-Regular, Consolas, monos
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">T</text>
 </g>
-<g class="key keypos-6 " transform="translate(688.8 161.6) rotate(0 -504 0)">
+<g class="key keypos-6 " transform="translate(756 380) rotate(0 -504 0)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">A</text>
 </g>
@@ -101,7 +101,7 @@ svg.physical-layout { font-family: ui-monospace, SFMono-Regular, Consolas, monos
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">G</text>
 </g>
-<g class="key keypos-19 " transform="translate(621.6 228.8) rotate(0 -504 -84)">
+<g class="key keypos-19 " transform="translate(672 296) rotate(0 -504 -84)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">B</text>
 </g>
@@ -156,7 +156,7 @@ svg.physical-layout { font-family: ui-monospace, SFMono-Regular, Consolas, monos
 <text class="tap" x="42" y="36">B</text>
 <text class="hold" x="42" y="53">LT 4</text>
 </g>
-<g class="key keypos-32 " transform="translate(756 228.8) rotate(0 -504 -168)">
+<g class="key keypos-32 " transform="translate(840 296) rotate(0 -504 -168)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">C</text>
 </g>
@@ -207,7 +207,7 @@ svg.physical-layout { font-family: ui-monospace, SFMono-Regular, Consolas, monos
 <text class="tap" x="42" y="36"><tspan x="42" y="30.5">INT</tspan><tspan x="42" y="41.5">MUHENKAN</tspan></text>
 <text class="hold" x="42" y="53">LT 1</text>
 </g>
-<g class="key keypos-44 " transform="translate(688.8 296) rotate(0 -504 -252)">
+<g class="key keypos-44 " transform="translate(756 212) rotate(0 -504 -252)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">D</text>
 </g>
@@ -223,12 +223,12 @@ svg.physical-layout { font-family: ui-monospace, SFMono-Regular, Consolas, monos
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">DEL</text>
 </g>
-<g class="key keypos-48 " transform="translate(688.8 228.8) rotate(0 0 -336)">
+<g class="key keypos-48 " transform="translate(756 296) rotate(0 0 -336)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">ENTER</text>
 </g>
 </g>
-<g class="layer layer-layer_1" transform="translate(0 392)">
+<g class="layer layer-layer_1" transform="translate(0 476)">
 <text class="title" x="84" y="14">layer_1</text>
 <text class="subtitle" x="84" y="29">49 bindings</text>
 <g class="key keypos-0 transparent" transform="translate(84 44) rotate(0 0 0)">
@@ -255,7 +255,7 @@ svg.physical-layout { font-family: ui-monospace, SFMono-Regular, Consolas, monos
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-6 transparent" transform="translate(688.8 161.6) rotate(0 -504 0)">
+<g class="key keypos-6 transparent" transform="translate(756 380) rotate(0 -504 0)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
@@ -307,7 +307,7 @@ svg.physical-layout { font-family: ui-monospace, SFMono-Regular, Consolas, monos
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-19 transparent" transform="translate(621.6 228.8) rotate(0 -504 -84)">
+<g class="key keypos-19 transparent" transform="translate(672 296) rotate(0 -504 -84)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
@@ -359,7 +359,7 @@ svg.physical-layout { font-family: ui-monospace, SFMono-Regular, Consolas, monos
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-32 transparent" transform="translate(756 228.8) rotate(0 -504 -168)">
+<g class="key keypos-32 transparent" transform="translate(840 296) rotate(0 -504 -168)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
@@ -407,7 +407,7 @@ svg.physical-layout { font-family: ui-monospace, SFMono-Regular, Consolas, monos
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-44 transparent" transform="translate(688.8 296) rotate(0 -504 -252)">
+<g class="key keypos-44 transparent" transform="translate(756 212) rotate(0 -504 -252)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
@@ -423,12 +423,12 @@ svg.physical-layout { font-family: ui-monospace, SFMono-Regular, Consolas, monos
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-48 " transform="translate(688.8 228.8) rotate(0 0 -336)">
+<g class="key keypos-48 " transform="translate(756 296) rotate(0 0 -336)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">ENTER</text>
 </g>
 </g>
-<g class="layer layer-layer_2" transform="translate(0 784)">
+<g class="layer layer-layer_2" transform="translate(0 952)">
 <text class="title" x="84" y="14">layer_2</text>
 <text class="subtitle" x="84" y="29">49 bindings</text>
 <g class="key keypos-0 transparent" transform="translate(84 44) rotate(0 0 0)">
@@ -455,7 +455,7 @@ svg.physical-layout { font-family: ui-monospace, SFMono-Regular, Consolas, monos
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-6 transparent" transform="translate(688.8 161.6) rotate(0 -504 0)">
+<g class="key keypos-6 transparent" transform="translate(756 380) rotate(0 -504 0)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
@@ -507,7 +507,7 @@ svg.physical-layout { font-family: ui-monospace, SFMono-Regular, Consolas, monos
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-19 transparent" transform="translate(621.6 228.8) rotate(0 -504 -84)">
+<g class="key keypos-19 transparent" transform="translate(672 296) rotate(0 -504 -84)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
@@ -559,7 +559,7 @@ svg.physical-layout { font-family: ui-monospace, SFMono-Regular, Consolas, monos
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-32 transparent" transform="translate(756 228.8) rotate(0 -504 -168)">
+<g class="key keypos-32 transparent" transform="translate(840 296) rotate(0 -504 -168)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
@@ -607,7 +607,7 @@ svg.physical-layout { font-family: ui-monospace, SFMono-Regular, Consolas, monos
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-44 transparent" transform="translate(688.8 296) rotate(0 -504 -252)">
+<g class="key keypos-44 transparent" transform="translate(756 212) rotate(0 -504 -252)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
@@ -623,12 +623,12 @@ svg.physical-layout { font-family: ui-monospace, SFMono-Regular, Consolas, monos
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-48 " transform="translate(688.8 228.8) rotate(0 0 -336)">
+<g class="key keypos-48 " transform="translate(756 296) rotate(0 0 -336)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">ENTER</text>
 </g>
 </g>
-<g class="layer layer-layer_3" transform="translate(0 1176)">
+<g class="layer layer-layer_3" transform="translate(0 1428)">
 <text class="title" x="84" y="14">layer_3</text>
 <text class="subtitle" x="84" y="29">49 bindings</text>
 <g class="key keypos-0 transparent" transform="translate(84 44) rotate(0 0 0)">
@@ -655,7 +655,7 @@ svg.physical-layout { font-family: ui-monospace, SFMono-Regular, Consolas, monos
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-6 transparent" transform="translate(688.8 161.6) rotate(0 -504 0)">
+<g class="key keypos-6 transparent" transform="translate(756 380) rotate(0 -504 0)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
@@ -707,7 +707,7 @@ svg.physical-layout { font-family: ui-monospace, SFMono-Regular, Consolas, monos
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-19 transparent" transform="translate(621.6 228.8) rotate(0 -504 -84)">
+<g class="key keypos-19 transparent" transform="translate(672 296) rotate(0 -504 -84)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
@@ -759,7 +759,7 @@ svg.physical-layout { font-family: ui-monospace, SFMono-Regular, Consolas, monos
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-32 transparent" transform="translate(756 228.8) rotate(0 -504 -168)">
+<g class="key keypos-32 transparent" transform="translate(840 296) rotate(0 -504 -168)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
@@ -807,7 +807,7 @@ svg.physical-layout { font-family: ui-monospace, SFMono-Regular, Consolas, monos
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-44 transparent" transform="translate(688.8 296) rotate(0 -504 -252)">
+<g class="key keypos-44 transparent" transform="translate(756 212) rotate(0 -504 -252)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
@@ -823,12 +823,12 @@ svg.physical-layout { font-family: ui-monospace, SFMono-Regular, Consolas, monos
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-48 " transform="translate(688.8 228.8) rotate(0 0 -336)">
+<g class="key keypos-48 " transform="translate(756 296) rotate(0 0 -336)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">ENTER</text>
 </g>
 </g>
-<g class="layer layer-layer_4" transform="translate(0 1568)">
+<g class="layer layer-layer_4" transform="translate(0 1904)">
 <text class="title" x="84" y="14">layer_4</text>
 <text class="subtitle" x="84" y="29">49 bindings</text>
 <g class="key keypos-0 transparent" transform="translate(84 44) rotate(0 0 0)">
@@ -855,7 +855,7 @@ svg.physical-layout { font-family: ui-monospace, SFMono-Regular, Consolas, monos
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-6 transparent" transform="translate(688.8 161.6) rotate(0 -504 0)">
+<g class="key keypos-6 transparent" transform="translate(756 380) rotate(0 -504 0)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
@@ -907,7 +907,7 @@ svg.physical-layout { font-family: ui-monospace, SFMono-Regular, Consolas, monos
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-19 transparent" transform="translate(621.6 228.8) rotate(0 -504 -84)">
+<g class="key keypos-19 transparent" transform="translate(672 296) rotate(0 -504 -84)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
@@ -959,7 +959,7 @@ svg.physical-layout { font-family: ui-monospace, SFMono-Regular, Consolas, monos
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-32 transparent" transform="translate(756 228.8) rotate(0 -504 -168)">
+<g class="key keypos-32 transparent" transform="translate(840 296) rotate(0 -504 -168)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
@@ -1007,7 +1007,7 @@ svg.physical-layout { font-family: ui-monospace, SFMono-Regular, Consolas, monos
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-44 transparent" transform="translate(688.8 296) rotate(0 -504 -252)">
+<g class="key keypos-44 transparent" transform="translate(756 212) rotate(0 -504 -252)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
@@ -1023,12 +1023,12 @@ svg.physical-layout { font-family: ui-monospace, SFMono-Regular, Consolas, monos
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-48 " transform="translate(688.8 228.8) rotate(0 0 -336)">
+<g class="key keypos-48 " transform="translate(756 296) rotate(0 0 -336)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">ENTER</text>
 </g>
 </g>
-<g class="layer layer-layer_5" transform="translate(0 1960)">
+<g class="layer layer-layer_5" transform="translate(0 2380)">
 <text class="title" x="84" y="14">layer_5</text>
 <text class="subtitle" x="84" y="29">49 bindings</text>
 <g class="key keypos-0 transparent" transform="translate(84 44) rotate(0 0 0)">
@@ -1055,7 +1055,7 @@ svg.physical-layout { font-family: ui-monospace, SFMono-Regular, Consolas, monos
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-6 transparent" transform="translate(688.8 161.6) rotate(0 -504 0)">
+<g class="key keypos-6 transparent" transform="translate(756 380) rotate(0 -504 0)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
@@ -1107,7 +1107,7 @@ svg.physical-layout { font-family: ui-monospace, SFMono-Regular, Consolas, monos
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-19 transparent" transform="translate(621.6 228.8) rotate(0 -504 -84)">
+<g class="key keypos-19 transparent" transform="translate(672 296) rotate(0 -504 -84)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
@@ -1159,7 +1159,7 @@ svg.physical-layout { font-family: ui-monospace, SFMono-Regular, Consolas, monos
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-32 transparent" transform="translate(756 228.8) rotate(0 -504 -168)">
+<g class="key keypos-32 transparent" transform="translate(840 296) rotate(0 -504 -168)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
@@ -1207,7 +1207,7 @@ svg.physical-layout { font-family: ui-monospace, SFMono-Regular, Consolas, monos
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-44 transparent" transform="translate(688.8 296) rotate(0 -504 -252)">
+<g class="key keypos-44 transparent" transform="translate(756 212) rotate(0 -504 -252)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
@@ -1223,12 +1223,12 @@ svg.physical-layout { font-family: ui-monospace, SFMono-Regular, Consolas, monos
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-48 " transform="translate(688.8 228.8) rotate(0 0 -336)">
+<g class="key keypos-48 " transform="translate(756 296) rotate(0 0 -336)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">ENTER</text>
 </g>
 </g>
-<g class="layer layer-layer_6" transform="translate(0 2352)">
+<g class="layer layer-layer_6" transform="translate(0 2856)">
 <text class="title" x="84" y="14">layer_6</text>
 <text class="subtitle" x="84" y="29">49 bindings</text>
 <g class="key keypos-0 transparent" transform="translate(84 44) rotate(0 0 0)">
@@ -1255,7 +1255,7 @@ svg.physical-layout { font-family: ui-monospace, SFMono-Regular, Consolas, monos
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-6 transparent" transform="translate(688.8 161.6) rotate(0 -504 0)">
+<g class="key keypos-6 transparent" transform="translate(756 380) rotate(0 -504 0)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
@@ -1307,7 +1307,7 @@ svg.physical-layout { font-family: ui-monospace, SFMono-Regular, Consolas, monos
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-19 transparent" transform="translate(621.6 228.8) rotate(0 -504 -84)">
+<g class="key keypos-19 transparent" transform="translate(672 296) rotate(0 -504 -84)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
@@ -1359,7 +1359,7 @@ svg.physical-layout { font-family: ui-monospace, SFMono-Regular, Consolas, monos
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-32 transparent" transform="translate(756 228.8) rotate(0 -504 -168)">
+<g class="key keypos-32 transparent" transform="translate(840 296) rotate(0 -504 -168)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
@@ -1407,7 +1407,7 @@ svg.physical-layout { font-family: ui-monospace, SFMono-Regular, Consolas, monos
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-44 transparent" transform="translate(688.8 296) rotate(0 -504 -252)">
+<g class="key keypos-44 transparent" transform="translate(756 212) rotate(0 -504 -252)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
@@ -1423,7 +1423,7 @@ svg.physical-layout { font-family: ui-monospace, SFMono-Regular, Consolas, monos
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42">TRANS</text>
 </g>
-<g class="key keypos-48 " transform="translate(688.8 228.8) rotate(0 0 -336)">
+<g class="key keypos-48 " transform="translate(756 296) rotate(0 0 -336)">
 <circle cx="42" cy="42" r="28"/>
 <text class="tap" x="42" y="42">ENTER</text>
 </g>
