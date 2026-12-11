@@ -139,6 +139,11 @@ trackball_listener: trackball_listener {
         triggers-per-rotation = <10>;
     };
 
+    non_lipo_battery: non_lipo_battery {
+        compatible = "zmk,non-lipo-battery";
+        io-channels = <&adc 0>;
+    };
+
     vbatt: vbatt {
         compatible = "zmk,battery-voltage-divider";
         io-channels = BATTERY_CHANNEL;
