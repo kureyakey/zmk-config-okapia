@@ -86,7 +86,7 @@
 &lt 4 ESCAPE    &kp Q                 &kp W          &kp E                         &kp R    &kp T      &kp DOWN_ARROW            &kp Y      &kp U  &kp I                   &kp O    &kp P      &kp BACKSPACE
 &mt TAB LCTRL   &kp A                 &kp S          &kp D                         &kp F    &kp G      &kp LEFT                  &kp H      &kp J  &kp K                   &kp L    &kp SEMI   &kp COLON
 &kp LEFT_SHIFT  &kp Z                 &kp X          &lt 6 C                       &lt 5 V  &lt 3 B    &kp UP_ARROW              &kp N      &kp M  &kp COMMA               &kp DOT  &kp SLASH  &kp RIGHT_SHIFT
-                &kp LS(LG(NUMBER_4))  &kp LG(LC(Q))  &mt LEFT_GUI JP_EISU  &mo 1    &kp SPACE  &kp RIGHT                 &kp ENTER  &mo 2  &mt LEFT_ALT JP_KANA
+                &kp LS(LG(NUMBER_4))  &kp LG(LC(Q))  &mt LEFT_GUI LANGUAGE_2  &mo 1    &kp SPACE  &kp RIGHT                 &kp ENTER  &mo 2  &mt LEFT_ALT LANGUAGE_1
 &kp ENTER
             >;
 
