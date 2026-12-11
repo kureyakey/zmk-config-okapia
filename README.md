@@ -1,3 +1,5 @@
+https://note.com/goya_k/n/nb05a200ab4b2
+
 # zmk-config-okapia
 ## Keymap
 
