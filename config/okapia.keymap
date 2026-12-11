@@ -120,10 +120,10 @@
 
         layer_2 {
             bindings = <
-&trans     &trans  &trans  &trans  &trans  &trans  &trans            &trans  &trans  &trans  &trans  &trans  &trans
-&trans     &trans  &trans  &trans  &trans  &trans  &trans            &trans  &trans  &trans  &trans  &trans  &trans
-&trans     &trans  &trans  &trans  &trans  &trans  &trans            &trans  &trans  &trans  &trans  &trans  &trans
-           &trans  &trans  &trans  &trans  &trans  &trans            &trans  &trans  &trans
+&trans     &kp EXCLAMATION  &kp DOUBLE_QUOTES  &kp HASH  &kp DOLLAR  &kp PERCENT  &trans            &kp AMPERSAND   &kp SQT   &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp N0    &trans
+&trans     &trans           &trans             &trans    &trans      &trans       &trans            &kp MINUS       &kp PLUS  &kp LEFT_BRACE        &kp RIGHT_BRACE        &kp PIPE  &kp TILDE
+&trans     &trans           &trans             &trans    &trans      &trans       &trans            &kp UNDERSCORE  &kp PLUS  &kp LEFT_BRACKET      &kp RIGHT_BRACKET      &kp PIPE  &kp TILDE
+           &trans           &trans             &trans    &trans      &trans       &trans            &trans          &trans    &trans
 &kp ENTER
             >;
 
