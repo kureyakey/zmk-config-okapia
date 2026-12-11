@@ -10,7 +10,7 @@
 &mouse_runtime_input_processor {
     temp-layer-enabled;
     temp-layer = <6>;
-    temp-layer-activation-delay-ms = <0>;
+    temp-layer-activation-delay-ms = <20>;
     temp-layer-deactivation-delay-ms = <400>;
 };
 
