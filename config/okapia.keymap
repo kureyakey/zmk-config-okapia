@@ -1,13 +1,11 @@
-#include <behaviors.dtsi>
-#include <dt-bindings/zmk/bt.h>
-#include <dt-bindings/zmk/keys.h>
-#include <dt-bindings/zmk/outputs.h>
-#include <dt-bindings/zmk/pointing.h>
 #include <zephyr/dt-bindings/input/input-event-codes.h>
 #include <input/processors/runtime-input-processor.dtsi>
 #include <behaviors/runtime-input-processor.dtsi>
 #include <behaviors/runtime_macro.dtsi>
 #include <behaviors/runtime-sensor-rotate.dtsi>
+#include <behaviors.dtsi>
+#include <dt-bindings/zmk/keys.h>
+#include <dt-bindings/zmk/pointing.h>
 
 &mouse_runtime_input_processor {
     temp-layer-enabled;
@@ -21,6 +19,7 @@
 // 10msごとに出し、速さを10msごとに3%減らす（時定数約0.33秒。macOSのトラックパッドの0.5秒より短め）。
 // 速いときに出力を倍にする高速モードは、段差が大きくなるので切っている。
 // 強さはZMK Studioでも変えられる（Studioで保存した値がこちらより優先）。
+
 &scroll_runtime_input_processor {
     inertia-enabled;
     inertia-threshold = <1>;
@@ -33,6 +32,7 @@
 // Studioでは "encoder" として別に調整できる。速さは変えない（1/1）。
 // 1クリックずつの操作では出ないように、しきい値は3（続けて素早く回したときだけ）。
 // 流れる量はトラックボールより控えめにする（10msごとに6%減、時定数約0.16秒）。
+
 / {
     encoder_runtime_input_processor: encoder_runtime_input_processor {
         compatible = "zmk,input-processor-runtime";
@@ -44,26 +44,22 @@
         scale-divisor = <1>;
         rotation-degrees = <0>;
         track-remainders;
-
         temp-layer-transparent-behavior = <&trans>;
         temp-layer-kp-behavior = <&kp>;
         temp-layer-keep-keycodes = <LEFT_CONTROL LEFT_SHIFT LEFT_ALT LEFT_GUI RIGHT_CONTROL RIGHT_SHIFT RIGHT_ALT RIGHT_GUI>;
-
         inertia-enabled;
         inertia-threshold = <3>;
         inertia-interval-ms = <10>;
         inertia-decay-percent = <6>;
         inertia-fast-threshold = <0>;
-
         #input-processor-cells = <0>;
     };
 };
 
-&msc_input_listener {
-    input-processors = <&encoder_runtime_input_processor>;
-};
+&msc_input_listener { input-processors = <&encoder_runtime_input_processor>; };
 
 #undef ZMK_POINTING_DEFAULT_SCRL_VAL
+
 #define ZMK_POINTING_DEFAULT_SCRL_VAL 80
 
 / {
@@ -92,12 +88,13 @@
 
         default_layer {
             bindings = <
-&kp TAB         &kp Q    &kp W    &kp E             &kp R             &kp T             &kp A                      &kp Y          &kp U      &kp I      &kp O    &kp P      &kp BACKSPACE
-&kp LCTRL       &kp A    &kp S    &kp D             &kp F             &kp G             &kp B                      &kp H          &kp J      &kp K      &kp L    &kp SQT    &kp LEFT_BRACKET
-&kp LEFT_SHIFT  &kp Z    &kp X    &lt 6 C           &lt 5 V      &lt 4 B                &kp C                      &kp N          &kp M      &kp COMMA  &kp DOT  &kp SLASH  &kp RIGHT_BRACKET
-               &trans    &trans   &lt 3 INT_HENKAN  &lt 2 SPACE  &lt 1 INT_MUHENKAN     &kp D                      &kp BACKSPACE  &kp ENTER  &kp DEL
+&kp TAB         &kp Q   &kp W   &kp E             &kp R        &kp T               &kp A            &kp Y          &kp U      &kp I      &kp O    &kp P      &kp BACKSPACE
+&kp LCTRL       &kp A   &kp S   &kp D             &kp F        &kp G               &kp B            &kp H          &kp J      &kp K      &kp L    &kp SQT    &kp LEFT_BRACKET
+&kp LEFT_SHIFT  &kp Z   &kp X   &lt 6 C           &lt 5 V      &lt 4 B             &kp C            &kp N          &kp M      &kp COMMA  &kp DOT  &kp SLASH  &kp RIGHT_BRACKET
+                &trans  &trans  &lt 3 INT_HENKAN  &lt 2 SPACE  &lt 1 INT_MUHENKAN  &kp D            &kp BACKSPACE  &kp ENTER  &kp DEL
 &kp ENTER
             >;
+
             sensor-bindings = <
                 &tab_slide
                 &scroll_up_down
@@ -107,10 +104,10 @@
 
         layer_1 {
             bindings = <
-&trans &trans &trans &trans &trans &trans &trans   &trans &trans &trans &trans &trans &trans
-&trans &trans &trans &trans &trans &trans &trans   &trans &trans &trans &trans &trans &trans
-&trans &trans &trans &trans &trans &trans &trans   &trans &trans &trans &trans &trans &trans
-       &trans &trans &trans &trans &trans &trans   &trans &trans &trans
+&trans     &trans  &trans  &trans  &trans  &trans  &trans            &trans  &trans  &trans  &trans  &trans  &trans
+&trans     &trans  &trans  &trans  &trans  &trans  &trans            &trans  &trans  &trans  &trans  &trans  &trans
+&trans     &trans  &trans  &trans  &trans  &trans  &trans            &trans  &trans  &trans  &trans  &trans  &trans
+           &trans  &trans  &trans  &trans  &trans  &trans            &trans  &trans  &trans
 &kp ENTER
             >;
 
@@ -123,10 +120,10 @@
 
         layer_2 {
             bindings = <
-&trans &trans &trans &trans &trans &trans &trans   &trans &trans &trans &trans &trans &trans
-&trans &trans &trans &trans &trans &trans &trans   &trans &trans &trans &trans &trans &trans
-&trans &trans &trans &trans &trans &trans &trans   &trans &trans &trans &trans &trans &trans
-       &trans &trans &trans &trans &trans &trans   &trans &trans &trans
+&trans     &trans  &trans  &trans  &trans  &trans  &trans            &trans  &trans  &trans  &trans  &trans  &trans
+&trans     &trans  &trans  &trans  &trans  &trans  &trans            &trans  &trans  &trans  &trans  &trans  &trans
+&trans     &trans  &trans  &trans  &trans  &trans  &trans            &trans  &trans  &trans  &trans  &trans  &trans
+           &trans  &trans  &trans  &trans  &trans  &trans            &trans  &trans  &trans
 &kp ENTER
             >;
 
@@ -139,10 +136,10 @@
 
         layer_3 {
             bindings = <
-&trans &trans &trans &trans &trans &trans &trans   &trans &trans &trans &trans &trans &trans
-&trans &trans &trans &trans &trans &trans &trans   &trans &trans &trans &trans &trans &trans
-&trans &trans &trans &trans &trans &trans &trans   &trans &trans &trans &trans &trans &trans
-       &trans &trans  &trans &trans &trans &trans   &trans &trans &trans
+&trans     &trans  &trans  &trans  &trans  &trans  &trans            &trans  &trans  &trans  &trans  &trans  &trans
+&trans     &trans  &trans  &trans  &trans  &trans  &trans            &trans  &trans  &trans  &trans  &trans  &trans
+&trans     &trans  &trans  &trans  &trans  &trans  &trans            &trans  &trans  &trans  &trans  &trans  &trans
+           &trans  &trans  &trans  &trans  &trans  &trans            &trans  &trans  &trans
 &kp ENTER
             >;
 
@@ -153,12 +150,12 @@
             >;
         };
 
-         layer_4 {
+        layer_4 {
             bindings = <
-&trans &trans &trans &trans &trans &trans &trans   &trans &trans &trans &trans &trans &trans
-&trans &trans &trans &trans &trans &trans &trans   &trans &trans &trans &trans &trans &trans
-&trans &trans &trans &trans &trans &trans &trans   &trans &trans &trans &trans &trans &trans
-       &trans &trans &trans &trans &trans &trans   &trans &trans &trans
+&trans     &trans  &trans  &trans  &trans  &trans  &trans            &trans  &trans  &trans  &trans  &trans  &trans
+&trans     &trans  &trans  &trans  &trans  &trans  &trans            &trans  &trans  &trans  &trans  &trans  &trans
+&trans     &trans  &trans  &trans  &trans  &trans  &trans            &trans  &trans  &trans  &trans  &trans  &trans
+           &trans  &trans  &trans  &trans  &trans  &trans            &trans  &trans  &trans
 &kp ENTER
             >;
 
@@ -171,12 +168,13 @@
 
         layer_5 {
             bindings = <
-&trans &trans &trans &trans &trans &trans &trans   &trans &trans &trans &trans &trans &trans
-&trans &trans &trans &trans &trans &trans &trans   &trans &trans &trans &trans &trans &trans
-&trans &trans &trans &trans &trans &trans &trans   &trans &trans &trans &trans &trans &trans
-       &trans &trans  &trans &trans &trans &trans   &trans &trans &trans
+&trans     &trans  &trans  &trans  &trans  &trans  &trans            &trans  &trans  &trans  &trans  &trans  &trans
+&trans     &trans  &trans  &trans  &trans  &trans  &trans            &trans  &trans  &trans  &trans  &trans  &trans
+&trans     &trans  &trans  &trans  &trans  &trans  &trans            &trans  &trans  &trans  &trans  &trans  &trans
+           &trans  &trans  &trans  &trans  &trans  &trans            &trans  &trans  &trans
 &kp ENTER
             >;
+
             sensor-bindings = <
                 &tab_slide
                 &scroll_up_down
@@ -186,10 +184,10 @@
 
         layer_6 {
             bindings = <
-&trans &trans &trans &trans &trans &trans &trans   &trans &trans &trans &trans &trans &trans
-&trans &trans &trans &trans &trans &trans &trans   &trans &trans &trans &trans &trans &trans
-&trans &trans &trans &trans &trans &trans &trans   &trans &trans &trans &trans &trans &trans
-       &trans &trans  &trans &trans &trans &trans   &trans &trans &trans
+&trans     &trans  &trans  &trans  &trans  &trans  &trans            &mkp MB1  &mkp MB2  &trans  &trans  &trans  &trans
+&trans     &trans  &trans  &trans  &trans  &trans  &trans            &mkp MB3  &trans    &trans  &trans  &trans  &trans
+&trans     &trans  &trans  &trans  &trans  &trans  &trans            &trans    &trans    &trans  &trans  &trans  &trans
+           &trans  &trans  &trans  &trans  &trans  &trans            &trans    &trans    &trans
 &kp ENTER
             >;
 
