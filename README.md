@@ -1,3 +1,7 @@
+Okapia 左右分割 モジュール離着脱式　キーボード
+商品販売ページ
+https://zonkey.booth.pm/items/9290989
+
 Okapia(オカピ)🦓🦒モジュール交換式の分割キーボードについてのご紹介
 https://note.com/goya_k/n/nb05a200ab4b2
 
