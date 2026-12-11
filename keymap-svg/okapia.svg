@@ -27,7 +27,7 @@ svg.physical-layout { font-family: ui-monospace, SFMono-Regular, Consolas, monos
 <text class="subtitle" x="84" y="29">49 bindings</text>
 <g class="key keypos-0 " transform="translate(84 44) rotate(0 0 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
-<text class="tap" x="42" y="42">TAB</text>
+<text class="tap" x="42" y="42">ESC</text>
 </g>
 <g class="key keypos-1 " transform="translate(168 44) rotate(0 -84 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
@@ -51,7 +51,7 @@ svg.physical-layout { font-family: ui-monospace, SFMono-Regular, Consolas, monos
 </g>
 <g class="key keypos-6 " transform="translate(756 380) rotate(0 -504 0)">
 <circle cx="42" cy="42" r="28"/>
-<text class="tap" x="42" y="42">A</text>
+<text class="tap" x="42" y="42"><tspan x="42" y="36.5">DOWN</tspan><tspan x="42" y="47.5">ARROW</tspan></text>
 </g>
 <g class="key keypos-7 " transform="translate(1008 44) rotate(0 -588 0)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
@@ -79,7 +79,8 @@ svg.physical-layout { font-family: ui-monospace, SFMono-Regular, Consolas, monos
 </g>
 <g class="key keypos-13 " transform="translate(84 128) rotate(0 0 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
-<text class="tap" x="42" y="42">LCTRL</text>
+<text class="tap" x="42" y="36">LCTRL</text>
+<text class="hold" x="42" y="53">TAB</text>
 </g>
 <g class="key keypos-14 " transform="translate(168 128) rotate(0 -84 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
@@ -103,7 +104,7 @@ svg.physical-layout { font-family: ui-monospace, SFMono-Regular, Consolas, monos
 </g>
 <g class="key keypos-19 " transform="translate(672 296) rotate(0 -504 -84)">
 <circle cx="42" cy="42" r="28"/>
-<text class="tap" x="42" y="42">B</text>
+<text class="tap" x="42" y="42">LEFT</text>
 </g>
 <g class="key keypos-20 " transform="translate(1008 128) rotate(0 -588 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
@@ -158,7 +159,7 @@ svg.physical-layout { font-family: ui-monospace, SFMono-Regular, Consolas, monos
 </g>
 <g class="key keypos-32 " transform="translate(756 212) rotate(0 -504 -168)">
 <circle cx="42" cy="42" r="28"/>
-<text class="tap" x="42" y="42">C</text>
+<text class="tap" x="42" y="42"><tspan x="42" y="36.5">UP</tspan><tspan x="42" y="47.5">ARROW</tspan></text>
 </g>
 <g class="key keypos-33 " transform="translate(1008 212) rotate(0 -588 -168)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
@@ -184,32 +185,30 @@ svg.physical-layout { font-family: ui-monospace, SFMono-Regular, Consolas, monos
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
 <text class="tap" x="42" y="42"><tspan x="42" y="36.5">RIGHT</tspan><tspan x="42" y="47.5">BRACKET</tspan></text>
 </g>
-<g class="key keypos-39 transparent" transform="translate(672 44) rotate(0 -84 -252)">
+<g class="key keypos-39 " transform="translate(672 44) rotate(0 -84 -252)">
 <circle cx="42" cy="42" r="28"/>
-<text class="tap" x="42" y="42">TRANS</text>
+<text class="tap" x="42" y="42"><tspan x="42" y="36.5">LS(LG(NUMBER</tspan><tspan x="42" y="47.5">4))</tspan></text>
 </g>
-<g class="key keypos-40 transparent" transform="translate(840 44) rotate(0 -168 -252)">
+<g class="key keypos-40 " transform="translate(840 44) rotate(0 -168 -252)">
 <circle cx="42" cy="42" r="28"/>
-<text class="tap" x="42" y="42">TRANS</text>
+<text class="tap" x="42" y="42"><tspan x="42" y="36.5">LG(L</tspan><tspan x="42" y="47.5">C(Q))</tspan></text>
 </g>
 <g class="key keypos-41 " transform="translate(336 296) rotate(0 -252 -252)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
-<text class="tap" x="42" y="36"><tspan x="42" y="30.5">INT</tspan><tspan x="42" y="41.5">HENKAN</tspan></text>
-<text class="hold" x="42" y="53">LT 3</text>
+<text class="tap" x="42" y="36">LANG1</text>
+<text class="hold" x="42" y="53">LEFT_GUI</text>
 </g>
 <g class="key keypos-42 " transform="translate(420 296) rotate(0 -336 -252)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
-<text class="tap" x="42" y="36">SPC</text>
-<text class="hold" x="42" y="53">LT 2</text>
+<text class="tap" x="42" y="42">MO 1</text>
 </g>
 <g class="key keypos-43 " transform="translate(504 296) rotate(0 -420 -252)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
-<text class="tap" x="42" y="36"><tspan x="42" y="30.5">INT</tspan><tspan x="42" y="41.5">MUHENKAN</tspan></text>
-<text class="hold" x="42" y="53">LT 1</text>
+<text class="tap" x="42" y="42">SPC</text>
 </g>
 <g class="key keypos-44 " transform="translate(840 296) rotate(0 -504 -252)">
 <circle cx="42" cy="42" r="28"/>
-<text class="tap" x="42" y="42">D</text>
+<text class="tap" x="42" y="42">RIGHT</text>
 </g>
 <g class="key keypos-45 " transform="translate(1008 296) rotate(0 -588 -252)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
