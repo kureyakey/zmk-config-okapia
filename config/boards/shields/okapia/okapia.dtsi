@@ -2,10 +2,9 @@
 #include <dt-bindings/zmk/matrix_transform.h>
 #include <physical_layouts.dtsi>
 
-/* D16 / P0.31 / BAT / AIN7 */
 #define P0_31_GPIOS(flags) <&gpio0 31 flags>
 #define P0_31_PSEL(fun) NRF_PSEL(fun, 0, 31)
-#define XIAO_D16_ADC_CHANNEL <&adc 7>
+#define XIAO_D02_ADC_CHANNEL <&adc 0>
 
 /* D0 / P0.02 / AIN0 */
 #define XIAO_D0_ADC_CHANNEL <&adc 0>
