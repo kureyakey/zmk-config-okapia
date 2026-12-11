@@ -107,7 +107,7 @@
 &kp ESCAPE      &kp N1   &kp NUMBER_2  &kp N3   &kp N4   &kp N5   &trans            &kp N6   &kp N7   &kp N8   &kp N9   &kp N0   &kp BACKSPACE
 &mt LCTRL TAB   &kp F1   &kp F2        &kp F3   &kp F4   &kp F5   &trans            &kp F6   &kp F7   &kp F8   &kp F9   &kp F10  &trans
 &kp LEFT_SHIFT  &kp F11  &kp F12       &kp F13  &kp F14  &kp F15  &trans            &kp F16  &kp F17  &kp F18  &kp F19  &kp F20  &trans
-                &trans   &trans        &trans   &trans   &trans   &trans            &trans   &trans   &trans
+                &trans   &trans        &trans   &trans   &trans   &trans            &trans   &tog 3   &trans
 &kp ENTER
             >;
 
@@ -123,7 +123,7 @@
 &trans     &kp EXCLAMATION  &kp DOUBLE_QUOTES  &kp HASH  &kp DOLLAR  &kp PERCENT  &trans            &kp AMPERSAND   &kp SQT   &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp N0    &trans
 &trans     &trans           &trans             &trans    &trans      &trans       &trans            &kp MINUS       &kp PLUS  &kp LEFT_BRACE        &kp RIGHT_BRACE        &kp PIPE  &kp TILDE
 &trans     &trans           &trans             &trans    &trans      &trans       &trans            &kp UNDERSCORE  &kp PLUS  &kp LEFT_BRACKET      &kp RIGHT_BRACKET      &kp PIPE  &kp TILDE
-           &trans           &trans             &trans    &trans      &trans       &trans            &trans          &trans    &trans
+           &trans           &trans             &trans    &tog 3      &trans       &trans            &trans          &trans    &trans
 &kp ENTER
             >;
 
