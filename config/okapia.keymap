@@ -74,7 +74,7 @@
             #sensor-binding-cells = <0>;
             cw-binding = <&kp LA(LG(RIGHT_ARROW))>;
             ccw-binding = <&kp LA(LG(LEFT_ARROW))>;
-            tap-ms = <20>;
+            tap-ms = <500>;
         };
     };
 
